@@ -1,5 +1,11 @@
 # 변경 이력
 
+## v1.0.1-g2c · 2026-12-17
+
+- [연구 질문과 실험 흐름](README.md)을 피드백 ZIP과 이관용 ZIP의 첫 문서로 통일했다. 검토본의 읽는 순서와 자료 범위는 `START_HERE.md`에서도 안내한다.
+- [이관 절차](02_transfer/README.md)에 온라인·오프라인 경로와 검증 범위를 구분했다. [배포 체크섬](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/SHA256SUMS.txt)에는 검토본, 이관본과 기존 데이터 ZIP 네 개가 들어 있다.
+- 공개 저장소에서 [기존 원자료](https://github.com/equivoque-jk/harvest-defer-study/releases/tag/v1.0.0-g2c)를 그대로 사용한다. 실험 결과, 코드, 계획서와 원자료 검증 목록은 동일하다. G2d는 계획 단계다.
+
 ## v1.0.0-g2c · 2026-12-17
 
 - 최초 실험부터 G2c까지 확정한 자료와 G2d 계획서 1안을 하나의 비공개 연구 저장소로 정리했다.

@@ -1,6 +1,6 @@
 # 연구 상태
 
-**2026-12-17 · v1.0.0-g2c** · [첫 화면](README.md) · [변경 이력](CHANGELOG.md) · [이관](02_transfer/README.md)
+**2026-12-17 · 검토·이관 자료 v1.0.1-g2c · 원자료 v1.0.0-g2c** · [첫 화면](README.md) · [변경 이력](CHANGELOG.md) · [이관](02_transfer/README.md)
 
 | 범위 | 상태 | 판단 근거 |
 | --- | --- | --- |

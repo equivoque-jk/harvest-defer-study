@@ -10,7 +10,7 @@
 
 [처음 검증한 가설](conference/B/B_CODEX_PLAN.md#L40)은 **긴 작업 사슬의 시작을 보호하면 당장 실행하는 연산 수가 줄어도 회로 전체는 더 일찍 끝날 수 있다**는 것이었다. 같은 회로와 배치, 같은 자원 공급 조건에서 마지막에 누구를 미룰지만 바꿔 비교했다. 모든 연산을 끝내는 데 걸린 **논리적 시간 단계**(step)가 적을수록 좋다.
 
-[실험 흐름도](#실험-흐름도) · [공급 설정](#3-공급-설정) · [실험별 결과](#실험별-결과) · [검토와 다운로드](#검토와-다운로드) · [피드백 ZIP](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.0-g2c/Harvest_Feedback_G2c.zip)
+[실험 흐름도](#실험-흐름도) · [공급 설정](#3-공급-설정) · [실험별 결과](#실험별-결과) · [검토와 다운로드](#검토와-다운로드) · [피드백 ZIP](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/Harvest_Feedback_G2c.zip)
 
 ## 지금까지 확인한 답
 
@@ -332,20 +332,24 @@ G2c는 1,916건 중 254건에서 중심을 보호했다. 전체 건수로 나누
 
 ## 검토와 다운로드
 
-QUICK · 2026-2 · [실험 보관본 v1.0.0-g2c](https://github.com/equivoque-jk/harvest-defer-study/releases/tag/v1.0.0-g2c)
+QUICK · 2026-2 · [검토·이관 자료 v1.0.1-g2c](https://github.com/equivoque-jk/harvest-defer-study/releases/tag/v1.0.1-g2c) · [원자료 v1.0.0-g2c](https://github.com/equivoque-jk/harvest-defer-study/releases/tag/v1.0.0-g2c)
 
 | 목적 | 바로가기 |
 | --- | --- |
 | 연구를 처음 읽는다 | [연구 개요](01_feedback/research_overview.md) · [실험별 동기와 결과](01_feedback/experiment_summary.md) · [용어](03_research_notes/terminology.md) |
 | 결과를 검토하고 의견을 남긴다 | [피드백 가이드](01_feedback/README.md) · [열린 질문](01_feedback/open_questions.md) · [검토 의견 작성](https://github.com/equivoque-jk/harvest-defer-study/issues/new?template=research-review.md) |
-| AI에 검토를 요청한다 | **[피드백 ZIP 다운로드](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.0-g2c/Harvest_Feedback_G2c.zip)** · [한국어 요청문](01_feedback/feedback_prompt_KO.md) · [English prompt](01_feedback/feedback_prompt_EN.md) |
+| AI에 검토를 요청한다 | **[피드백 ZIP 다운로드](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/Harvest_Feedback_G2c.zip)** · [한국어 요청문](01_feedback/feedback_prompt_KO.md) · [English prompt](01_feedback/feedback_prompt_EN.md) |
 | 표와 시각 자료를 확인한다 | [주요 그림](01_feedback/figures/README.md) · [핵심 결과 CSV](01_feedback/key_results/README.md) · [실험별 보고서](conference/B/reports/) |
-| 다른 컴퓨터에서 이어서 작업한다 | **[실험 이관 가이드](02_transfer/README.md)** · [환경 설정](02_transfer/setup_guide.md) · [Codex 인계 프롬프트](02_transfer/codex_handoff.md) |
+| 다른 컴퓨터에서 이어서 작업한다 | **[이관용 ZIP 다운로드](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/Harvest_Transfer_G2c.zip)** · **[실험 이관 가이드](02_transfer/README.md)** · [환경 설정](02_transfer/setup_guide.md) · [Codex 인계 프롬프트](02_transfer/codex_handoff.md) |
 | 다음 실험을 설계한다 | [G2d 검토 의견](03_research_notes/future_work.md) · [실험 로드맵](03_research_notes/experiment_roadmap.md) · [계획서 전체](conference/B/plans/) |
 
 ### 실험 데이터 받기
 
-저장소를 복제하면 코드, 계획서, 보고서와 핵심 표를 받는다. 전체 실험을 복원하려면 **같은 태그의 저장소에 아래 네 ZIP을 추가**한다. [Release 전체](https://github.com/equivoque-jk/harvest-defer-study/releases/tag/v1.0.0-g2c) · [SHA-256 목록](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.0-g2c/SHA256SUMS.txt)
+**피드백만 줄 때는 [피드백 ZIP](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/Harvest_Feedback_G2c.zip) 하나로 시작한다.** 검토본에는 이 README와 핵심 표·그림, 보고서, 한·영 요청문이 들어 있다. 검토본의 `EXTERNAL_LINKS.tsv`에는 별도 자료가 필요한 경로가 있다.
+
+**실험을 이관할 때는 [이관용 ZIP](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/Harvest_Transfer_G2c.zip)을 풀거나 아래 명령으로 저장소를 복제한다.** 이관본에는 복원 목록과 실행 코드가 있다. 피드백 ZIP을 푼 폴더에서는 복원하지 않는다.
+
+두 ZIP은 같은 개정 README를 담고 있다. 원자료는 [기존 배포본](https://github.com/equivoque-jk/harvest-defer-study/releases/tag/v1.0.0-g2c)의 아래 네 파일을 그대로 사용한다. 이미 받았다면 다시 내려받을 필요가 없다. [배포 ZIP 6개의 SHA-256](https://github.com/equivoque-jk/harvest-defer-study/releases/download/v1.0.1-g2c/SHA256SUMS.txt)
 
 | ZIP | 내용 | 다운로드 크기 |
 | --- | --- | ---: |
@@ -356,10 +360,10 @@ QUICK · 2026-2 · [실험 보관본 v1.0.0-g2c](https://github.com/equivoque-jk
 
 ### 전체 이관
 
-GitHub CLI 로그인 후 Python 3.12로 실행한다. 웹에서 직접 내려받으려면 [이 태그의 소스 ZIP](https://github.com/equivoque-jk/harvest-defer-study/archive/refs/tags/v1.0.0-g2c.zip)과 위 네 파일로 [오프라인 복원](02_transfer/README.md)을 진행할 수 있다. 모든 ZIP은 SHA-256을 대조한다. 기존에 다른 내용의 파일이 있으면 중단한다.
+브라우저에서 이관용 ZIP과 위 네 파일을 받았다면 [오프라인 복원](02_transfer/README.md)을 따른다. 아래는 GitHub CLI에 로그인하고 Python 3.12로 내려받는 방법이다. 복원 도구는 사용하는 데이터 ZIP과 실험 파일의 SHA-256을 확인한다. 기존 파일의 내용이 다르면 중단한다.
 
 ```sh
-gh repo clone equivoque-jk/harvest-defer-study -- --branch v1.0.0-g2c
+gh repo clone equivoque-jk/harvest-defer-study -- --branch v1.0.1-g2c
 cd harvest-defer-study
 python 02_transfer/download_data.py --all
 python 02_transfer/verify_data.py --all

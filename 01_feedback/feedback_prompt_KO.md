@@ -6,7 +6,7 @@
 
 Harvest의 최종 defer 정책을 비교한 FTQC 컴파일 연구를 독립적인 리뷰어 입장에서 한국어로 검토해 줘. 문서와 보관 자료를 읽고 평가해 줘. 이번 요청은 검토만 포함하며 코드 수정, 파일 생성, 신규 실험 실행은 제외해.
 
-먼저 `01_feedback/README.md`, `research_overview.md`, `experiment_summary.md`, `key_findings.md`, `limitations.md`, `open_questions.md`를 읽어 줘. 필요하면 같은 폴더의 `research_motivation.md`에서 순차적 defer의 예시와 분모를 확인해 줘. 원래 질문은 `conference/B/B_CODEX_PLAN.md`, 단계별 근거는 `conference/B/reports/`와 `conference/B/results/followup/`에 있어. G2c까지 완료했고 `conference/B/plans/G2d_large_loss_characteristics.md`는 실행 전 1안이야.
+먼저 루트의 `README.md`에서 최초 가설과 실험 흐름을 확인해 줘. 이어서 `01_feedback/` 폴더 안의 `README.md`, `research_overview.md`, `experiment_summary.md`, `key_findings.md`, `limitations.md`, `open_questions.md`를 읽어 줘. 필요하면 같은 폴더의 `research_motivation.md`에서 순차적 defer의 예시와 분모를 확인해 줘. 원래 질문은 `conference/B/B_CODEX_PLAN.md`, 단계별 근거는 `conference/B/reports/`와 `conference/B/results/followup/`에 있어. G2c까지 완료했고 `conference/B/plans/G2d_large_loss_characteristics.md`는 실행 전 1안이야.
 
 1. 초기 연구 질문과 A–G2c의 흐름을 비교해 어떤 주장이 관측으로 지지되고 어디부터 추가 검증이 필요한지 구분해 줘.
 2. D의 정보 추가 대조와 우선순위 대조, F의 반복 교정, G의 단일 개입이 각각 추정한 효과를 정리해 줘. 선택한 상태와 공급 조건, 동률 처리에 따른 대안 설명을 하나 이상 검토해 줘.
