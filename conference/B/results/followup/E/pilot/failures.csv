@@ -1,0 +1,1 @@
+pair_id,template,block,mode,layout,supply,ports,topology,gap,repeat,lengths,center,leaf,tier,proposal,slack,initial_signature,policy,run_id,manifest_id,attempt,status,makespan,defers,drop_steps,num_nodes_completed,raw_file,raw_sha256,dag_sha256,input_sha256,layout_sha256,first_drop,first_commit,first_count,worker_seconds,peak_rss_bytes,error

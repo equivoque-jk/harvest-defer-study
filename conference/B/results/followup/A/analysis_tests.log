@@ -1,0 +1,17 @@
+........................................................................ [ 92%]
+......                                                                   [100%]
+=============================== warnings summary ===============================
+study/test_identity.py::test_signed_zeros_only_and_repeated_occurrences
+study/test_identity.py::test_delete_middle_join_rebuild_wire_dependencies
+study/test_identity.py::test_all_deleted
+  /Users/gwaec/Desktop/고려대학교/QUICK/2026/26-2/FTQC_Compilation_Project/conference/B/.venv/lib/python3.12/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py:653: SparseEfficiencyWarning: splu converted its input to CSC format
+    return splu(A).solve
+
+study/test_identity.py::test_signed_zeros_only_and_repeated_occurrences
+study/test_identity.py::test_delete_middle_join_rebuild_wire_dependencies
+study/test_identity.py::test_all_deleted
+  /Users/gwaec/Desktop/고려대학교/QUICK/2026/26-2/FTQC_Compilation_Project/conference/B/.venv/lib/python3.12/site-packages/scipy/sparse/linalg/_matfuncs.py:706: SparseEfficiencyWarning: spsolve is more efficient when sparse b is in the CSC matrix format
+    return spsolve(Q, P)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+78 passed, 6 warnings in 6.78s

@@ -1,0 +1,105 @@
+{
+  "pair_id": "E1-mixed-tradeoff",
+  "input": "inputs/mixed_tradeoff.qpy",
+  "family": "diagnostic",
+  "size": "small",
+  "layout": "spaced",
+  "shape": [
+    4,
+    2
+  ],
+  "ports": 4,
+  "cooldown": null,
+  "side": "top",
+  "identity": {
+    "input_sha256": "05144ffd314523dda9e3a4b8268a25476a34c3380d63248ca0630fb6aca55bbe",
+    "dag_sha256": "77fa2b38adc77fe619e7fa02b387ceea8732816c5fb412a7a2efc887493c4e0c",
+    "layout_sha256": "05c3b9a6fe8be146eaf447fa41a95e587b54a320f55276e26e8e23553a57d83d",
+    "supply": {
+      "cooldown": null,
+      "initial": "upstream unlimited"
+    },
+    "layout_details": {
+      "area": 112,
+      "width": 14,
+      "height": 8,
+      "mapping": [
+        [
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ]
+        ],
+        [
+          [
+            11,
+            5
+          ]
+        ]
+      ],
+      "magic_terminals": [
+        "P:mT1:M_S:M",
+        "P:mT5:M_S:M",
+        "P:mT8:M_S:M",
+        "P:mT12:M_S:M"
+      ],
+      "magic_port_positions": [
+        [
+          1.5,
+          1.05
+        ],
+        [
+          5.5,
+          1.05
+        ],
+        [
+          8.5,
+          1.05
+        ],
+        [
+          12.5,
+          1.05
+        ]
+      ],
+      "graph_sha256": "e851ea3c908a1deffd09504c904d6faf543c2fb7792a150c7a4715461dba93ba",
+      "initial_supply": null
+    },
+    "operations": 6
+  }
+}

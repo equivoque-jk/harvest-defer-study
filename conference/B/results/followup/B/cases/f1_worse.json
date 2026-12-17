@@ -1,0 +1,8384 @@
+{
+  "F1": {
+    "congestion_steps": 454,
+    "criticality_steps": 521,
+    "delta_pct": -14.757709251101321,
+    "delta_steps": -67,
+    "first_candidates": [
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          23
+        ],
+        "criticality": 98,
+        "criticality_key": [
+          -98,
+          2,
+          23
+        ],
+        "operation": 13,
+        "route_cells": [
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "route_size": 23,
+        "terminals": [
+          "P:mT13:M_S:M",
+          "P:q_3:S:X",
+          "P:q_6:S:X"
+        ]
+      },
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          34
+        ],
+        "criticality": 99,
+        "criticality_key": [
+          -99,
+          2,
+          34
+        ],
+        "operation": 14,
+        "route_cells": [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ]
+        ],
+        "route_size": 34,
+        "terminals": [
+          "P:mT24:M_S:M",
+          "P:q_1:S:X",
+          "P:q_7:S:X"
+        ]
+      }
+    ],
+    "first_overfull": [
+      [
+        [
+          3,
+          7
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          8
+        ],
+        2
+      ]
+    ],
+    "first_same_port": false,
+    "first_state_id": "278e693d9d3a8f181c457801a3b218f07a5eac0018287678ae42a860c2ef0316",
+    "pair_id": "qaoa-40-s104013-spaced-F1-021c026809db",
+    "per_policy": {
+      "congestion": {
+        "commits_at_first_exec": [
+          10,
+          13
+        ],
+        "defers": 328,
+        "first_admitted": [
+          10,
+          13,
+          14
+        ],
+        "first_choice": 14,
+        "first_commit": [
+          10,
+          13
+        ],
+        "first_drops": [
+          14
+        ],
+        "first_ready": [
+          10,
+          13,
+          14,
+          16,
+          26
+        ],
+        "last_commit": [
+          1008,
+          1011
+        ],
+        "most_deferred": 98,
+        "most_deferred_agreement": 12,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "c6114d6525bdcff073b5fcf1ca06e12c426330ff08c29b8a21b1b9d914a46d0a",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                100,
+                89
+              ],
+              [
+                109,
+                88
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 48
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                101,
+                88
+              ],
+              [
+                128,
+                87
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 49
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                102,
+                85
+              ],
+              [
+                110,
+                87
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 50
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                103,
+                84
+              ],
+              [
+                111,
+                83
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 51
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                104,
+                83
+              ],
+              [
+                120,
+                86
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 52
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                105,
+                80
+              ],
+              [
+                112,
+                82
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 53
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                106,
+                76
+              ],
+              [
+                113,
+                81
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 54
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                114,
+                79
+              ],
+              [
+                121,
+                83
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 55
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                115,
+                77
+              ],
+              [
+                122,
+                82
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 56
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                116,
+                76
+              ],
+              [
+                123,
+                81
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 57
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                117,
+                75
+              ],
+              [
+                124,
+                80
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 117,
+            "drop_index": 0,
+            "step": 58
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                125,
+                77
+              ],
+              [
+                129,
+                85
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 59
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                126,
+                74
+              ],
+              [
+                130,
+                80
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 126,
+            "drop_index": 0,
+            "step": 60
+          },
+          {
+            "candidate_levels": [
+              [
+                98,
+                76
+              ],
+              [
+                131,
+                79
+              ],
+              [
+                138,
+                86
+              ]
+            ],
+            "chosen": 98,
+            "congestion": 98,
+            "criticality": 98,
+            "drop_index": 0,
+            "step": 61
+          }
+        ],
+        "run_id": "3e07dc8b2765be41ac005b1b",
+        "source": "results/followup/B/runs/3e07dc8b2765be41ac005b1b/attempt-001/raw.json.gz",
+        "successors": {
+          "13": [
+            [
+              19,
+              12
+            ],
+            [
+              22,
+              11
+            ]
+          ],
+          "14": [
+            [
+              15,
+              9
+            ],
+            [
+              21,
+              10
+            ]
+          ]
+        },
+        "target_times": {
+          "13": 7,
+          "14": 8
+        },
+        "wait_steps": 0
+      },
+      "criticality": {
+        "commits_at_first_exec": [
+          10,
+          14
+        ],
+        "defers": 535,
+        "first_admitted": [
+          10,
+          13,
+          14
+        ],
+        "first_choice": 13,
+        "first_commit": [
+          10,
+          14
+        ],
+        "first_drops": [
+          13
+        ],
+        "first_ready": [
+          10,
+          13,
+          14,
+          16,
+          26
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 200,
+        "most_deferred_agreement": 2,
+        "most_deferred_level_tie": 1,
+        "raw_sha256": "9beb9a0c340d79b556e4d8ccec1fcd86ea78bf69b874aa0e82c8587c11bbb013",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                206,
+                77
+              ],
+              [
+                219,
+                79
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 219,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 109
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                206,
+                77
+              ],
+              [
+                220,
+                78
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 220,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 110
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                206,
+                77
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 206,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 111
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                222,
+                76
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 222,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 112
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                223,
+                75
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 223,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 113
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                234,
+                81
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 234,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 114
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                235,
+                80
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 235,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 115
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                236,
+                74
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 236,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 116
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                237,
+                73
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 237,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 117
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                245,
+                75
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 245,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 118
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                208,
+                73
+              ],
+              [
+                246,
+                72
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 246,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 119
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                238,
+                72
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 238,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 120
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                246,
+                72
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 246,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 121
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                247,
+                71
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 247,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 122
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                212,
+                68
+              ],
+              [
+                224,
+                68
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 200,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 123
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                225,
+                64
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 225,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 124
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                226,
+                62
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 226,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 125
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                215,
+                61
+              ],
+              [
+                227,
+                61
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 200,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 126
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                239,
+                67
+              ]
+            ],
+            "chosen": 200,
+            "congestion": 239,
+            "criticality": 200,
+            "drop_index": 1,
+            "step": 127
+          }
+        ],
+        "run_id": "fc51afa698704843b047611b",
+        "source": "results/followup/B/runs/fc51afa698704843b047611b/attempt-001/raw.json.gz",
+        "successors": {
+          "13": [
+            [
+              19,
+              12
+            ],
+            [
+              22,
+              11
+            ]
+          ],
+          "14": [
+            [
+              15,
+              8
+            ],
+            [
+              21,
+              9
+            ]
+          ]
+        },
+        "target_times": {
+          "13": 8,
+          "14": 7
+        },
+        "wait_steps": 0
+      }
+    },
+    "supply": "F1",
+    "t_drop": 7,
+    "t_exec": 7,
+    "t_resource": 7,
+    "t_resource_same": 18
+  },
+  "F2": {
+    "congestion_steps": 715,
+    "criticality_steps": 724,
+    "delta_pct": -1.2587412587412588,
+    "delta_steps": -9,
+    "first_candidates": [
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          22
+        ],
+        "criticality": 104,
+        "criticality_key": [
+          -104,
+          2,
+          22
+        ],
+        "operation": 1,
+        "route_cells": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "route_size": 22,
+        "terminals": [
+          "P:mT13:M_S:M",
+          "P:q_1:S:X",
+          "P:q_2:S:X"
+        ]
+      },
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          40
+        ],
+        "criticality": 105,
+        "criticality_key": [
+          -105,
+          2,
+          40
+        ],
+        "operation": 2,
+        "route_cells": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ]
+        ],
+        "route_size": 40,
+        "terminals": [
+          "P:mT24:M_S:M",
+          "P:q_0:S:X",
+          "P:q_3:S:X"
+        ]
+      }
+    ],
+    "first_overfull": [
+      [
+        [
+          3,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        2
+      ]
+    ],
+    "first_same_port": false,
+    "first_state_id": "40acb6eb04eb318c58c2daa2c3e255d55d42883e53f4e4ff867eda6024004991",
+    "pair_id": "qaoa-40-s104013-spaced-F2-13872b18b321",
+    "per_policy": {
+      "congestion": {
+        "commits_at_first_exec": [
+          1
+        ],
+        "defers": 111,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 2,
+        "first_commit": [
+          1
+        ],
+        "first_drops": [
+          2
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 644,
+        "most_deferred_agreement": 4,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "7989302c3de56dc37a4ee892fa4e4a2b265ab66a6045a4331e53ba84102d11e9",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                644,
+                35
+              ],
+              [
+                645,
+                39
+              ]
+            ],
+            "chosen": 644,
+            "congestion": 644,
+            "criticality": 644,
+            "drop_index": 0,
+            "step": 456
+          },
+          {
+            "candidate_levels": [
+              [
+                644,
+                35
+              ],
+              [
+                647,
+                38
+              ]
+            ],
+            "chosen": 644,
+            "congestion": 644,
+            "criticality": 644,
+            "drop_index": 0,
+            "step": 457
+          },
+          {
+            "candidate_levels": [
+              [
+                644,
+                35
+              ],
+              [
+                648,
+                33
+              ]
+            ],
+            "chosen": 644,
+            "congestion": 644,
+            "criticality": 648,
+            "drop_index": 0,
+            "step": 458
+          },
+          {
+            "candidate_levels": [
+              [
+                644,
+                35
+              ],
+              [
+                649,
+                37
+              ]
+            ],
+            "chosen": 644,
+            "congestion": 644,
+            "criticality": 644,
+            "drop_index": 0,
+            "step": 459
+          },
+          {
+            "candidate_levels": [
+              [
+                644,
+                35
+              ],
+              [
+                651,
+                36
+              ]
+            ],
+            "chosen": 644,
+            "congestion": 644,
+            "criticality": 644,
+            "drop_index": 0,
+            "step": 460
+          }
+        ],
+        "run_id": "6ab643a5971d6b3f42267f40",
+        "source": "results/followup/B/runs/6ab643a5971d6b3f42267f40/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          "2": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 1,
+          "2": 2
+        },
+        "wait_steps": 0
+      },
+      "criticality": {
+        "commits_at_first_exec": [
+          2
+        ],
+        "defers": 141,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 1,
+        "first_commit": [
+          2
+        ],
+        "first_drops": [
+          1
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 208,
+        "most_deferred_agreement": 2,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "2b070777d6de9c60b0c4b8aeceb48ed5713c561445768dcf7dd448fa8f9582a9",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                219,
+                79
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 208,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 154
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                220,
+                78
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 220,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 155
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                221,
+                77
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 221,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 156
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                222,
+                76
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 222,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 157
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                223,
+                75
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 223,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 158
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                234,
+                81
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 208,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 159
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                235,
+                80
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 235,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 160
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                236,
+                74
+              ]
+            ],
+            "chosen": 208,
+            "congestion": 236,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 161
+          }
+        ],
+        "run_id": "1fdc4fa62926f2e1e4a042d9",
+        "source": "results/followup/B/runs/1fdc4fa62926f2e1e4a042d9/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "2": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 2,
+          "2": 1
+        },
+        "wait_steps": 0
+      }
+    },
+    "supply": "F2",
+    "t_drop": 1,
+    "t_exec": 1,
+    "t_resource": 1,
+    "t_resource_same": 3
+  },
+  "F3": {
+    "congestion_steps": 1012,
+    "criticality_steps": 1012,
+    "delta_pct": 0.0,
+    "delta_steps": 0,
+    "first_candidates": [
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          22
+        ],
+        "criticality": 104,
+        "criticality_key": [
+          -104,
+          2,
+          22
+        ],
+        "operation": 1,
+        "route_cells": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "route_size": 22,
+        "terminals": [
+          "P:mT13:M_S:M",
+          "P:q_1:S:X",
+          "P:q_2:S:X"
+        ]
+      },
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          40
+        ],
+        "criticality": 105,
+        "criticality_key": [
+          -105,
+          2,
+          40
+        ],
+        "operation": 2,
+        "route_cells": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ]
+        ],
+        "route_size": 40,
+        "terminals": [
+          "P:mT24:M_S:M",
+          "P:q_0:S:X",
+          "P:q_3:S:X"
+        ]
+      }
+    ],
+    "first_overfull": [
+      [
+        [
+          3,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        2
+      ]
+    ],
+    "first_same_port": false,
+    "first_state_id": "66236f999b00ec484ee76b17f7d41092f5c27679ce4d69f31dfae2b4e5929553",
+    "pair_id": "qaoa-40-s104013-spaced-F3-f649d485e7bb",
+    "per_policy": {
+      "congestion": {
+        "commits_at_first_exec": [
+          1
+        ],
+        "defers": 1,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 2,
+        "first_commit": [
+          1
+        ],
+        "first_drops": [
+          2
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 2,
+        "most_deferred_agreement": 0,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "50de19127a559b58bee3121247e80962c05275c8a7d82e98f4b5a09bce0e2b72",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                1,
+                104
+              ],
+              [
+                2,
+                105
+              ]
+            ],
+            "chosen": 2,
+            "congestion": 2,
+            "criticality": 1,
+            "drop_index": 0,
+            "step": 1
+          }
+        ],
+        "run_id": "1049a78efeaae9dce00c0920",
+        "source": "results/followup/B/runs/1049a78efeaae9dce00c0920/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "2": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 1,
+          "2": 2
+        },
+        "wait_steps": 0
+      },
+      "criticality": {
+        "commits_at_first_exec": [
+          2
+        ],
+        "defers": 1,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 1,
+        "first_commit": [
+          2
+        ],
+        "first_drops": [
+          1
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 1,
+        "most_deferred_agreement": 0,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "26fd90402a524c3df6e0ac9816f6ddc8dac895d15cfdef89171fe66f866d0e72",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                1,
+                104
+              ],
+              [
+                2,
+                105
+              ]
+            ],
+            "chosen": 1,
+            "congestion": 2,
+            "criticality": 1,
+            "drop_index": 0,
+            "step": 1
+          }
+        ],
+        "run_id": "ceeaeb3c0fe1f2cd0b802625",
+        "source": "results/followup/B/runs/ceeaeb3c0fe1f2cd0b802625/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "2": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 2,
+          "2": 1
+        },
+        "wait_steps": 0
+      }
+    },
+    "supply": "F3",
+    "t_drop": 1,
+    "t_exec": 1,
+    "t_resource": 1,
+    "t_resource_same": 4
+  },
+  "F5": {
+    "congestion_steps": 1686,
+    "criticality_steps": 1686,
+    "delta_pct": 0.0,
+    "delta_steps": 0,
+    "first_candidates": [
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          22
+        ],
+        "criticality": 104,
+        "criticality_key": [
+          -104,
+          2,
+          22
+        ],
+        "operation": 1,
+        "route_cells": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "route_size": 22,
+        "terminals": [
+          "P:mT13:M_S:M",
+          "P:q_1:S:X",
+          "P:q_2:S:X"
+        ]
+      },
+      {
+        "conflict_count": 2,
+        "congestion_key": [
+          2,
+          40
+        ],
+        "criticality": 105,
+        "criticality_key": [
+          -105,
+          2,
+          40
+        ],
+        "operation": 2,
+        "route_cells": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ]
+        ],
+        "route_size": 40,
+        "terminals": [
+          "P:mT24:M_S:M",
+          "P:q_0:S:X",
+          "P:q_3:S:X"
+        ]
+      }
+    ],
+    "first_overfull": [
+      [
+        [
+          3,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        2
+      ]
+    ],
+    "first_same_port": false,
+    "first_state_id": "90946f221af12bb8634994e47f5572a3770bcedc0272af81d48e702e2b41cf43",
+    "pair_id": "qaoa-40-s104013-spaced-limited",
+    "per_policy": {
+      "congestion": {
+        "commits_at_first_exec": [
+          1
+        ],
+        "defers": 1,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 2,
+        "first_commit": [
+          1
+        ],
+        "first_drops": [
+          2
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 2,
+        "most_deferred_agreement": 0,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "af1f3c8de886dd17b3418dec5e38d7ffcedce83e042e87ee00080927108e76a1",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                1,
+                104
+              ],
+              [
+                2,
+                105
+              ]
+            ],
+            "chosen": 2,
+            "congestion": 2,
+            "criticality": 1,
+            "drop_index": 0,
+            "step": 1
+          }
+        ],
+        "run_id": "dd35b9b55402120542dac3cc",
+        "source": "results/followup/A/runs/dd35b9b55402120542dac3cc/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              5
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "2": [
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 1,
+          "2": 2
+        },
+        "wait_steps": 674
+      },
+      "criticality": {
+        "commits_at_first_exec": [
+          2
+        ],
+        "defers": 1,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 1,
+        "first_commit": [
+          2
+        ],
+        "first_drops": [
+          1
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1011
+        ],
+        "most_deferred": 1,
+        "most_deferred_agreement": 0,
+        "most_deferred_level_tie": 0,
+        "raw_sha256": "c352bd7be2decd11be12100f2d2fed6a9909b07424b735b04f3042a18155579f",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                1,
+                104
+              ],
+              [
+                2,
+                105
+              ]
+            ],
+            "chosen": 1,
+            "congestion": 2,
+            "criticality": 1,
+            "drop_index": 0,
+            "step": 1
+          }
+        ],
+        "run_id": "5d02f3d04184e841aebf8dcb",
+        "source": "results/followup/A/runs/5d02f3d04184e841aebf8dcb/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              5
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "2": [
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 2,
+          "2": 1
+        },
+        "wait_steps": 674
+      }
+    },
+    "supply": "F5",
+    "t_drop": 1,
+    "t_exec": 1,
+    "t_resource": 1,
+    "t_resource_same": 6
+  },
+  "U": {
+    "congestion_steps": 730,
+    "criticality_steps": 715,
+    "delta_pct": 2.0547945205479454,
+    "delta_steps": 15,
+    "first_candidates": [
+      {
+        "conflict_count": 1,
+        "congestion_key": [
+          1,
+          13
+        ],
+        "criticality": 104,
+        "criticality_key": [
+          -104,
+          1,
+          13
+        ],
+        "operation": 1,
+        "route_cells": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "route_size": 13,
+        "terminals": [
+          "P:mT1:M_S:M",
+          "P:q_1:S:X",
+          "P:q_2:S:X"
+        ]
+      },
+      {
+        "conflict_count": 1,
+        "congestion_key": [
+          1,
+          15
+        ],
+        "criticality": 105,
+        "criticality_key": [
+          -105,
+          1,
+          15
+        ],
+        "operation": 2,
+        "route_cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ]
+        ],
+        "route_size": 15,
+        "terminals": [
+          "P:mT1:M_S:M",
+          "P:q_0:S:X",
+          "P:q_3:S:X"
+        ]
+      }
+    ],
+    "first_overfull": [
+      [
+        [
+          1,
+          1
+        ],
+        2
+      ]
+    ],
+    "first_same_port": true,
+    "first_state_id": "cf8bddd9f64ec3ea28f547740522c62e8e0f56a1bca9915450f575bc214d5b07",
+    "pair_id": "qaoa-40-s104013-spaced-unlimited",
+    "per_policy": {
+      "congestion": {
+        "commits_at_first_exec": [
+          1
+        ],
+        "defers": 2288,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 2,
+        "first_commit": [
+          1
+        ],
+        "first_drops": [
+          2
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1000
+        ],
+        "most_deferred": 277,
+        "most_deferred_agreement": 6,
+        "most_deferred_level_tie": 3,
+        "raw_sha256": "791c7572bd40503c581ffae31695f8fe05ed5f2985bbc5adc9cf6fb250680369",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                203,
+                80
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 277,
+            "drop_index": 2,
+            "step": 130
+          },
+          {
+            "candidate_levels": [
+              [
+                204,
+                79
+              ],
+              [
+                219,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 277,
+            "drop_index": 2,
+            "step": 131
+          },
+          {
+            "candidate_levels": [
+              [
+                141,
+                81
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 351,
+            "drop_index": 0,
+            "step": 132
+          },
+          {
+            "candidate_levels": [
+              [
+                142,
+                79
+              ],
+              [
+                154,
+                80
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 277,
+            "drop_index": 2,
+            "step": 133
+          },
+          {
+            "candidate_levels": [
+              [
+                154,
+                80
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 277,
+            "drop_index": 3,
+            "step": 134
+          },
+          {
+            "candidate_levels": [
+              [
+                155,
+                79
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 277,
+            "drop_index": 2,
+            "step": 135
+          },
+          {
+            "candidate_levels": [
+              [
+                156,
+                78
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 156,
+            "drop_index": 3,
+            "step": 136
+          },
+          {
+            "candidate_levels": [
+              [
+                157,
+                74
+              ],
+              [
+                179,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 157,
+            "drop_index": 3,
+            "step": 137
+          },
+          {
+            "candidate_levels": [
+              [
+                179,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 179,
+            "drop_index": 4,
+            "step": 138
+          },
+          {
+            "candidate_levels": [
+              [
+                143,
+                78
+              ],
+              [
+                180,
+                77
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 180,
+            "drop_index": 2,
+            "step": 139
+          },
+          {
+            "candidate_levels": [
+              [
+                158,
+                72
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 158,
+            "drop_index": 1,
+            "step": 140
+          },
+          {
+            "candidate_levels": [
+              [
+                143,
+                78
+              ],
+              [
+                159,
+                70
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 159,
+            "drop_index": 0,
+            "step": 141
+          },
+          {
+            "candidate_levels": [
+              [
+                143,
+                78
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 351,
+            "drop_index": 0,
+            "step": 142
+          },
+          {
+            "candidate_levels": [
+              [
+                144,
+                76
+              ],
+              [
+                164,
+                77
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 351,
+            "drop_index": 1,
+            "step": 143
+          },
+          {
+            "candidate_levels": [
+              [
+                145,
+                73
+              ],
+              [
+                164,
+                77
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 145,
+            "drop_index": 0,
+            "step": 144
+          },
+          {
+            "candidate_levels": [
+              [
+                146,
+                72
+              ],
+              [
+                164,
+                77
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 146,
+            "drop_index": 1,
+            "step": 145
+          },
+          {
+            "candidate_levels": [
+              [
+                147,
+                71
+              ],
+              [
+                164,
+                77
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 147,
+            "drop_index": 0,
+            "step": 146
+          },
+          {
+            "candidate_levels": [
+              [
+                148,
+                70
+              ],
+              [
+                164,
+                77
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 148,
+            "drop_index": 0,
+            "step": 147
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                164,
+                77
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 3,
+            "step": 148
+          },
+          {
+            "candidate_levels": [
+              [
+                149,
+                67
+              ],
+              [
+                160,
+                69
+              ],
+              [
+                165,
+                75
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 149,
+            "drop_index": 2,
+            "step": 149
+          },
+          {
+            "candidate_levels": [
+              [
+                165,
+                75
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 165,
+            "drop_index": 4,
+            "step": 150
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                166,
+                74
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 1,
+            "step": 151
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                167,
+                73
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 4,
+            "step": 152
+          },
+          {
+            "candidate_levels": [
+              [
+                168,
+                72
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 168,
+            "drop_index": 3,
+            "step": 153
+          },
+          {
+            "candidate_levels": [
+              [
+                150,
+                66
+              ],
+              [
+                160,
+                69
+              ],
+              [
+                169,
+                71
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 150,
+            "drop_index": 2,
+            "step": 154
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                169,
+                71
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 1,
+            "step": 155
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                170,
+                70
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 1,
+            "step": 156
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                171,
+                69
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 0,
+            "step": 157
+          },
+          {
+            "candidate_levels": [
+              [
+                160,
+                69
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 160,
+            "drop_index": 0,
+            "step": 158
+          },
+          {
+            "candidate_levels": [
+              [
+                172,
+                68
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 172,
+            "drop_index": 1,
+            "step": 159
+          },
+          {
+            "candidate_levels": [
+              [
+                173,
+                67
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 173,
+            "drop_index": 1,
+            "step": 160
+          },
+          {
+            "candidate_levels": [
+              [
+                174,
+                65
+              ],
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 174,
+            "drop_index": 0,
+            "step": 161
+          },
+          {
+            "candidate_levels": [
+              [
+                175,
+                61
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 175,
+            "drop_index": 1,
+            "step": 162
+          },
+          {
+            "candidate_levels": [
+              [
+                181,
+                76
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 351,
+            "drop_index": 0,
+            "step": 163
+          },
+          {
+            "candidate_levels": [
+              [
+                182,
+                71
+              ],
+              [
+                192,
+                75
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 182,
+            "drop_index": 2,
+            "step": 164
+          },
+          {
+            "candidate_levels": [
+              [
+                183,
+                70
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 183,
+            "drop_index": 1,
+            "step": 165
+          },
+          {
+            "candidate_levels": [
+              [
+                184,
+                67
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 184,
+            "drop_index": 3,
+            "step": 166
+          },
+          {
+            "candidate_levels": [
+              [
+                185,
+                66
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 185,
+            "drop_index": 2,
+            "step": 167
+          },
+          {
+            "candidate_levels": [
+              [
+                186,
+                65
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 186,
+            "drop_index": 2,
+            "step": 168
+          },
+          {
+            "candidate_levels": [
+              [
+                187,
+                64
+              ],
+              [
+                192,
+                75
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 187,
+            "drop_index": 1,
+            "step": 169
+          },
+          {
+            "candidate_levels": [
+              [
+                188,
+                60
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 188,
+            "drop_index": 2,
+            "step": 170
+          },
+          {
+            "candidate_levels": [
+              [
+                189,
+                59
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 189,
+            "drop_index": 2,
+            "step": 171
+          },
+          {
+            "candidate_levels": [
+              [
+                192,
+                75
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 192,
+            "drop_index": 2,
+            "step": 172
+          },
+          {
+            "candidate_levels": [
+              [
+                193,
+                74
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 193,
+            "drop_index": 1,
+            "step": 173
+          },
+          {
+            "candidate_levels": [
+              [
+                194,
+                72
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 194,
+            "drop_index": 1,
+            "step": 174
+          },
+          {
+            "candidate_levels": [
+              [
+                195,
+                69
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 195,
+            "drop_index": 0,
+            "step": 175
+          },
+          {
+            "candidate_levels": [
+              [
+                196,
+                65
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 196,
+            "drop_index": 1,
+            "step": 176
+          },
+          {
+            "candidate_levels": [
+              [
+                197,
+                64
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 197,
+            "drop_index": 0,
+            "step": 177
+          },
+          {
+            "candidate_levels": [
+              [
+                198,
+                63
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 198,
+            "drop_index": 0,
+            "step": 178
+          },
+          {
+            "candidate_levels": [
+              [
+                199,
+                62
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 199,
+            "drop_index": 2,
+            "step": 179
+          },
+          {
+            "candidate_levels": [
+              [
+                200,
+                61
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 200,
+            "drop_index": 0,
+            "step": 180
+          },
+          {
+            "candidate_levels": [
+              [
+                201,
+                59
+              ],
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 201,
+            "drop_index": 0,
+            "step": 181
+          },
+          {
+            "candidate_levels": [
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ],
+              [
+                351,
+                76
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 351,
+            "drop_index": 0,
+            "step": 182
+          },
+          {
+            "candidate_levels": [
+              [
+                204,
+                79
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 277,
+            "drop_index": 0,
+            "step": 183
+          },
+          {
+            "candidate_levels": [
+              [
+                205,
+                78
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 220,
+            "drop_index": 0,
+            "step": 184
+          },
+          {
+            "candidate_levels": [
+              [
+                206,
+                77
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 206,
+            "drop_index": 0,
+            "step": 185
+          },
+          {
+            "candidate_levels": [
+              [
+                207,
+                74
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 207,
+            "drop_index": 0,
+            "step": 186
+          },
+          {
+            "candidate_levels": [
+              [
+                208,
+                73
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 208,
+            "drop_index": 0,
+            "step": 187
+          },
+          {
+            "candidate_levels": [
+              [
+                209,
+                71
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 209,
+            "drop_index": 0,
+            "step": 188
+          },
+          {
+            "candidate_levels": [
+              [
+                210,
+                70
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 210,
+            "drop_index": 0,
+            "step": 189
+          },
+          {
+            "candidate_levels": [
+              [
+                211,
+                69
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 211,
+            "drop_index": 0,
+            "step": 190
+          },
+          {
+            "candidate_levels": [
+              [
+                212,
+                68
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 212,
+            "drop_index": 0,
+            "step": 191
+          },
+          {
+            "candidate_levels": [
+              [
+                213,
+                63
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 213,
+            "drop_index": 1,
+            "step": 192
+          },
+          {
+            "candidate_levels": [
+              [
+                214,
+                62
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 214,
+            "drop_index": 0,
+            "step": 193
+          },
+          {
+            "candidate_levels": [
+              [
+                215,
+                61
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 215,
+            "drop_index": 0,
+            "step": 194
+          },
+          {
+            "candidate_levels": [
+              [
+                216,
+                60
+              ],
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 216,
+            "drop_index": 0,
+            "step": 195
+          },
+          {
+            "candidate_levels": [
+              [
+                217,
+                58
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 217,
+            "drop_index": 1,
+            "step": 196
+          },
+          {
+            "candidate_levels": [
+              [
+                218,
+                57
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 218,
+            "drop_index": 1,
+            "step": 197
+          },
+          {
+            "candidate_levels": [
+              [
+                220,
+                78
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 220,
+            "drop_index": 0,
+            "step": 198
+          },
+          {
+            "candidate_levels": [
+              [
+                221,
+                77
+              ],
+              [
+                261,
+                77
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 261,
+            "drop_index": 0,
+            "step": 199
+          },
+          {
+            "candidate_levels": [
+              [
+                262,
+                75
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 262,
+            "drop_index": 1,
+            "step": 200
+          },
+          {
+            "candidate_levels": [
+              [
+                221,
+                77
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 221,
+            "drop_index": 0,
+            "step": 201
+          },
+          {
+            "candidate_levels": [
+              [
+                222,
+                76
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 222,
+            "drop_index": 0,
+            "step": 202
+          },
+          {
+            "candidate_levels": [
+              [
+                223,
+                75
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 223,
+            "drop_index": 1,
+            "step": 203
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                245,
+                75
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 1,
+            "step": 204
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                263,
+                74
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 1,
+            "step": 205
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                236,
+                74
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 0,
+            "step": 206
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                246,
+                72
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 1,
+            "step": 207
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                237,
+                73
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 0,
+            "step": 208
+          },
+          {
+            "candidate_levels": [
+              [
+                238,
+                72
+              ],
+              [
+                264,
+                72
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 264,
+            "drop_index": 1,
+            "step": 209
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                239,
+                67
+              ],
+              [
+                247,
+                71
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 239,
+            "drop_index": 1,
+            "step": 210
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                247,
+                71
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 2,
+            "step": 211
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                248,
+                70
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 2,
+            "step": 212
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                249,
+                68
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 2,
+            "step": 213
+          },
+          {
+            "candidate_levels": [
+              [
+                240,
+                61
+              ],
+              [
+                264,
+                72
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 240,
+            "drop_index": 1,
+            "step": 214
+          },
+          {
+            "candidate_levels": [
+              [
+                224,
+                68
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 224,
+            "drop_index": 1,
+            "step": 215
+          },
+          {
+            "candidate_levels": [
+              [
+                225,
+                64
+              ],
+              [
+                264,
+                72
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 225,
+            "drop_index": 1,
+            "step": 216
+          },
+          {
+            "candidate_levels": [
+              [
+                226,
+                62
+              ],
+              [
+                264,
+                72
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 226,
+            "drop_index": 1,
+            "step": 217
+          },
+          {
+            "candidate_levels": [
+              [
+                250,
+                67
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 250,
+            "drop_index": 2,
+            "step": 218
+          },
+          {
+            "candidate_levels": [
+              [
+                227,
+                61
+              ],
+              [
+                264,
+                72
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 227,
+            "drop_index": 1,
+            "step": 219
+          },
+          {
+            "candidate_levels": [
+              [
+                227,
+                61
+              ],
+              [
+                265,
+                71
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 227,
+            "drop_index": 1,
+            "step": 220
+          },
+          {
+            "candidate_levels": [
+              [
+                228,
+                60
+              ],
+              [
+                251,
+                66
+              ],
+              [
+                265,
+                71
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 228,
+            "drop_index": 0,
+            "step": 221
+          },
+          {
+            "candidate_levels": [
+              [
+                229,
+                59
+              ],
+              [
+                265,
+                71
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 229,
+            "drop_index": 1,
+            "step": 222
+          },
+          {
+            "candidate_levels": [
+              [
+                230,
+                58
+              ],
+              [
+                265,
+                71
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 230,
+            "drop_index": 2,
+            "step": 223
+          },
+          {
+            "candidate_levels": [
+              [
+                251,
+                66
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 251,
+            "drop_index": 2,
+            "step": 224
+          },
+          {
+            "candidate_levels": [
+              [
+                232,
+                56
+              ],
+              [
+                241,
+                58
+              ],
+              [
+                252,
+                63
+              ],
+              [
+                277,
+                79
+              ]
+            ],
+            "chosen": 277,
+            "congestion": 277,
+            "criticality": 232,
+            "drop_index": 1,
+            "step": 225
+          }
+        ],
+        "run_id": "5b2f0906dfb1b79e7e924c74",
+        "source": "results/followup/A/runs/5b2f0906dfb1b79e7e924c74/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              14
+            ]
+          ],
+          "2": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 1,
+          "2": 2
+        },
+        "wait_steps": null
+      },
+      "criticality": {
+        "commits_at_first_exec": [
+          2
+        ],
+        "defers": 8074,
+        "first_admitted": [
+          1,
+          2
+        ],
+        "first_choice": 1,
+        "first_commit": [
+          2
+        ],
+        "first_drops": [
+          1
+        ],
+        "first_ready": [
+          1,
+          2
+        ],
+        "last_commit": [
+          1000
+        ],
+        "most_deferred": 832,
+        "most_deferred_agreement": 16,
+        "most_deferred_level_tie": 8,
+        "raw_sha256": "cd506db51ad0c830401fd8f7c3d4fe47e3f69d48077adfc3d10803acc71a6d3f",
+        "repeat_events": [
+          {
+            "candidate_levels": [
+              [
+                595,
+                32
+              ],
+              [
+                596,
+                32
+              ],
+              [
+                629,
+                33
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                776,
+                33
+              ],
+              [
+                797,
+                33
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 0,
+            "step": 520
+          },
+          {
+            "candidate_levels": [
+              [
+                595,
+                32
+              ],
+              [
+                596,
+                32
+              ],
+              [
+                629,
+                33
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                797,
+                33
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 0,
+            "step": 521
+          },
+          {
+            "candidate_levels": [
+              [
+                595,
+                32
+              ],
+              [
+                596,
+                32
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                659,
+                32
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                797,
+                33
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 0,
+            "step": 522
+          },
+          {
+            "candidate_levels": [
+              [
+                595,
+                32
+              ],
+              [
+                596,
+                32
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                659,
+                32
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                798,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 653,
+            "criticality": 832,
+            "drop_index": 0,
+            "step": 523
+          },
+          {
+            "candidate_levels": [
+              [
+                595,
+                32
+              ],
+              [
+                596,
+                32
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                659,
+                32
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 777,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 524
+          },
+          {
+            "candidate_levels": [
+              [
+                595,
+                32
+              ],
+              [
+                614,
+                31
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                659,
+                32
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 684,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 525
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                659,
+                32
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                721,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 836,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 526
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                659,
+                32
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 836,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 527
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                660,
+                31
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                733,
+                32
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 653,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 528
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                653,
+                32
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                660,
+                31
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 777,
+            "criticality": 832,
+            "drop_index": 0,
+            "step": 529
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                657,
+                31
+              ],
+              [
+                660,
+                31
+              ],
+              [
+                684,
+                32
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 530
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                657,
+                31
+              ],
+              [
+                660,
+                31
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                777,
+                32
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 531
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                657,
+                31
+              ],
+              [
+                660,
+                31
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                802,
+                31
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                836,
+                32
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 836,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 532
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                657,
+                31
+              ],
+              [
+                660,
+                31
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                802,
+                31
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 533
+          },
+          {
+            "candidate_levels": [
+              [
+                614,
+                31
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                657,
+                31
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                802,
+                31
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 802,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 534
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                657,
+                31
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                802,
+                31
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 755,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 535
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                661,
+                30
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                802,
+                31
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 755,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 536
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                661,
+                30
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                734,
+                31
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 685,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 537
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                661,
+                30
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                755,
+                31
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 538
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                661,
+                30
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                842,
+                31
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 539
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                661,
+                30
+              ],
+              [
+                685,
+                31
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 540
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                661,
+                30
+              ],
+              [
+                686,
+                30
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 846,
+            "criticality": 832,
+            "drop_index": 1,
+            "step": 541
+          },
+          {
+            "candidate_levels": [
+              [
+                615,
+                30
+              ],
+              [
+                654,
+                30
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                686,
+                30
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 756,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 542
+          },
+          {
+            "candidate_levels": [
+              [
+                654,
+                30
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                686,
+                30
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 543
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                686,
+                30
+              ],
+              [
+                735,
+                30
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 544
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                686,
+                30
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 545
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                846,
+                30
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 736,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 546
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                756,
+                30
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 703,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 547
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                757,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                803,
+                30
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 703,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 548
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                664,
+                29
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                757,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                847,
+                29
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 736,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 549
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                662,
+                29
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                757,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                847,
+                29
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 550
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                757,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                847,
+                29
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 823,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 551
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                757,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 687,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 552
+          },
+          {
+            "candidate_levels": [
+              [
+                655,
+                29
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 703,
+            "criticality": 832,
+            "drop_index": 4,
+            "step": 553
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                736,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 687,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 554
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                687,
+                29
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 703,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 555
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                703,
+                29
+              ],
+              [
+                722,
+                28
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 703,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 556
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                722,
+                28
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                823,
+                29
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 557
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                722,
+                28
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                778,
+                29
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                827,
+                28
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 558
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                722,
+                28
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                779,
+                28
+              ],
+              [
+                804,
+                29
+              ],
+              [
+                827,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 559
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                665,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                722,
+                28
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                779,
+                28
+              ],
+              [
+                808,
+                28
+              ],
+              [
+                827,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 4,
+            "step": 560
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                722,
+                28
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                779,
+                28
+              ],
+              [
+                808,
+                28
+              ],
+              [
+                827,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 779,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 561
+          },
+          {
+            "candidate_levels": [
+              [
+                663,
+                28
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                779,
+                28
+              ],
+              [
+                808,
+                28
+              ],
+              [
+                827,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 779,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 562
+          },
+          {
+            "candidate_levels": [
+              [
+                666,
+                27
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                779,
+                28
+              ],
+              [
+                808,
+                28
+              ],
+              [
+                827,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 563
+          },
+          {
+            "candidate_levels": [
+              [
+                666,
+                27
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                779,
+                28
+              ],
+              [
+                808,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 7,
+            "step": 564
+          },
+          {
+            "candidate_levels": [
+              [
+                666,
+                27
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                808,
+                28
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 565
+          },
+          {
+            "candidate_levels": [
+              [
+                666,
+                27
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                737,
+                28
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 737,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 566
+          },
+          {
+            "candidate_levels": [
+              [
+                666,
+                27
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                738,
+                27
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                848,
+                28
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 738,
+            "criticality": 832,
+            "drop_index": 7,
+            "step": 567
+          },
+          {
+            "candidate_levels": [
+              [
+                666,
+                27
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                738,
+                27
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                850,
+                27
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 688,
+            "criticality": 832,
+            "drop_index": 7,
+            "step": 568
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                704,
+                27
+              ],
+              [
+                738,
+                27
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                850,
+                27
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 809,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 569
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                688,
+                27
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                738,
+                27
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                850,
+                27
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 738,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 570
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                738,
+                27
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                850,
+                27
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 837,
+            "criticality": 832,
+            "drop_index": 4,
+            "step": 571
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                739,
+                26
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                850,
+                27
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 809,
+            "criticality": 832,
+            "drop_index": 4,
+            "step": 572
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                723,
+                25
+              ],
+              [
+                739,
+                26
+              ],
+              [
+                809,
+                27
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 809,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 573
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                739,
+                26
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                837,
+                27
+              ],
+              [
+                855,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 705,
+            "criticality": 832,
+            "drop_index": 4,
+            "step": 574
+          },
+          {
+            "candidate_levels": [
+              [
+                667,
+                26
+              ],
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                723,
+                25
+              ],
+              [
+                739,
+                26
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ],
+              [
+                855,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 689,
+            "criticality": 832,
+            "drop_index": 3,
+            "step": 575
+          },
+          {
+            "candidate_levels": [
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                739,
+                26
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ],
+              [
+                855,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 705,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 576
+          },
+          {
+            "candidate_levels": [
+              [
+                668,
+                25
+              ],
+              [
+                669,
+                25
+              ],
+              [
+                689,
+                26
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                723,
+                25
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ],
+              [
+                855,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 2,
+            "step": 577
+          },
+          {
+            "candidate_levels": [
+              [
+                705,
+                26
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ],
+              [
+                855,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 849,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 578
+          },
+          {
+            "candidate_levels": [
+              [
+                669,
+                25
+              ],
+              [
+                690,
+                25
+              ],
+              [
+                705,
+                26
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 849,
+            "criticality": 832,
+            "drop_index": 4,
+            "step": 579
+          },
+          {
+            "candidate_levels": [
+              [
+                669,
+                25
+              ],
+              [
+                740,
+                25
+              ],
+              [
+                810,
+                26
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 810,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 580
+          },
+          {
+            "candidate_levels": [
+              [
+                740,
+                25
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                849,
+                26
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 849,
+            "criticality": 832,
+            "drop_index": 8,
+            "step": 581
+          },
+          {
+            "candidate_levels": [
+              [
+                669,
+                25
+              ],
+              [
+                740,
+                25
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 8,
+            "step": 582
+          },
+          {
+            "candidate_levels": [
+              [
+                706,
+                25
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                856,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 8,
+            "step": 583
+          },
+          {
+            "candidate_levels": [
+              [
+                668,
+                25
+              ],
+              [
+                690,
+                25
+              ],
+              [
+                740,
+                25
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                861,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 584
+          },
+          {
+            "candidate_levels": [
+              [
+                690,
+                25
+              ],
+              [
+                706,
+                25
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                861,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 585
+          },
+          {
+            "candidate_levels": [
+              [
+                706,
+                25
+              ],
+              [
+                723,
+                25
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 586
+          },
+          {
+            "candidate_levels": [
+              [
+                706,
+                25
+              ],
+              [
+                832,
+                25
+              ],
+              [
+                861,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 587
+          },
+          {
+            "candidate_levels": [
+              [
+                668,
+                25
+              ],
+              [
+                706,
+                25
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 5,
+            "step": 588
+          },
+          {
+            "candidate_levels": [
+              [
+                706,
+                25
+              ],
+              [
+                832,
+                25
+              ]
+            ],
+            "chosen": 832,
+            "congestion": 832,
+            "criticality": 832,
+            "drop_index": 6,
+            "step": 589
+          }
+        ],
+        "run_id": "03dd1af6cd5376267ab334b2",
+        "source": "results/followup/A/runs/03dd1af6cd5376267ab334b2/attempt-001/raw.json.gz",
+        "successors": {
+          "1": [
+            [
+              3,
+              5
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "2": [
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        },
+        "target_times": {
+          "1": 2,
+          "2": 1
+        },
+        "wait_steps": null
+      }
+    },
+    "supply": "U",
+    "t_drop": 1,
+    "t_exec": 1,
+    "t_resource": 1,
+    "t_resource_same": 322
+  }
+}

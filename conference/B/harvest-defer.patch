@@ -1,0 +1,316 @@
+diff --git a/src/harvest/layout/engine.py b/src/harvest/layout/engine.py
+index 9e9992e..4d03dcb 100644
+--- a/src/harvest/layout/engine.py
++++ b/src/harvest/layout/engine.py
+@@ -778,6 +778,10 @@ class LayoutEngine:
+         prune_cycles: bool = True,
+         greedy_order: str = "min_size",
+         seed: int | None = None,
++        operation_ids=None,
++        criticalities=None,
++        defer_policy="congestion",
++        observe_drop=None,
+     ):
+         """HARVEST negotiated-congestion Steiner forest packer.
+ 
+@@ -795,11 +799,9 @@ class LayoutEngine:
+            routing nodes) reaches zero, *or* the score fails to improve
+            for ``stagnation_limit`` consecutive iterations.
+ 
+-        Everything else — the node-cost model (``alpha`` × present usage +
+-        ``beta`` × history), the history-penalty accumulator, the final
+-        greedy-drop phase, and the remaining-graph commit — is identical to
+-        ``steiner_packing_pathfinder`` so that both algorithms are
+-        directly comparable in benchmarks.
++        The node-cost model (``alpha`` × present usage + ``beta`` × history)
++        and remaining-graph commit match ``steiner_packing_pathfinder``.
++        Only final dropping uses the supplied defer policy.
+ 
+         Args:
+             graph: adjacency list {node: [(nbr, w), ...]}.
+@@ -812,7 +814,11 @@ class LayoutEngine:
+                 improve for this many consecutive iterations.
+             prune_cycles: forwarded to ``steiner_tree``.
+             greedy_order: "min_size", "max_size", or "original".
+-            seed: optional RNG seed (affects drop-phase tie-breaking only).
++            seed: optional seed for the upstream global RNG initialization.
++            operation_ids: operation occurrences in terminal_sets order.
++            criticalities: bottom level for each operation ID.
++            defer_policy: "congestion" or "criticality" for final dropping.
++            observe_drop: optional callback receiving the state before each drop.
+ 
+         Returns:
+             results: list[dict] at the same positions as *terminal_sets*.
+@@ -832,6 +838,15 @@ class LayoutEngine:
+                                                    #   | "max_iters"
+                 }
+         """
++        if defer_policy not in ("congestion", "criticality"):
++            raise ValueError(f"Unknown Harvest defer policy: {defer_policy}")
++        if operation_ids is not None and len(operation_ids) != len(terminal_sets):
++            raise ValueError("Each Harvest terminal set must have one operation ID")
++        if (defer_policy == "criticality" or observe_drop is not None) and (
++            operation_ids is None or criticalities is None
++        ):
++            raise ValueError("Criticality and drop diagnostics require route-aligned IDs and bottom levels")
++
+         if seed is not None:
+             random.seed(seed)
+ 
+@@ -1008,7 +1023,6 @@ class LayoutEngine:
+                     history[n] += (c - capacity)
+ 
+         # --- Final conflict resolution: drop nets until capacity respected ---
+-        # (Identical to steiner_packing_pathfinder.)
+ 
+         def current_overfull_nodes():
+             return {n for n, c in usage.items() if c > capacity}
+@@ -1018,26 +1032,60 @@ class LayoutEngine:
+ 
+         while overfull:
+             best_i = None
+-            best_score = (-1, -1)
++            best_score = None
++            candidates = [] if observe_drop is not None else None
+ 
+             for i, terminals in indexed_sets:
+-                if i in dropped:
+-                    continue
+-                if not routes[i] or not routes[i].get("success", False):
++                if i in dropped or not routes[i] or not routes[i].get("success", False):
+                     continue
+ 
+                 rnodes = _routing_nodes_used(routes[i]["sol_nodes"], terminals)
+-                conflict_count = sum(1 for n in rnodes if n in overfull)
+-                route_size = len(rnodes)
++                conflict_count = len(rnodes.intersection(overfull))
++                if not conflict_count:
++                    continue
+ 
+-                score = (conflict_count, route_size)
+-                if score > best_score:
++                congestion_key = (conflict_count, len(rnodes))
++                score = congestion_key
++                if defer_policy == "criticality":
++                    score = (-criticalities[operation_ids[i]], *congestion_key)
++                if best_score is None or score > best_score:
+                     best_score = score
+                     best_i = i
+-
+-            if best_i is None or best_score[0] <= 0:
++                if candidates is not None:
++                    operation = operation_ids[i]
++                    candidates.append({
++                        "operation": operation,
++                        "criticality": criticalities[operation],
++                        "conflict_count": conflict_count,
++                        "route_size": len(rnodes),
++                        "route_cells": sorted(rnodes),
++                        "terminals": list(terminals),
++                        "congestion_key": congestion_key,
++                        "criticality_key": (-criticalities[operation], *congestion_key),
++                    })
++
++            if best_i is None:
+                 break
+ 
++            if candidates is not None:
++                observe_drop({
++                    "drop_index": len(dropped),
++                    "active_routes": [
++                        {
++                            "operation": operation_ids[i],
++                            "terminals": list(terminals),
++                            "route_cells": sorted(_routing_nodes_used(routes[i]["sol_nodes"], terminals)),
++                        }
++                        for i, terminals in indexed_sets
++                        if i not in dropped and routes[i] and routes[i].get("success", False)
++                    ],
++                    "overfull": [(cell, usage[cell]) for cell in sorted(overfull)],
++                    "candidates": candidates,
++                    "congestion": max(candidates, key=lambda row: row["congestion_key"])["operation"],
++                    "criticality": max(candidates, key=lambda row: row["criticality_key"])["operation"],
++                    "chosen": operation_ids[best_i],
++                })
++
+             terminals = routes[best_i]["terminal_set"]
+             rnodes = _routing_nodes_used(routes[best_i]["sol_nodes"], terminals)
+             for n in rnodes:
+diff --git a/src/harvest/routing/processor.py b/src/harvest/routing/processor.py
+index 69e43f2..47a8f27 100644
+--- a/src/harvest/routing/processor.py
++++ b/src/harvest/routing/processor.py
+@@ -425,14 +425,19 @@ class DAGProcessor:
+     # DAG-level processing
+     # ------------------------------------------------------------------
+ 
+-    def process_entire_dag(self, dag, visualize_each_step=False, mode="steiner_tree"):
++    def process_entire_dag(
++        self, dag, visualize_each_step=False, mode="steiner_tree", *,
++        harvest_defer_policy="congestion", harvest_observer=None,
++    ):
+         """
+         Process the entire DAG, node by node, in topological order.
+ 
+         Args:
+             dag: The DAG circuit to process
+             visualize_each_step: Whether to visualize each Steiner solution
+-            mode: "steiner_tree", "steiner_packing", or "steiner_pathfinder"
++            mode: scheduler selected by the dispatch below.
++            harvest_defer_policy: final-drop policy for mode="harvest".
++            harvest_observer: optional callback for Harvest diagnostic records.
+ 
+         Returns:
+             list: Results from processing all nodes
+@@ -446,7 +451,10 @@ class DAGProcessor:
+         elif mode == "steiner_adaptive":
+             return process_dag_adaptive(self, dag, visualize_each_step=visualize_each_step)
+         elif mode == "harvest":
+-            return process_dag_with_harvest(self, dag, visualize_each_step)
++            return process_dag_with_harvest(
++                self, dag, visualize_each_step,
++                defer_policy=harvest_defer_policy, observer=harvest_observer,
++            )
+         elif mode == "ilp_steiner_packing":
+             from .scheduler import process_dag_with_ilp_packing
+             from .ilp_steiner_packing import ILPConfig
+diff --git a/src/harvest/routing/scheduler.py b/src/harvest/routing/scheduler.py
+index db76c00..fe9298d 100644
+--- a/src/harvest/routing/scheduler.py
++++ b/src/harvest/routing/scheduler.py
+@@ -3,6 +3,9 @@ DAG traversal and time-step scheduling strategies for routing.
+ """
+ 
+ import logging
++from time import perf_counter
++
++from .criticality import bottom_levels, operation_ids
+ 
+ from harvest.compilation.utils import node_needs_magic_state
+ 
+@@ -683,7 +686,8 @@ def _process_time_step_with_pathfinder(processor, dag, ready_nodes, time_step, w
+ 
+ def _process_time_step_with_harvest(
+     processor, dag, ready_nodes, time_step, working_graph,
+-    visualize_each_step, ready_terminals=None
++    visualize_each_step, ready_terminals=None, *, ids=None,
++    criticalities=None, defer_policy="congestion", observer=None
+ ):
+     """Process one time step using the HARVEST negotiated-congestion router.
+ 
+@@ -703,6 +707,14 @@ def _process_time_step_with_harvest(
+         logger.warning(f"No valid terminal sets for time step {time_step}")
+         return []
+ 
++    # _prepare_terminal_sets appends one set per entry of this insertion-ordered
++    # mapping. Failed routes and drops retain their positions in the packer.
++    route_ids = [ids[node._node_id] for node in node_to_terminals] if ids is not None else None
++    observe_drop = None
++    if observer is not None:
++        def observe_drop(state):
++            observer("drop", {"step": time_step, **state})
++
+     logger.info(f"Running HARVEST on {len(terminal_sets)} terminal sets")
+     packing_results, _, harvest_stats = processor.eng.steiner_packing_harvest(
+         working_graph,
+@@ -712,6 +724,10 @@ def _process_time_step_with_harvest(
+         beta=1.5,
+         stagnation_limit=2,
+         greedy_order="min_size",
++        operation_ids=route_ids,
++        criticalities=criticalities,
++        defer_policy=defer_policy,
++        observe_drop=observe_drop,
+     )
+     logger.info(
+         f"HARVEST step {time_step}: iters={harvest_stats['iterations']}, "
+@@ -724,6 +740,17 @@ def _process_time_step_with_harvest(
+         processor, ready_nodes, node_to_terminals, packing_results, time_step
+     )
+ 
++    if observer is not None:
++        observer("packing", {
++            "step": time_step,
++            "stats": harvest_stats,
++            "routes": [
++                {"operation": ids[row["node"]._node_id], "success": row["success"],
++                 "error": row.get("error"), "terminals": row["all_terminals"]}
++                for row in time_step_results
++            ],
++        })
++
+     # Attach HARVEST-specific metadata to every result in this time step.
+     for r in time_step_results:
+         r['harvest_stats'] = harvest_stats
+@@ -744,7 +771,9 @@ def _process_time_step_with_harvest(
+     return time_step_results
+ 
+ 
+-def process_dag_with_harvest(processor, dag, visualize_each_step=False):
++def process_dag_with_harvest(
++    processor, dag, visualize_each_step=False, *, defer_policy="congestion", observer=None
++):
+     """Process DAG using HARVEST — a Pathfinder-derived negotiated-congestion
+     scheduler with two runtime-focused improvements:
+ 
+@@ -784,6 +813,16 @@ def process_dag_with_harvest(processor, dag, visualize_each_step=False):
+     idle_streak = 0
+     all_op_nodes = list(dag.op_nodes())
+     factory = processor.magic_source
++    if defer_policy not in ("congestion", "criticality"):
++        raise ValueError(f"Unknown Harvest defer policy: {defer_policy}")
++    ids = criticalities = None
++    if defer_policy == "criticality" or observer is not None:
++        ids = operation_ids(all_op_nodes)
++        criticality_start = perf_counter()
++        criticalities = bottom_levels(dag, ids)
++        if observer is not None:
++            observer("criticality", {"seconds": perf_counter() - criticality_start,
++                                     "levels": criticalities})
+ 
+     while len(processed_nodes) < len(all_op_nodes):
+         logger.info(f"=== Time Step {time_step} ===")
+@@ -809,6 +848,14 @@ def process_dag_with_harvest(processor, dag, visualize_each_step=False):
+             ready_nodes, factory, ready_terminals
+         )
+ 
++        if observer is not None:
++            observer("admission", {
++                "step": time_step,
++                "ready": [ids[node._node_id] for node in ready_nodes],
++                "admitted": [ids[node._node_id] for node in executable_nodes],
++                "ready_terminals": ready_terminals,
++            })
++
+         if not executable_nodes:
+             if factory:
+                 factory.record_wait_cycle()
+@@ -837,6 +884,7 @@ def process_dag_with_harvest(processor, dag, visualize_each_step=False):
+         time_step_results = _process_time_step_with_harvest(
+             processor, dag, executable_nodes, time_step, working_graph,
+             visualize_each_step, ready_terminals=ready_terminals,
++            ids=ids, criticalities=criticalities, defer_policy=defer_policy, observer=observer,
+         )
+ 
+         successful_nodes = []
+diff --git a/src/harvest/routing/criticality.py b/src/harvest/routing/criticality.py
+new file mode 100644
+index 0000000..756702d
+--- /dev/null
++++ b/src/harvest/routing/criticality.py
+@@ -0,0 +1,15 @@
++"""Dependency information for Harvest's fixed PCB operation DAG."""
++
++
++def operation_ids(op_nodes):
++    """Number operation occurrences in the input DAG's operation order."""
++    return {node._node_id: index for index, node in enumerate(op_nodes)}
++
++
++def bottom_levels(dag, ids):
++    """Return unit-duration bottom levels indexed by operation occurrence."""
++    levels = {}
++    for node in reversed(list(dag.topological_op_nodes())):
++        successors = (ids[succ._node_id] for succ in dag.successors(node) if hasattr(succ, "op"))
++        levels[ids[node._node_id]] = 1 + max((levels[succ] for succ in successors), default=0)
++    return levels

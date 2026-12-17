@@ -1,0 +1,20 @@
+{
+  "action_table": "7d02536de2cc3899ff3f99bb4a6cd3fab5a73827191d1c81518b8a08f0e608f6",
+  "artifacts": {
+    "results/followup/G2c/NEW/actions.csv": "7d02536de2cc3899ff3f99bb4a6cd3fab5a73827191d1c81518b8a08f0e608f6"
+  },
+  "completed": "2026-12-17T08:30:33.182721+00:00",
+  "lock_id": "27733dedd30d68c8290048ddd06b324ac46ea59a7ec0a9f65ebd65f9ad681d88",
+  "n": 1916,
+  "original_match": 1916,
+  "parent": "36e9b134cd6e9521bac5380b368a9425956f56d83265ec38e371c1c6fa8140ea",
+  "passed": true,
+  "phase": "predict",
+  "prior_reads": [
+    "results/followup/G2b/learning/NEW.csv",
+    "results/followup/G2b/prediction_lock.json",
+    "results/followup/G2b/predictions.csv"
+  ],
+  "started": "2026-12-17T08:30:33.102642+00:00",
+  "tau": "0.25"
+}

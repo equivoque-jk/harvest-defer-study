@@ -1,0 +1,241 @@
+[
+  {
+    "pair_id": "E1-long-short",
+    "input": "inputs/long_short.qpy",
+    "family": "diagnostic",
+    "size": "small",
+    "layout": "compact",
+    "shape": [
+      3,
+      2
+    ],
+    "ports": 1,
+    "cooldown": null,
+    "side": "top",
+    "identity": {
+      "input_sha256": "60af8f9056bf5a6f48fd575fdf652f5ce823d27daf1bee57d13e188a9eed6b4e",
+      "dag_sha256": "f75f4691f8937cb1f01472b1b64a635101e4a632f3ed0107422da0238468a4f9",
+      "layout_sha256": "92ec5dab73b6d0cbd70012f0226c5554758c98b392a097cde99ab8d2a6e9db91",
+      "supply": {
+        "cooldown": null,
+        "initial": "upstream unlimited"
+      },
+      "layout_details": {
+        "area": 63,
+        "width": 9,
+        "height": 7,
+        "mapping": [
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ]
+          ]
+        ],
+        "magic_terminals": [
+          "P:mT4:M_S:M"
+        ],
+        "magic_port_positions": [
+          [
+            4.5,
+            1.05
+          ]
+        ],
+        "graph_sha256": "0da633ce8f855845701d88c82218111b3544dead4818ccbd953c9d9d15c265a5",
+        "initial_supply": null
+      },
+      "operations": 5
+    }
+  },
+  {
+    "pair_id": "E1-equal",
+    "input": "inputs/equal.qpy",
+    "family": "diagnostic",
+    "size": "small",
+    "layout": "compact",
+    "shape": [
+      3,
+      2
+    ],
+    "ports": 1,
+    "cooldown": null,
+    "side": "top",
+    "identity": {
+      "input_sha256": "d0a3da2b4d7eb3214c7fa86176e89d2613eaf00fc9c03f8f483edf68b6710353",
+      "dag_sha256": "cb4adaa96d045a63253945b723ec83d5a78de35f80f45b6eca461744380e3bf5",
+      "layout_sha256": "92ec5dab73b6d0cbd70012f0226c5554758c98b392a097cde99ab8d2a6e9db91",
+      "supply": {
+        "cooldown": null,
+        "initial": "upstream unlimited"
+      },
+      "layout_details": {
+        "area": 63,
+        "width": 9,
+        "height": 7,
+        "mapping": [
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ]
+          ]
+        ],
+        "magic_terminals": [
+          "P:mT4:M_S:M"
+        ],
+        "magic_port_positions": [
+          [
+            4.5,
+            1.05
+          ]
+        ],
+        "graph_sha256": "0da633ce8f855845701d88c82218111b3544dead4818ccbd953c9d9d15c265a5",
+        "initial_supply": null
+      },
+      "operations": 2
+    }
+  },
+  {
+    "pair_id": "E1-supply-limited",
+    "input": "inputs/long_short.qpy",
+    "family": "diagnostic",
+    "size": "small",
+    "layout": "compact",
+    "shape": [
+      3,
+      2
+    ],
+    "ports": 1,
+    "cooldown": 3,
+    "side": "top",
+    "identity": {
+      "input_sha256": "60af8f9056bf5a6f48fd575fdf652f5ce823d27daf1bee57d13e188a9eed6b4e",
+      "dag_sha256": "f75f4691f8937cb1f01472b1b64a635101e4a632f3ed0107422da0238468a4f9",
+      "layout_sha256": "387edd8f5086aa068065465a0fe979af0b4c269fcedaba054c36d9956393e7a2",
+      "supply": {
+        "cooldown": 3,
+        "initial": "one ready state per terminal"
+      },
+      "layout_details": {
+        "area": 63,
+        "width": 9,
+        "height": 7,
+        "mapping": [
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ]
+          ]
+        ],
+        "magic_terminals": [
+          "P:mT4:M_S:M"
+        ],
+        "magic_port_positions": [
+          [
+            4.5,
+            1.05
+          ]
+        ],
+        "graph_sha256": "0da633ce8f855845701d88c82218111b3544dead4818ccbd953c9d9d15c265a5",
+        "initial_supply": {
+          "cooldown": 3,
+          "ready_terminals": [
+            "P:mT4:M_S:M"
+          ]
+        }
+      },
+      "operations": 5
+    }
+  }
+]

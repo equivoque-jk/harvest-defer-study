@@ -1,0 +1,26 @@
+{
+  "conditions": 320,
+  "circuits": 80,
+  "all_ten_valid": 320,
+  "incomplete_runs": {
+    "absent": 0
+  },
+  "comparisons": 4480,
+  "valid_D1_comparisons": 3840,
+  "valid_D2_comparisons": 640,
+  "valid_traces": 4480,
+  "B_reference_comparisons_checked": 320,
+  "scored_comparisons": 4480,
+  "F2_checked_conditions": 160,
+  "F2_effect_violations": [],
+  "notes": [
+    "D1 delta is baseline minus variant. D2 P is CK minus KC or CKL minus KCL.",
+    "D2 trace starts with K priority. Its arrow delta has the opposite sign to P.",
+    "A positive B1 or B0 favors CL or C. B_noC uses the common six-policy cohort.",
+    "G is a mean of four conditional step effects. I indexes the unused factor by 0 or 1.",
+    "Groups marked * pool dimensions only within a supply. Width means use both layouts of each circuit.",
+    "Condition means, medians, ranges and counts use individual valid rows. All rates are fractions.",
+    "The F2 historical strata refer to plan section 6.2. Use condition_mean_steps for these unbalanced strata.",
+    "H3a and H6 require actual trace data. A blank rate indicates a zero denominator."
+  ]
+}

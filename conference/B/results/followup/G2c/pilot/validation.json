@@ -1,0 +1,24 @@
+{
+  "artifacts": {
+    "results/followup/G2c/pilot/actions.csv": "fe4c7c57699420966e8448ad551f8828d12b7df5f1551527cc8c0ace149fb71c",
+    "results/followup/G2c/pilot/fit.json": "58c9cc89af757139ee710531d83d9ad050402ed6c5918eac51e1c73c2849d875"
+  },
+  "completed": "2026-12-17T08:30:24.040478+00:00",
+  "disagreements": 0,
+  "fold": 0,
+  "lock_id": "2334db4c01a9a6a1517f85258a3e344d33419e0f590e2c2947215c5fff72345a",
+  "max_error": 2.1760371282653068e-14,
+  "overlap": 0,
+  "parent": "0ecf17df89888956546fcbd0d1848788b45b4337234f809893f3a62628c4e0c1",
+  "passed": true,
+  "phase": "pilot",
+  "prior_reads": [
+    "results/followup/G2b/learning/D.csv",
+    "results/followup/G2b/learning/D_labels.csv"
+  ],
+  "started": "2026-12-17T08:30:24.017478+00:00",
+  "test": 354,
+  "test_mass": 1.0,
+  "train": 1465,
+  "train_mass": 1.0
+}

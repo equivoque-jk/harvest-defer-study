@@ -1,0 +1,22 @@
+{
+  "budget_seconds_used": 8.352,
+  "changed_pairs": 8,
+  "checker_sha256": "3fddd51a442b88f665cbc652f030993d7f5c0acf9e3e5fe5057b033976248d9a",
+  "comparison_sha256": "8aaf071f6419909411c54b8e241323e32a0ad643cd74188dbebf4df0e61e4a3e",
+  "complete_runs": 32,
+  "full_control_matches": 16,
+  "manifest_id": "0b3628af78f751e207295aa63601a5d30dc52b1e7c551d1788a8ce143ab42628",
+  "max_rss_bytes": 237649920,
+  "max_worker_seconds": 1.4011643750127405,
+  "passed": true,
+  "preprocessing": {
+    "baseline_audit.json": "158f3afef50a3171cfdb41fa39d2ae639034a55fb079e639ee9402d6669182d2",
+    "operation_map.jsonl": "06eda77ec2d25100892894ee0c1975cf2307f239ab65ecef81222203fc477797",
+    "pcb_operations.jsonl.gz": "19c7a330e84dcdde33c3622ea89dd4b8ed6199576cb5ed763fffee9d2b2636cf",
+    "preprocessing.csv": "8c4de15caaecca61d3fcecc27b784c7cd8be93ba78bd91fa0d263aabe21e6276",
+    "preserved_sha256.json": "97ba5e4da593c4e7b28dc1e221f79f09f6a5a6a60186664daff9532f47caccc5"
+  },
+  "reference_manifest_id": "1f8a9d08a216a76aedbea66a00d8ce94acf31c69b6d94e82f25b66730429f058",
+  "valid_pairs": 16,
+  "verified_traces": 32
+}

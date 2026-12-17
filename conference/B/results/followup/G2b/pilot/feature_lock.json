@@ -1,0 +1,32 @@
+{
+ "files": {
+  "results/followup/G2b/pilot/a1/worker-10304-1797463473181073000.json": "b4076bd483398e8d86539d4ed8662a6f493b6fada9dcae02c9f1451f57e6fc45",
+  "results/followup/G2b/pilot/a1/worker-10305-1797463473181645000.json": "9ab05225be9d8ad80a7316ec7025d8522d776fdb04b83678f4d5fe8c7174e4a9",
+  "results/followup/G2b/pilot/a1/worker-10306-1797463473180968000.json": "55989b577417d5d772b523f635c52cf45062b475a70df904df35e986c2bf2096",
+  "results/followup/G2b/pilot/access.csv": "52daab9746ae71205fa57cd91630893b5a51bde3260daecce8eb4da2a8d268e3",
+  "results/followup/G2b/pilot/branch_index.csv": "8876ebd18049c2f78320cd53f9a9bb3c8b769e92bd0068c46358d6f9c647550d",
+  "results/followup/G2b/pilot/cost.csv": "dacdca2aa28bf60ce3b58d2a3c89bae6c83fe47831ede9b4d6518f52ad6f708d",
+  "results/followup/G2b/pilot/failures.csv": "aae25fe345d856ca38e0348fe18a642b0e3dbd2705716783bb949951b25dc308",
+  "results/followup/G2b/pilot/features.csv": "c72ca5f13476c02b3241f48072e019f13957f93230e6109a3ea64052ab611aa3",
+  "results/followup/G2b/pilot/runs.csv": "08692ff13e57f514947e1a786c8b0828ddbecbb2f80b753cd9375411e6959aa3",
+  "results/followup/G2b/pilot/runs/2f1f0a4fe882aeee6e4343a3/attempt-001/AB.json.gz": "c5480b14ee03fa2c5051788321b17954fb9f893a1d825eb62458483fda8271b2",
+  "results/followup/G2b/pilot/runs/2f1f0a4fe882aeee6e4343a3/attempt-001/BA.json.gz": "a8211c77155db36bcb4f8230d9b224471b347a43ce21bc2c4c3e2ac279ef6e75",
+  "results/followup/G2b/pilot/runs/2f1f0a4fe882aeee6e4343a3/attempt-001/OFF.json.gz": "5fc8b2d908f6276d69ecd752e8a73221176d4275d28e7851d76c87c921c167c0",
+  "results/followup/G2b/pilot/runs/b343cfb980177d8dc8af9ee0/attempt-001/AB.json.gz": "0587442c4f2b7eb13867b7ad927a9ea655e845b9be62d9a3777f375387613b9e",
+  "results/followup/G2b/pilot/runs/b343cfb980177d8dc8af9ee0/attempt-001/BA.json.gz": "fae2dd318f53cc65ae2866d056514d6730e508067856d7601adab0737e31d618",
+  "results/followup/G2b/pilot/runs/b343cfb980177d8dc8af9ee0/attempt-001/OFF.json.gz": "bf29c951ddf740f678f476bbb7606a153bdd37b7b17779af2002a0e767f03de5",
+  "results/followup/G2b/pilot/runs/c3cafb0d60453fdd2e3665b3/attempt-001/AB.json.gz": "be04e9df49f226f378daa23b91af82d52a2c895ab7ef37ee90d079930b9b1d78",
+  "results/followup/G2b/pilot/runs/c3cafb0d60453fdd2e3665b3/attempt-001/BA.json.gz": "9b3c0ebf91650d13ab70cfa69a2732f09ceac4f122780252bf501305d09e5235",
+  "results/followup/G2b/pilot/runs/c3cafb0d60453fdd2e3665b3/attempt-001/OFF.json.gz": "8eaf2d8f8f70a03b314498641e7ddc95a2c04556739801c12ca73a1663003751",
+  "results/followup/G2b/pilot/runs/db876e8406e81bd031a30099/attempt-001/AB.json.gz": "d90c529807ae927ac1c5763b33d912a1de69d6d531a42afee2b59a9c5d950d56",
+  "results/followup/G2b/pilot/runs/db876e8406e81bd031a30099/attempt-001/BA.json.gz": "4d328dfa6f03c199cb92e63c3a9c6d953039557f95a397c779c3e5eb3e0f57d1",
+  "results/followup/G2b/pilot/runs/db876e8406e81bd031a30099/attempt-001/OFF.json.gz": "51ba05e3c05b2d513964240e135f6bdb1d5478e0cc912dba48e4ed24722e406c",
+  "results/followup/G2b/pilot/runs/eb1e43f46eba847497254451/attempt-001/AB.json.gz": "d32bdc0c578f168f2a8180c0748de4af251192e9db1c0b67625b8f2d9a36763c",
+  "results/followup/G2b/pilot/runs/eb1e43f46eba847497254451/attempt-001/BA.json.gz": "d08f7c652d63e726fda64e4d387fe79c361c15e235b8aa93d4ffdf1bd7877575",
+  "results/followup/G2b/pilot/runs/eb1e43f46eba847497254451/attempt-001/OFF.json.gz": "f8ce8a6b25db1a3b8909e979d52aea189b688d9859adf19cdad05e3225c7b30c"
+ },
+ "frozen": "2026-12-16T23:24:55+00:00",
+ "lock_id": "69b27640db4bf38d7a5833024920b87fb08055e5af8dd219d26aedd8f4dfd166",
+ "manifest_id": "94d5d237b672f4b4e650864fea8200c405cd1ac14134aa72e39c6ea6156ae739",
+ "protocol_id": "e468ac99cd303dd0a9657e8a6ecac54259a78b798e47fa83dfa7799f40c104c4"
+}

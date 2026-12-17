@@ -1,0 +1,268 @@
+{
+  "checks": [
+    {
+      "commits": {
+        "11": [
+          24
+        ],
+        "12": [
+          17,
+          21
+        ],
+        "21": [
+          23
+        ]
+      },
+      "decisions": 251,
+      "first_routes_sha256": "0ca5c0987cdbcdbc51a463b959809e5a43eb68eb101093b614299b710e6fe26f",
+      "interventions": 0,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": true,
+      "schedule_sha256": "adc198bcf7fefc59f12e5eb82badc48db54ce421b4edf3095cb6e219aa3bd1e4",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "target_step": null
+    },
+    {
+      "commits": {
+        "11": [
+          24
+        ],
+        "12": [
+          17,
+          21
+        ],
+        "21": [
+          23
+        ]
+      },
+      "decisions": 251,
+      "first_routes_sha256": "0ca5c0987cdbcdbc51a463b959809e5a43eb68eb101093b614299b710e6fe26f",
+      "interventions": 0,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": false,
+      "schedule_sha256": "adc198bcf7fefc59f12e5eb82badc48db54ce421b4edf3095cb6e219aa3bd1e4",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "target_step": null
+    },
+    {
+      "commits": {
+        "11": [
+          17,
+          21
+        ],
+        "12": [
+          36
+        ],
+        "21": [
+          48,
+          52
+        ]
+      },
+      "decisions": 254,
+      "first_routes_sha256": "8f3d3df4455c86c1f5e5913a99f957ae38488743a749123d3201f2b4c8f85e45",
+      "interventions": 1,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 316
+      },
+      "observer": true,
+      "schedule_sha256": "cce4d5e73d5fb8fc9785ba62d127c58f46f3210b6aa0e47d94814c4357646a6e",
+      "supply": {
+        "current_time": 316,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "target_step": 11
+    },
+    {
+      "commits": {
+        "11": [
+          17,
+          21
+        ],
+        "12": [
+          36
+        ],
+        "21": [
+          48,
+          52
+        ]
+      },
+      "decisions": 254,
+      "first_routes_sha256": "8f3d3df4455c86c1f5e5913a99f957ae38488743a749123d3201f2b4c8f85e45",
+      "interventions": 1,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 316
+      },
+      "observer": false,
+      "schedule_sha256": "cce4d5e73d5fb8fc9785ba62d127c58f46f3210b6aa0e47d94814c4357646a6e",
+      "supply": {
+        "current_time": 316,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "target_step": 11
+    },
+    {
+      "commits": {
+        "11": [
+          24
+        ],
+        "12": [
+          17,
+          21
+        ],
+        "21": [
+          49,
+          53
+        ]
+      },
+      "decisions": 251,
+      "first_routes_sha256": "08f6023f1fef91ba203c89d7d2a046c33eec55caba73fdfc79c18be75a660e9c",
+      "interventions": 1,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": true,
+      "schedule_sha256": "d9fdb73c8f32cadb3e0943b4a4ca44e5e9476c6dc41817a02ff4b3fa619e9929",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "target_step": 21
+    },
+    {
+      "commits": {
+        "11": [
+          24
+        ],
+        "12": [
+          17,
+          21
+        ],
+        "21": [
+          49,
+          53
+        ]
+      },
+      "decisions": 251,
+      "first_routes_sha256": "08f6023f1fef91ba203c89d7d2a046c33eec55caba73fdfc79c18be75a660e9c",
+      "interventions": 1,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": false,
+      "schedule_sha256": "d9fdb73c8f32cadb3e0943b4a4ca44e5e9476c6dc41817a02ff4b3fa619e9929",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "target_step": 21
+    }
+  ],
+  "guard": {
+    "a0_operations": 96,
+    "a1_dag_sha256": "e297e4bdb9b0f6bd44a4a226a8769e1f26d446ae987eed262e8643166ad14445",
+    "a1_operations": 72,
+    "a1_structural_sha256": "668673932a1afd1a07f378acf315eb5a2f371eb7a2b0aff6e9f752b9f0ec4c8e",
+    "input_sha256": "9bb2bc4df92909e6dec0a12974ec88cb806711179fcb341fb4f5e942f6f1b6b9",
+    "instance": "qnn-12",
+    "passed": true,
+    "pid": 97585,
+    "removed": 24
+  },
+  "pair_id": "qaoa-32-s103200-compact-F1-080727c24e91",
+  "passed": true,
+  "pid": 97585,
+  "role": "observer",
+  "runs": 6,
+  "targets": [
+    {
+      "center": 24,
+      "event_id": "d09f3dc16bd4d3121508cd33274339164700364d0ca1fd341d0a6db701a58109",
+      "idx": 4,
+      "leaves": [
+        17,
+        21
+      ],
+      "pair_id": "qaoa-32-s103200-compact-F1-080727c24e91",
+      "source_run_id": "03c6ee212aa17f10553a7f53",
+      "state": "c351667370352cb594fb825f6947acf45e03ae1ac7e05b888609fc66105ec588",
+      "step": 11
+    },
+    {
+      "center": 23,
+      "event_id": "181927122063bde1519089908b71fd2cfddb5caeded0fdc6c859f39b51512c3c",
+      "idx": 15,
+      "leaves": [
+        49,
+        53
+      ],
+      "pair_id": "qaoa-32-s103200-compact-F1-080727c24e91",
+      "source_run_id": "03c6ee212aa17f10553a7f53",
+      "state": "5ffb31642a226911ab1c2fb9e20e79f9db0ac64886a73c0c787b1cff2c38b2b8",
+      "step": 21
+    }
+  ]
+}

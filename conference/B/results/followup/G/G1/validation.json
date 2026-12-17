@@ -1,0 +1,43 @@
+{
+ "E3t": 30,
+ "F2": {
+  "-1": 8,
+  "0": 146,
+  "1": 126
+ },
+ "attempts": {
+  "1": 1033
+ },
+ "equivalences": 310,
+ "false_negative": 0,
+ "false_positive": 0,
+ "index_sha256": "7c27a49a793499715ccdfbb08d64ab7236ad8a319e9da0426e5efa656dc8f4a4",
+ "manifest_id": "8ba3018aa72e4b051260ecf2ed223f3fcaecf558fbc682772e0e78c7a812b83f",
+ "max_worker_seconds": 7.49061325006187,
+ "passed": true,
+ "peak_rss_bytes": 319537152,
+ "pilot_matches": 13,
+ "stage": "G1",
+ "totals": {
+  "c_varies": 17952,
+  "corrections": 3306,
+  "drops": 61772,
+  "eligible": 3306,
+  "interventions": 1033,
+  "jobs": 1033,
+  "operations": 179231,
+  "p3": 17141,
+  "routes_checked": 157505,
+  "steps": 94307,
+  "targets": 6374
+ },
+ "validator_sha256": "7bab51abb54b6735a2fcfcc76650c31e9e841365a4e55299c93a4180fe76174e",
+ "worker_guards": [
+  "results/followup/G/G1/a1/worker-98053-1797335874649630000.json",
+  "results/followup/G/G1/a1/worker-98054-1797335874731559000.json",
+  "results/followup/G/G1/a1/worker-98055-1797335874680654000.json",
+  "results/followup/G/G1/a1/worker-98056-1797335874716073000.json",
+  "results/followup/G/G1/a1/worker-98057-1797335874759854000.json",
+  "results/followup/G/G1/a1/worker-98058-1797335874713003000.json"
+ ]
+}

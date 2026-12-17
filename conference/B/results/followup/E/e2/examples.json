@@ -1,0 +1,8155 @@
+[
+  {
+    "basis": "최대 단축",
+    "comparison": {
+      "pair_id": "E2A-s3_0002-6b1bc3b3c24017",
+      "template": "s3_0002",
+      "block": "E2A",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 12,
+      "T_variant": 11,
+      "gain": 1,
+      "gain_pct": 8.333333333333334,
+      "throughput_delta": 0.13636363636363646,
+      "first_drop_base": 6,
+      "first_drop_variant": 6,
+      "first_pick_changed": 0,
+      "first_ids_changed": 0,
+      "first_count_delta": 0,
+      "t_drop": 1,
+      "t_exec": 1,
+      "drop_index": 0,
+      "first_state_id": "66f3c506bf54c2d6d2bea0f97f0826f9f07fa46f8d17f3642c1fe55cf6087c11",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 1
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "s3_0002",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "heads": [
+        [
+          3,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "signature": "e805b669da4755f5432bb3e10e9287a575922f431b03c8a16a158d5a86f24c0f",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        0,
+        1,
+        1
+      ],
+      "n": [
+        0,
+        1,
+        1
+      ],
+      "L": [
+        16,
+        11,
+        15
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          2
+        ],
+        "C": [
+          1,
+          2
+        ],
+        "L": [
+          2
+        ],
+        "CL": [
+          2
+        ],
+        "N": [
+          1,
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 1,
+        "L": 2,
+        "CL": 2,
+        "N": 1
+      },
+      "L_tie": 0,
+      "C_tie": 1,
+      "N_tie": 1,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        1
+      ],
+      "O_executed_roles": [
+        0,
+        2
+      ],
+      "O_T_one": 2,
+      "O_T_tail": 12,
+      "O_T_repeat": 12,
+      "C_dropped_roles": [
+        1
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_one": 2,
+      "C_T_tail": 11,
+      "C_T_repeat": 12,
+      "L_dropped_roles": [
+        2
+      ],
+      "L_executed_roles": [
+        0,
+        1
+      ],
+      "L_T_one": 2,
+      "L_T_tail": 12,
+      "L_T_repeat": 12,
+      "CL_dropped_roles": [
+        2
+      ],
+      "CL_executed_roles": [
+        0,
+        1
+      ],
+      "CL_T_one": 2,
+      "CL_T_tail": 12,
+      "CL_T_repeat": 12,
+      "N_dropped_roles": [
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_one": 2,
+      "N_T_tail": 11,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2A-s3_0002-6b1bc3b3c24017",
+      "template": "s3_0002",
+      "block": "E2A",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "O",
+      "makespan": 12,
+      "work": 18,
+      "throughput": 1.5,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          6
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 8,
+      "max_commits": 2,
+      "single_steps": 6,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/19ecb3d532523566a6c573fe/attempt-001/raw.json.gz",
+      "raw_sha256": "ddacf95eef9860aefdf83e7e777b5b6f47841e1b72565f6d84adf5cde97fe812",
+      "run_id": "19ecb3d532523566a6c573fe"
+    },
+    "variant": {
+      "pair_id": "E2A-s3_0002-6b1bc3b3c24017",
+      "template": "s3_0002",
+      "block": "E2A",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "C",
+      "makespan": 11,
+      "work": 18,
+      "throughput": 1.6363636363636365,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 7,
+      "max_commits": 2,
+      "single_steps": 4,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/2182f457b2a79b633665a73b/attempt-001/raw.json.gz",
+      "raw_sha256": "af3e70bf6d7172404e0062dbdfb9e6abfa8f123a447ed598d74724be4908f582",
+      "run_id": "2182f457b2a79b633665a73b"
+    }
+  },
+  {
+    "basis": "첫 완료 수 동일 후 시간 차이",
+    "comparison": {
+      "pair_id": "E2A-s3_0002-6b1bc3b3c24017",
+      "template": "s3_0002",
+      "block": "E2A",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 12,
+      "T_variant": 11,
+      "gain": 1,
+      "gain_pct": 8.333333333333334,
+      "throughput_delta": 0.13636363636363646,
+      "first_drop_base": 6,
+      "first_drop_variant": 6,
+      "first_pick_changed": 0,
+      "first_ids_changed": 0,
+      "first_count_delta": 0,
+      "t_drop": 1,
+      "t_exec": 1,
+      "drop_index": 0,
+      "first_state_id": "66f3c506bf54c2d6d2bea0f97f0826f9f07fa46f8d17f3642c1fe55cf6087c11",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 1
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "s3_0002",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "heads": [
+        [
+          3,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "signature": "e805b669da4755f5432bb3e10e9287a575922f431b03c8a16a158d5a86f24c0f",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        0,
+        1,
+        1
+      ],
+      "n": [
+        0,
+        1,
+        1
+      ],
+      "L": [
+        16,
+        11,
+        15
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          2
+        ],
+        "C": [
+          1,
+          2
+        ],
+        "L": [
+          2
+        ],
+        "CL": [
+          2
+        ],
+        "N": [
+          1,
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 1,
+        "L": 2,
+        "CL": 2,
+        "N": 1
+      },
+      "L_tie": 0,
+      "C_tie": 1,
+      "N_tie": 1,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        1
+      ],
+      "O_executed_roles": [
+        0,
+        2
+      ],
+      "O_T_one": 2,
+      "O_T_tail": 12,
+      "O_T_repeat": 12,
+      "C_dropped_roles": [
+        1
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_one": 2,
+      "C_T_tail": 11,
+      "C_T_repeat": 12,
+      "L_dropped_roles": [
+        2
+      ],
+      "L_executed_roles": [
+        0,
+        1
+      ],
+      "L_T_one": 2,
+      "L_T_tail": 12,
+      "L_T_repeat": 12,
+      "CL_dropped_roles": [
+        2
+      ],
+      "CL_executed_roles": [
+        0,
+        1
+      ],
+      "CL_T_one": 2,
+      "CL_T_tail": 12,
+      "CL_T_repeat": 12,
+      "N_dropped_roles": [
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_one": 2,
+      "N_T_tail": 11,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2A-s3_0002-6b1bc3b3c24017",
+      "template": "s3_0002",
+      "block": "E2A",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "O",
+      "makespan": 12,
+      "work": 18,
+      "throughput": 1.5,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          6
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 8,
+      "max_commits": 2,
+      "single_steps": 6,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/19ecb3d532523566a6c573fe/attempt-001/raw.json.gz",
+      "raw_sha256": "ddacf95eef9860aefdf83e7e777b5b6f47841e1b72565f6d84adf5cde97fe812",
+      "run_id": "19ecb3d532523566a6c573fe"
+    },
+    "variant": {
+      "pair_id": "E2A-s3_0002-6b1bc3b3c24017",
+      "template": "s3_0002",
+      "block": "E2A",
+      "topology": "edge",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "C",
+      "makespan": 11,
+      "work": 18,
+      "throughput": 1.6363636363636365,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 7,
+      "max_commits": 2,
+      "single_steps": 4,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/2182f457b2a79b633665a73b/attempt-001/raw.json.gz",
+      "raw_sha256": "af3e70bf6d7172404e0062dbdfb9e6abfa8f123a447ed598d74724be4908f582",
+      "run_id": "2182f457b2a79b633665a73b"
+    }
+  },
+  {
+    "basis": "최대 단축",
+    "comparison": {
+      "pair_id": "E2A-c3_0004-8c575f7e1c4b53",
+      "template": "c3_0004",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 18,
+      "T_variant": 12,
+      "gain": 6,
+      "gain_pct": 33.333333333333336,
+      "throughput_delta": 0.5,
+      "first_drop_base": 0,
+      "first_drop_variant": 6,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "b2aa7d245953fdc731b349299d513a078cb295aaf60892a4baece0dc3f9e365c",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "c3_0004",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          9,
+          11
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "signature": "3c4568b67c453c76716aefaa59b21f6ec112a5f9d04ff7267d573b93c6b4d934",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        1,
+        2,
+        1
+      ],
+      "n": [
+        1,
+        2,
+        1
+      ],
+      "L": [
+        8,
+        13,
+        11
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        0,
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          1
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          1
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 1,
+        "L": 1,
+        "CL": 1,
+        "N": 1
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        1
+      ],
+      "O_executed_roles": [
+        2
+      ],
+      "O_T_tail": 12,
+      "O_T_one": 3,
+      "O_T_repeat": 18,
+      "C_dropped_roles": [
+        1
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_tail": 11,
+      "C_T_one": 2,
+      "C_T_repeat": 12,
+      "L_dropped_roles": [
+        1
+      ],
+      "L_executed_roles": [
+        0,
+        2
+      ],
+      "L_T_tail": 12,
+      "L_T_one": 2,
+      "L_T_repeat": 12,
+      "CL_dropped_roles": [
+        1
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_tail": 12,
+      "CL_T_one": 2,
+      "CL_T_repeat": 12,
+      "N_dropped_roles": [
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_tail": 11,
+      "N_T_one": 2,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2A-c3_0004-8c575f7e1c4b53",
+      "template": "c3_0004",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "O",
+      "makespan": 18,
+      "work": 18,
+      "throughput": 1.0,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        6
+      ],
+      "dropped_roles": [
+        0,
+        1
+      ],
+      "executed_ids": [
+        12
+      ],
+      "executed_roles": [
+        2
+      ],
+      "count": 1,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 18,
+      "max_commits": 1,
+      "single_steps": 18,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/93a5c93c2f241887091d154b/attempt-001/raw.json.gz",
+      "raw_sha256": "318dfc7f303329b1b14b84e77020a83b200bbf846d496001b10ed28f8cdd432c",
+      "run_id": "93a5c93c2f241887091d154b"
+    },
+    "variant": {
+      "pair_id": "E2A-c3_0004-8c575f7e1c4b53",
+      "template": "c3_0004",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "C",
+      "makespan": 12,
+      "work": 18,
+      "throughput": 1.5,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 6,
+      "max_commits": 2,
+      "single_steps": 6,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/ab955e93f99b099f2222a453/attempt-001/raw.json.gz",
+      "raw_sha256": "9f316e2c32d7e0e26dd2a39dfa79eb937147a795e6a7d724d5d5eec658e65f24",
+      "run_id": "ab955e93f99b099f2222a453"
+    }
+  },
+  {
+    "basis": "최대 악화",
+    "comparison": {
+      "pair_id": "E2A-c3_0131-0a4af5aa925ba2",
+      "template": "c3_0131",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 10,
+      "T_variant": 11,
+      "gain": -1,
+      "gain_pct": -10.0,
+      "throughput_delta": -0.16363636363636358,
+      "first_drop_base": 0,
+      "first_drop_variant": 6,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "d97af87be0c7082d837040ecfbe59f75517cc19208a58665d544d40636b7a1a7",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "c3_0131",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "signature": "b063c4f24227d5eed5cc1c61a4337e17692af6af17b3136a5a24ba2e15debf69",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        1,
+        3,
+        2
+      ],
+      "n": [
+        1,
+        2,
+        1
+      ],
+      "L": [
+        6,
+        9,
+        11
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        0,
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          2
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          1
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 1,
+        "L": 2,
+        "CL": 1,
+        "N": 1
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        1
+      ],
+      "O_executed_roles": [
+        2
+      ],
+      "O_T_tail": 10,
+      "O_T_one": 3,
+      "O_T_repeat": 18,
+      "C_dropped_roles": [
+        1
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_tail": 11,
+      "C_T_one": 2,
+      "C_T_repeat": 12,
+      "L_dropped_roles": [
+        2,
+        1
+      ],
+      "L_executed_roles": [
+        0
+      ],
+      "L_T_tail": 13,
+      "L_T_one": 3,
+      "L_T_repeat": 18,
+      "CL_dropped_roles": [
+        1
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_tail": 10,
+      "CL_T_one": 2,
+      "CL_T_repeat": 12,
+      "N_dropped_roles": [
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_tail": 11,
+      "N_T_one": 2,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2A-c3_0131-0a4af5aa925ba2",
+      "template": "c3_0131",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "O",
+      "makespan": 10,
+      "work": 18,
+      "throughput": 1.8,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        6
+      ],
+      "dropped_roles": [
+        0,
+        1
+      ],
+      "executed_ids": [
+        12
+      ],
+      "executed_roles": [
+        2
+      ],
+      "count": 1,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          0,
+          7,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 6,
+      "max_commits": 3,
+      "single_steps": 3,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/ed06422b4277d1964aa2b80e/attempt-001/raw.json.gz",
+      "raw_sha256": "f83028608f113cd570e9557dc98af9a51bb2e1c62a920ef862fc98b5df642df4",
+      "run_id": "ed06422b4277d1964aa2b80e"
+    },
+    "variant": {
+      "pair_id": "E2A-c3_0131-0a4af5aa925ba2",
+      "template": "c3_0131",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "C",
+      "makespan": 11,
+      "work": 18,
+      "throughput": 1.6363636363636365,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          6,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 5,
+      "max_commits": 3,
+      "single_steps": 5,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/5bedd93c62a9baa2797c27c2/attempt-001/raw.json.gz",
+      "raw_sha256": "dba25bb5e2e9c2ebbe026a94346d6ec84a06914a63674fe9570574f6b10d5742",
+      "run_id": "5bedd93c62a9baa2797c27c2"
+    }
+  },
+  {
+    "basis": "첫 완료 수 증가 후 동률",
+    "comparison": {
+      "pair_id": "E2A-c3_0017-a7bf6a8443b235",
+      "template": "c3_0017",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 2,
+      "T_variant": 2,
+      "gain": 0,
+      "gain_pct": 0.0,
+      "throughput_delta": 0.0,
+      "first_drop_base": 0,
+      "first_drop_variant": 2,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "89ac7aef06e2ce1eae717ee55d13020211b0a3a72eff5816d5f8ae44b2857947",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "c3_0017",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "signature": "59a8d63dddcc4b733dffe24438beefeea6b0f71c14451f6acd0f73d0e252eab7",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        2,
+        1,
+        3
+      ],
+      "n": [
+        1,
+        1,
+        2
+      ],
+      "L": [
+        9,
+        8,
+        13
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        0,
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2
+        ],
+        "C": [
+          2
+        ],
+        "L": [
+          2
+        ],
+        "CL": [
+          2
+        ],
+        "N": [
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 2,
+        "L": 2,
+        "CL": 2,
+        "N": 2
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        1
+      ],
+      "O_executed_roles": [
+        2
+      ],
+      "O_T_tail": 7,
+      "O_T_one": 2,
+      "O_T_repeat": 12,
+      "C_dropped_roles": [
+        2
+      ],
+      "C_executed_roles": [
+        0,
+        1
+      ],
+      "C_T_tail": 7,
+      "C_T_one": 2,
+      "C_T_repeat": 12,
+      "L_dropped_roles": [
+        2
+      ],
+      "L_executed_roles": [
+        0,
+        1
+      ],
+      "L_T_tail": 7,
+      "L_T_one": 2,
+      "L_T_repeat": 12,
+      "CL_dropped_roles": [
+        2
+      ],
+      "CL_executed_roles": [
+        0,
+        1
+      ],
+      "CL_T_tail": 7,
+      "CL_T_one": 2,
+      "CL_T_repeat": 12,
+      "N_dropped_roles": [
+        2
+      ],
+      "N_executed_roles": [
+        0,
+        1
+      ],
+      "N_T_tail": 7,
+      "N_T_one": 2,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2A-c3_0017-a7bf6a8443b235",
+      "template": "c3_0017",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "O",
+      "makespan": 2,
+      "work": 3,
+      "throughput": 1.5,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        1
+      ],
+      "dropped_roles": [
+        0,
+        1
+      ],
+      "executed_ids": [
+        2
+      ],
+      "executed_roles": [
+        2
+      ],
+      "count": 1,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "finished_by_role": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2
+      ],
+      "head_K": [
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        0,
+        1
+      ],
+      "total_drops": 2,
+      "max_commits": 2,
+      "single_steps": 1,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/c103d9ce87c573d7a7b672a3/attempt-001/raw.json.gz",
+      "raw_sha256": "f24d8aa45d1140dcf11b1c85f491cb7132921b18505fcaddf8211493080ca4b2",
+      "run_id": "c103d9ce87c573d7a7b672a3"
+    },
+    "variant": {
+      "pair_id": "E2A-c3_0017-a7bf6a8443b235",
+      "template": "c3_0017",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "C",
+      "makespan": 2,
+      "work": 3,
+      "throughput": 1.5,
+      "first_drop": 2,
+      "dropped_ids": [
+        2
+      ],
+      "dropped_roles": [
+        2
+      ],
+      "executed_ids": [
+        0,
+        1
+      ],
+      "executed_roles": [
+        0,
+        1
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2
+      ],
+      "head_K": [
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        2
+      ],
+      "total_drops": 1,
+      "max_commits": 2,
+      "single_steps": 1,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/2314643a8cc79444590a15e7/attempt-001/raw.json.gz",
+      "raw_sha256": "6e7e9d4d39d681bb9f21f6fb55fd34c7a67aa7c8f7eb6870e9913b66944359d5",
+      "run_id": "2314643a8cc79444590a15e7"
+    }
+  },
+  {
+    "basis": "최대 단축",
+    "comparison": {
+      "pair_id": "E2A-c3_0131-bb0cf342f297ff",
+      "template": "c3_0131",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "baseline": "L",
+      "variant": "CL",
+      "contrast": "L_to_CL",
+      "T_base": 18,
+      "T_variant": 12,
+      "gain": 6,
+      "gain_pct": 33.333333333333336,
+      "throughput_delta": 0.5,
+      "first_drop_base": 12,
+      "first_drop_variant": 6,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "e71e62df2e1f55c62fc9f78b77c313c8ab08a6d9394097651f61d19337792f0a",
+      "first_cn_kind": null,
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "c3_0131",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "signature": "b063c4f24227d5eed5cc1c61a4337e17692af6af17b3136a5a24ba2e15debf69",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        1,
+        3,
+        2
+      ],
+      "n": [
+        1,
+        2,
+        1
+      ],
+      "L": [
+        6,
+        9,
+        11
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        0,
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          2
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          1
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 1,
+        "L": 2,
+        "CL": 1,
+        "N": 1
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        1
+      ],
+      "O_executed_roles": [
+        2
+      ],
+      "O_T_tail": 10,
+      "O_T_one": 3,
+      "O_T_repeat": 18,
+      "C_dropped_roles": [
+        1
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_tail": 11,
+      "C_T_one": 2,
+      "C_T_repeat": 12,
+      "L_dropped_roles": [
+        2,
+        1
+      ],
+      "L_executed_roles": [
+        0
+      ],
+      "L_T_tail": 13,
+      "L_T_one": 3,
+      "L_T_repeat": 18,
+      "CL_dropped_roles": [
+        1
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_tail": 10,
+      "CL_T_one": 2,
+      "CL_T_repeat": 12,
+      "N_dropped_roles": [
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_tail": 11,
+      "N_T_one": 2,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2A-c3_0131-bb0cf342f297ff",
+      "template": "c3_0131",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "L",
+      "makespan": 18,
+      "work": 18,
+      "throughput": 1.0,
+      "first_drop": 12,
+      "dropped_ids": [
+        12,
+        6
+      ],
+      "dropped_roles": [
+        2,
+        1
+      ],
+      "executed_ids": [
+        0
+      ],
+      "executed_roles": [
+        0
+      ],
+      "count": 1,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        17
+      ],
+      "total_drops": 18,
+      "max_commits": 1,
+      "single_steps": 18,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/81010a25b05be78abbc8c993/attempt-001/raw.json.gz",
+      "raw_sha256": "79bb76c2dcd8f2d6b44568cd433ad7d7a43778f55071ce24a46f19053fd1e1d9",
+      "run_id": "81010a25b05be78abbc8c993"
+    },
+    "variant": {
+      "pair_id": "E2A-c3_0131-bb0cf342f297ff",
+      "template": "c3_0131",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "CL",
+      "makespan": 12,
+      "work": 18,
+      "throughput": 1.5,
+      "first_drop": 6,
+      "dropped_ids": [
+        6
+      ],
+      "dropped_roles": [
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12
+      ],
+      "head_K": [
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 6,
+      "max_commits": 2,
+      "single_steps": 6,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/afb56b01c4205d28aa22d628/attempt-001/raw.json.gz",
+      "raw_sha256": "9b91b1eaf7f04b156614e918a93b53e466a305ecd4125686c48dbd7cf3e37419",
+      "run_id": "afb56b01c4205d28aa22d628"
+    }
+  },
+  {
+    "basis": "첫 완료 수 증가 후 동률",
+    "comparison": {
+      "pair_id": "E2A-c3_0011-c2d8b583beb557",
+      "template": "c3_0011",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "baseline": "L",
+      "variant": "CL",
+      "contrast": "L_to_CL",
+      "T_base": 2,
+      "T_variant": 2,
+      "gain": 0,
+      "gain_pct": 0.0,
+      "throughput_delta": 0.0,
+      "first_drop_base": 1,
+      "first_drop_variant": 0,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "e92ce118db9a1c7201e83eadf43ecaa18eb2818e091704892f4e59ae7672b016",
+      "first_cn_kind": null,
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2A",
+      "template": "c3_0011",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          10,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          4,
+          13
+        ]
+      ],
+      "signature": "7d1c38d3041e30b41e9507fbe460dfaf9548fe3dd88d71cb4bd7ba3150fc02b8",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "c": [
+        2,
+        1,
+        1
+      ],
+      "n": [
+        2,
+        1,
+        1
+      ],
+      "L": [
+        8,
+        14,
+        11
+      ],
+      "terminals": [
+        3,
+        3,
+        3
+      ],
+      "cn_kind": "agree",
+      "candidate_roles": [
+        0,
+        1,
+        2
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2
+        ],
+        "C": [
+          0
+        ],
+        "L": [
+          1
+        ],
+        "CL": [
+          0
+        ],
+        "N": [
+          0
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 0,
+        "L": 1,
+        "CL": 0,
+        "N": 0
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 1,
+      "triple_shared": 0,
+      "overlaps": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ]
+      ],
+      "O_dropped_roles": [
+        0
+      ],
+      "O_executed_roles": [
+        1,
+        2
+      ],
+      "O_T_tail": 11,
+      "O_T_repeat": 12,
+      "O_T_one": 2,
+      "C_dropped_roles": [
+        0
+      ],
+      "C_executed_roles": [
+        1,
+        2
+      ],
+      "C_T_tail": 11,
+      "C_T_repeat": 12,
+      "C_T_one": 2,
+      "L_dropped_roles": [
+        1,
+        2
+      ],
+      "L_executed_roles": [
+        0
+      ],
+      "L_T_tail": 12,
+      "L_T_repeat": 12,
+      "L_T_one": 2,
+      "CL_dropped_roles": [
+        0
+      ],
+      "CL_executed_roles": [
+        1,
+        2
+      ],
+      "CL_T_tail": 11,
+      "CL_T_repeat": 12,
+      "CL_T_one": 2,
+      "N_dropped_roles": [
+        0
+      ],
+      "N_executed_roles": [
+        1,
+        2
+      ],
+      "N_T_tail": 11,
+      "N_T_repeat": 12,
+      "N_T_one": 2
+    },
+    "baseline": {
+      "pair_id": "E2A-c3_0011-c2d8b583beb557",
+      "template": "c3_0011",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "L",
+      "makespan": 2,
+      "work": 3,
+      "throughput": 1.5,
+      "first_drop": 1,
+      "dropped_ids": [
+        1,
+        2
+      ],
+      "dropped_roles": [
+        1,
+        2
+      ],
+      "executed_ids": [
+        0
+      ],
+      "executed_roles": [
+        0
+      ],
+      "count": 1,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2
+      ],
+      "head_K": [
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        1,
+        2
+      ],
+      "total_drops": 2,
+      "max_commits": 2,
+      "single_steps": 1,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/9877d7783d34008f40298d69/attempt-001/raw.json.gz",
+      "raw_sha256": "7a5b22659702a2a23a9da007dd4e5e8cea29af9837ed595370c473dfb8db3f19",
+      "run_id": "9877d7783d34008f40298d69"
+    },
+    "variant": {
+      "pair_id": "E2A-c3_0011-c2d8b583beb557",
+      "template": "c3_0011",
+      "block": "E2A",
+      "topology": "p3",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "CL",
+      "makespan": 2,
+      "work": 3,
+      "throughput": 1.5,
+      "first_drop": 0,
+      "dropped_ids": [
+        0
+      ],
+      "dropped_roles": [
+        0
+      ],
+      "executed_ids": [
+        1,
+        2
+      ],
+      "executed_roles": [
+        1,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          1,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "finished_by_role": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2
+      ],
+      "head_K": [
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        0
+      ],
+      "total_drops": 1,
+      "max_commits": 2,
+      "single_steps": 1,
+      "strict_cn": 0,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/6094107ab4db28c4b2e8a896/attempt-001/raw.json.gz",
+      "raw_sha256": "e1639e196a8a39dfe8bb3c065ad6cd17e7b5b93179d01c094f70a878fdd7e654",
+      "run_id": "6094107ab4db28c4b2e8a896"
+    }
+  },
+  {
+    "basis": "최대 단축",
+    "comparison": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 24,
+      "T_variant": 18,
+      "gain": 6,
+      "gain_pct": 25.0,
+      "throughput_delta": 0.33333333333333326,
+      "first_drop_base": 0,
+      "first_drop_variant": 18,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "c433240900fd5d7d6bf212ef3653e7cc2d93a652b20c85453f5327925d1eed37",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0165",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          3,
+          7,
+          11
+        ],
+        [
+          4,
+          6,
+          8,
+          13
+        ],
+        [
+          1,
+          2,
+          14
+        ],
+        [
+          0,
+          9,
+          10,
+          15
+        ]
+      ],
+      "signature": "ba3b48e9b401a89c06d2c9d5818f6acce6b22d8d38347e5599d54f5405626216",
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "c": [
+        1,
+        4,
+        4,
+        5
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "L": [
+        19,
+        11,
+        13,
+        21
+      ],
+      "terminals": [
+        4,
+        5,
+        4,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "C": [
+          3
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          3
+        ],
+        "N": [
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 3,
+        "L": 3,
+        "CL": 3,
+        "N": 2
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        2,
+        1
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_one": 4,
+      "O_T_tail": 12,
+      "O_T_repeat": 24,
+      "C_dropped_roles": [
+        3,
+        2
+      ],
+      "C_executed_roles": [
+        0,
+        1
+      ],
+      "C_T_one": 3,
+      "C_T_tail": 12,
+      "C_T_repeat": 18,
+      "L_dropped_roles": [
+        3,
+        0,
+        2
+      ],
+      "L_executed_roles": [
+        1
+      ],
+      "L_T_one": 4,
+      "L_T_tail": 17,
+      "L_T_repeat": 24,
+      "CL_dropped_roles": [
+        3,
+        2
+      ],
+      "CL_executed_roles": [
+        0,
+        1
+      ],
+      "CL_T_one": 3,
+      "CL_T_tail": 13,
+      "CL_T_repeat": 18,
+      "N_dropped_roles": [
+        2,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        3
+      ],
+      "N_T_one": 2,
+      "N_T_tail": 12,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "O",
+      "makespan": 24,
+      "work": 24,
+      "throughput": 1.0,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        12,
+        6
+      ],
+      "dropped_roles": [
+        0,
+        2,
+        1
+      ],
+      "executed_ids": [
+        18
+      ],
+      "executed_roles": [
+        3
+      ],
+      "count": 1,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 36,
+      "max_commits": 1,
+      "single_steps": 24,
+      "strict_cn": 6,
+      "tie_split_cn": 6,
+      "raw_file": "results/followup/E/runs/57fd9c84a21267a32e34ee84/attempt-001/raw.json.gz",
+      "raw_sha256": "f55dfb49a9472df99fecea1db49feccd08c68aa22d60e3fb394a9de8189bdf6c",
+      "run_id": "57fd9c84a21267a32e34ee84"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "C",
+      "makespan": 18,
+      "work": 24,
+      "throughput": 1.3333333333333333,
+      "first_drop": 18,
+      "dropped_ids": [
+        18,
+        12
+      ],
+      "dropped_roles": [
+        3,
+        2
+      ],
+      "executed_ids": [
+        0,
+        6
+      ],
+      "executed_roles": [
+        0,
+        1
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        17
+      ],
+      "total_drops": 18,
+      "max_commits": 2,
+      "single_steps": 12,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/d29723d87d5fbe761e4b328f/attempt-001/raw.json.gz",
+      "raw_sha256": "3d1321805b560284c75764e999a1a85a05395de154b473b0b2c0cb099059623e",
+      "run_id": "d29723d87d5fbe761e4b328f"
+    }
+  },
+  {
+    "basis": "최대 악화",
+    "comparison": {
+      "pair_id": "E2B-c4_0056-0de081f72fcbe2",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 12,
+      "T_variant": 18,
+      "gain": -6,
+      "gain_pct": -50.0,
+      "throughput_delta": -0.6666666666666667,
+      "first_drop_base": 6,
+      "first_drop_variant": 6,
+      "first_pick_changed": 0,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 1,
+      "first_state_id": "0210bee77a145c0d08cc21ecca80b5207d6849237f24a1197c64fbcc97680775",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0056",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          10,
+          11,
+          14
+        ],
+        [
+          0,
+          1,
+          12,
+          15
+        ]
+      ],
+      "signature": "f3a43eacc10138d04a9c4b220845fe52ad816cb99a1898367c5e9a549c9e83b2",
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        6,
+        1,
+        4
+      ],
+      "n": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "L": [
+        9,
+        13,
+        14,
+        23
+      ],
+      "terminals": [
+        4,
+        3,
+        5,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          3
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 1,
+        "L": 3,
+        "CL": 1,
+        "N": 3
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          1,
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_repeat": 12,
+      "O_T_tail": 8,
+      "O_T_one": 2,
+      "C_dropped_roles": [
+        1,
+        3
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_repeat": 18,
+      "C_T_tail": 8,
+      "C_T_one": 3,
+      "L_dropped_roles": [
+        3,
+        1
+      ],
+      "L_executed_roles": [
+        0,
+        2
+      ],
+      "L_T_repeat": 18,
+      "L_T_tail": 18,
+      "L_T_one": 3,
+      "CL_dropped_roles": [
+        1,
+        3
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_repeat": 18,
+      "CL_T_tail": 8,
+      "CL_T_one": 3,
+      "N_dropped_roles": [
+        3,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_repeat": 18,
+      "N_T_tail": 8,
+      "N_T_one": 3
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0056-0de081f72fcbe2",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "O",
+      "makespan": 12,
+      "work": 24,
+      "throughput": 2.0,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        0,
+        12
+      ],
+      "dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "executed_ids": [
+        18
+      ],
+      "executed_roles": [
+        3
+      ],
+      "count": 1,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          0,
+          6,
+          12
+        ],
+        [
+          1,
+          7,
+          13
+        ],
+        [
+          2,
+          8,
+          14
+        ],
+        [
+          3,
+          9,
+          15
+        ],
+        [
+          4,
+          10,
+          16
+        ],
+        [
+          5,
+          11,
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5,
+        11,
+        17
+      ],
+      "total_drops": 18,
+      "max_commits": 3,
+      "single_steps": 6,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/46a22980030379bbb2f64d3b/attempt-001/raw.json.gz",
+      "raw_sha256": "3fc761f8656a6ec589b0dd294e28ee3c21840da3b4d68a9b6a6bb9ad6b5e331f",
+      "run_id": "46a22980030379bbb2f64d3b"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0056-0de081f72fcbe2",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "C",
+      "makespan": 18,
+      "work": 24,
+      "throughput": 1.3333333333333333,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        18
+      ],
+      "dropped_roles": [
+        1,
+        3
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 18,
+      "max_commits": 2,
+      "single_steps": 12,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/00e4768bf97a8c22713dd95b/attempt-001/raw.json.gz",
+      "raw_sha256": "9a663d857119ca5f5991a5570b2178ae298083c137056a5865001f47614fb8ba",
+      "run_id": "00e4768bf97a8c22713dd95b"
+    }
+  },
+  {
+    "basis": "첫 완료 수 증가 후 동률",
+    "comparison": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 8,
+      "T_variant": 8,
+      "gain": 0,
+      "gain_pct": 0.0,
+      "throughput_delta": 0.0,
+      "first_drop_base": 6,
+      "first_drop_variant": 6,
+      "first_pick_changed": 0,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 1,
+      "first_state_id": "7d45aa638265f2511f1d7d2fa282fa2caad16d7e89dd26d25ad2f5f355853952",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0056",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          10,
+          11,
+          14
+        ],
+        [
+          0,
+          1,
+          12,
+          15
+        ]
+      ],
+      "signature": "f3a43eacc10138d04a9c4b220845fe52ad816cb99a1898367c5e9a549c9e83b2",
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        6,
+        1,
+        4
+      ],
+      "n": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "L": [
+        9,
+        13,
+        14,
+        23
+      ],
+      "terminals": [
+        4,
+        3,
+        5,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          3
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 1,
+        "L": 3,
+        "CL": 1,
+        "N": 3
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          1,
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_repeat": 12,
+      "O_T_tail": 8,
+      "O_T_one": 2,
+      "C_dropped_roles": [
+        1,
+        3
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_repeat": 18,
+      "C_T_tail": 8,
+      "C_T_one": 3,
+      "L_dropped_roles": [
+        3,
+        1
+      ],
+      "L_executed_roles": [
+        0,
+        2
+      ],
+      "L_T_repeat": 18,
+      "L_T_tail": 18,
+      "L_T_one": 3,
+      "CL_dropped_roles": [
+        1,
+        3
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_repeat": 18,
+      "CL_T_tail": 8,
+      "CL_T_one": 3,
+      "N_dropped_roles": [
+        3,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_repeat": 18,
+      "N_T_tail": 8,
+      "N_T_one": 3
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "O",
+      "makespan": 8,
+      "work": 24,
+      "throughput": 3.0,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        0,
+        12
+      ],
+      "dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "executed_ids": [
+        18
+      ],
+      "executed_roles": [
+        3
+      ],
+      "count": 1,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          18
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          6,
+          13,
+          19
+        ],
+        [
+          2,
+          7,
+          14,
+          20
+        ],
+        [
+          3,
+          8,
+          15,
+          21
+        ],
+        [
+          4,
+          9,
+          16,
+          22
+        ],
+        [
+          5,
+          10,
+          17,
+          23
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 5,
+      "max_commits": 4,
+      "single_steps": 2,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/a005d7f066f46ea541debe16/attempt-001/raw.json.gz",
+      "raw_sha256": "bcf05b6bfee0a21eefe1cb16d389179d1a87b60e0f5cdc6d1805fb0a9ee4958a",
+      "run_id": "a005d7f066f46ea541debe16"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "C",
+      "makespan": 8,
+      "work": 24,
+      "throughput": 3.0,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        18
+      ],
+      "dropped_roles": [
+        1,
+        3
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13,
+          18
+        ],
+        [
+          2,
+          6,
+          14,
+          19
+        ],
+        [
+          3,
+          7,
+          15,
+          20
+        ],
+        [
+          4,
+          8,
+          16,
+          21
+        ],
+        [
+          5,
+          9,
+          17,
+          22
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 3,
+      "max_commits": 4,
+      "single_steps": 1,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/75386307321b6bfe1f371b52/attempt-001/raw.json.gz",
+      "raw_sha256": "87aff944abc27ddaa7dcdd7b238717cfdcee6ce1cc6c430843d3b7a1f1c96a83",
+      "run_id": "75386307321b6bfe1f371b52"
+    }
+  },
+  {
+    "basis": "첫 완료 수 동일 후 시간 차이",
+    "comparison": {
+      "pair_id": "E2B-s4_1010-358a05ab354261",
+      "template": "s4_1010",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "O",
+      "variant": "C",
+      "contrast": "O_to_C",
+      "T_base": 8,
+      "T_variant": 12,
+      "gain": -4,
+      "gain_pct": -50.0,
+      "throughput_delta": -1.0,
+      "first_drop_base": 0,
+      "first_drop_variant": 6,
+      "first_pick_changed": 1,
+      "first_ids_changed": 0,
+      "first_count_delta": 0,
+      "t_drop": 0,
+      "t_exec": 2,
+      "drop_index": 0,
+      "first_state_id": "ee0075a274c90b7c4f35f6d0d8e42d4f49f3a4a1b18a5941b141c6eb3a580e2b",
+      "first_cn_kind": null,
+      "initial_tie_base": 1,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "s4_1010",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "heads": [
+        [
+          0,
+          6,
+          11,
+          12
+        ],
+        [
+          1,
+          9,
+          10,
+          13
+        ],
+        [
+          2,
+          3,
+          4,
+          14
+        ],
+        [
+          5,
+          7,
+          8,
+          15
+        ]
+      ],
+      "signature": "152d08271bf181b6011d2d86c922a939199ecc94dd8ef39cdf2daa282ab71ab3",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        6,
+        1,
+        4
+      ],
+      "n": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "L": [
+        26,
+        19,
+        26,
+        29
+      ],
+      "terminals": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          0
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 1,
+        "L": 3,
+        "CL": 1,
+        "N": 0
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 1,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          0
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        1
+      ],
+      "O_executed_roles": [
+        2,
+        3
+      ],
+      "O_T_one": 3,
+      "O_T_tail": 8,
+      "O_T_repeat": 18,
+      "C_dropped_roles": [
+        1,
+        0
+      ],
+      "C_executed_roles": [
+        2,
+        3
+      ],
+      "C_T_one": 3,
+      "C_T_tail": 12,
+      "C_T_repeat": 18,
+      "L_dropped_roles": [
+        3,
+        0
+      ],
+      "L_executed_roles": [
+        1,
+        2
+      ],
+      "L_T_one": 3,
+      "L_T_tail": 13,
+      "L_T_repeat": 18,
+      "CL_dropped_roles": [
+        1,
+        0
+      ],
+      "CL_executed_roles": [
+        2,
+        3
+      ],
+      "CL_T_one": 3,
+      "CL_T_tail": 12,
+      "CL_T_repeat": 18,
+      "N_dropped_roles": [
+        0,
+        1
+      ],
+      "N_executed_roles": [
+        2,
+        3
+      ],
+      "N_T_one": 3,
+      "N_T_tail": 12,
+      "N_T_repeat": 18
+    },
+    "baseline": {
+      "pair_id": "E2B-s4_1010-358a05ab354261",
+      "template": "s4_1010",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "O",
+      "makespan": 8,
+      "work": 24,
+      "throughput": 3.0,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        6
+      ],
+      "dropped_roles": [
+        0,
+        1
+      ],
+      "executed_ids": [
+        12,
+        18
+      ],
+      "executed_roles": [
+        2,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          12,
+          18
+        ],
+        [
+          6,
+          13,
+          19
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          8,
+          14,
+          20
+        ],
+        [
+          2,
+          9,
+          15,
+          21
+        ],
+        [
+          3,
+          10,
+          16,
+          22
+        ],
+        [
+          4,
+          11,
+          17,
+          23
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 5,
+      "max_commits": 4,
+      "single_steps": 1,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/a3b64d68df87763d6b7c8fde/attempt-001/raw.json.gz",
+      "raw_sha256": "9684b663ac2a897ffa76fa02c3aee793e80f020f1ba224443d33ca86451b4eb1",
+      "run_id": "a3b64d68df87763d6b7c8fde"
+    },
+    "variant": {
+      "pair_id": "E2B-s4_1010-358a05ab354261",
+      "template": "s4_1010",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "C",
+      "makespan": 12,
+      "work": 24,
+      "throughput": 2.0,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        0
+      ],
+      "dropped_roles": [
+        1,
+        0
+      ],
+      "executed_ids": [
+        12,
+        18
+      ],
+      "executed_roles": [
+        2,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          12,
+          18
+        ],
+        [
+          6,
+          13,
+          19
+        ],
+        [
+          7,
+          14,
+          20
+        ],
+        [
+          8,
+          15,
+          21
+        ],
+        [
+          9,
+          16,
+          22
+        ],
+        [
+          10,
+          17,
+          23
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 7,
+      "max_commits": 3,
+      "single_steps": 5,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/230579e1bfd949dd4ceeaf19/attempt-001/raw.json.gz",
+      "raw_sha256": "580de6d23f22741b1e2c02fb8cffc585056e0deef919bd581f7af126bc5ee8fd",
+      "run_id": "230579e1bfd949dd4ceeaf19"
+    }
+  },
+  {
+    "basis": "최대 단축",
+    "comparison": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "L",
+      "variant": "CL",
+      "contrast": "L_to_CL",
+      "T_base": 18,
+      "T_variant": 8,
+      "gain": 10,
+      "gain_pct": 55.55555555555556,
+      "throughput_delta": 1.6666666666666667,
+      "first_drop_base": 18,
+      "first_drop_variant": 6,
+      "first_pick_changed": 1,
+      "first_ids_changed": 0,
+      "first_count_delta": 0,
+      "t_drop": 0,
+      "t_exec": 1,
+      "drop_index": 0,
+      "first_state_id": "0e13f79cfdc2bd9fbb8151243afdd815854e8ff323c209462a6f62b8c6d5f55f",
+      "first_cn_kind": null,
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0056",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          10,
+          11,
+          14
+        ],
+        [
+          0,
+          1,
+          12,
+          15
+        ]
+      ],
+      "signature": "f3a43eacc10138d04a9c4b220845fe52ad816cb99a1898367c5e9a549c9e83b2",
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        6,
+        1,
+        4
+      ],
+      "n": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "L": [
+        9,
+        13,
+        14,
+        23
+      ],
+      "terminals": [
+        4,
+        3,
+        5,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          3
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 1,
+        "L": 3,
+        "CL": 1,
+        "N": 3
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          1,
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_repeat": 12,
+      "O_T_tail": 8,
+      "O_T_one": 2,
+      "C_dropped_roles": [
+        1,
+        3
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_repeat": 18,
+      "C_T_tail": 8,
+      "C_T_one": 3,
+      "L_dropped_roles": [
+        3,
+        1
+      ],
+      "L_executed_roles": [
+        0,
+        2
+      ],
+      "L_T_repeat": 18,
+      "L_T_tail": 18,
+      "L_T_one": 3,
+      "CL_dropped_roles": [
+        1,
+        3
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_repeat": 18,
+      "CL_T_tail": 8,
+      "CL_T_one": 3,
+      "N_dropped_roles": [
+        3,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_repeat": 18,
+      "N_T_tail": 8,
+      "N_T_one": 3
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "L",
+      "makespan": 18,
+      "work": 24,
+      "throughput": 1.3333333333333333,
+      "first_drop": 18,
+      "dropped_ids": [
+        18,
+        6
+      ],
+      "dropped_roles": [
+        3,
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        23
+      ],
+      "total_drops": 18,
+      "max_commits": 2,
+      "single_steps": 12,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/f711317e2ae0d89ea7496e1f/attempt-001/raw.json.gz",
+      "raw_sha256": "84dc58c7c3ace4d88edfbb7d045f020ff34aea486d5ed5efd16af623c9927818",
+      "run_id": "f711317e2ae0d89ea7496e1f"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "CL",
+      "makespan": 8,
+      "work": 24,
+      "throughput": 3.0,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        18
+      ],
+      "dropped_roles": [
+        1,
+        3
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13,
+          18
+        ],
+        [
+          2,
+          6,
+          14,
+          19
+        ],
+        [
+          3,
+          7,
+          15,
+          20
+        ],
+        [
+          4,
+          8,
+          16,
+          21
+        ],
+        [
+          5,
+          9,
+          17,
+          22
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 3,
+      "max_commits": 4,
+      "single_steps": 1,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/1f38dbe7bdaa699f1707fddf/attempt-001/raw.json.gz",
+      "raw_sha256": "de0f2a9ec984ebfbd0e72bff8055c55e283f7d51be42050206a9b136f09b52d7",
+      "run_id": "1f38dbe7bdaa699f1707fddf"
+    }
+  },
+  {
+    "basis": "첫 완료 수 증가 후 동률",
+    "comparison": {
+      "pair_id": "E2B-c4_0233-7ee9cf61999c33",
+      "template": "c4_0233",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "baseline": "L",
+      "variant": "CL",
+      "contrast": "L_to_CL",
+      "T_base": 2,
+      "T_variant": 2,
+      "gain": 0,
+      "gain_pct": 0.0,
+      "throughput_delta": 0.0,
+      "first_drop_base": 2,
+      "first_drop_variant": 2,
+      "first_pick_changed": 0,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 1,
+      "first_state_id": "544dcd81563aef7f91212104eac984ca2160432f4ec77bd7b9fb1bbbc5f768a4",
+      "first_cn_kind": null,
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0233",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          4,
+          8,
+          13
+        ]
+      ],
+      "signature": "d3f9656c0fd5d5c5c47f2b415c52423416ea3e375b03692199c6ec392ed63db4",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        1,
+        6,
+        4
+      ],
+      "n": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "L": [
+        9,
+        12,
+        13,
+        11
+      ],
+      "terminals": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "C": [
+          2
+        ],
+        "L": [
+          2
+        ],
+        "CL": [
+          2
+        ],
+        "N": [
+          0
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 2,
+        "L": 2,
+        "CL": 2,
+        "N": 0
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        2
+      ],
+      "O_executed_roles": [
+        1,
+        3
+      ],
+      "O_T_repeat": 12,
+      "O_T_one": 2,
+      "O_T_tail": 11,
+      "C_dropped_roles": [
+        2,
+        0
+      ],
+      "C_executed_roles": [
+        1,
+        3
+      ],
+      "C_T_repeat": 12,
+      "C_T_one": 2,
+      "C_T_tail": 10,
+      "L_dropped_roles": [
+        2,
+        1,
+        3
+      ],
+      "L_executed_roles": [
+        0
+      ],
+      "L_T_repeat": 12,
+      "L_T_one": 2,
+      "L_T_tail": 12,
+      "CL_dropped_roles": [
+        2,
+        0
+      ],
+      "CL_executed_roles": [
+        1,
+        3
+      ],
+      "CL_T_repeat": 12,
+      "CL_T_one": 2,
+      "CL_T_tail": 10,
+      "N_dropped_roles": [
+        0,
+        2
+      ],
+      "N_executed_roles": [
+        1,
+        3
+      ],
+      "N_T_repeat": 12,
+      "N_T_one": 2,
+      "N_T_tail": 10
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0233-7ee9cf61999c33",
+      "template": "c4_0233",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "L",
+      "makespan": 2,
+      "work": 4,
+      "throughput": 2.0,
+      "first_drop": 2,
+      "dropped_ids": [
+        2,
+        1,
+        3
+      ],
+      "dropped_roles": [
+        2,
+        1,
+        3
+      ],
+      "executed_ids": [
+        0
+      ],
+      "executed_roles": [
+        0
+      ],
+      "count": 1,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "head_K": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        1,
+        2,
+        3
+      ],
+      "total_drops": 3,
+      "max_commits": 3,
+      "single_steps": 1,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/ed37314fad540708bddad82e/attempt-001/raw.json.gz",
+      "raw_sha256": "1e2b7b7ed28b1912aea550450479c9b25e15c96f159bdb424829280138965cbf",
+      "run_id": "ed37314fad540708bddad82e"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0233-7ee9cf61999c33",
+      "template": "c4_0233",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "CL",
+      "makespan": 2,
+      "work": 4,
+      "throughput": 2.0,
+      "first_drop": 2,
+      "dropped_ids": [
+        2,
+        0
+      ],
+      "dropped_roles": [
+        2,
+        0
+      ],
+      "executed_ids": [
+        1,
+        3
+      ],
+      "executed_roles": [
+        1,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "finished_by_role": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "head_K": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        0,
+        2
+      ],
+      "total_drops": 2,
+      "max_commits": 2,
+      "single_steps": 0,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/7169761eb39fc849c1687d1d/attempt-001/raw.json.gz",
+      "raw_sha256": "5d2ff2bf0f24e5234d06e69e42ba849e22926507c054e3ffb03b1d1ce00e6cf7",
+      "run_id": "7169761eb39fc849c1687d1d"
+    }
+  },
+  {
+    "basis": "첫 완료 수 동일 후 시간 차이",
+    "comparison": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "L",
+      "variant": "CL",
+      "contrast": "L_to_CL",
+      "T_base": 18,
+      "T_variant": 8,
+      "gain": 10,
+      "gain_pct": 55.55555555555556,
+      "throughput_delta": 1.6666666666666667,
+      "first_drop_base": 18,
+      "first_drop_variant": 6,
+      "first_pick_changed": 1,
+      "first_ids_changed": 0,
+      "first_count_delta": 0,
+      "t_drop": 0,
+      "t_exec": 1,
+      "drop_index": 0,
+      "first_state_id": "0e13f79cfdc2bd9fbb8151243afdd815854e8ff323c209462a6f62b8c6d5f55f",
+      "first_cn_kind": null,
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0056",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          10,
+          11,
+          14
+        ],
+        [
+          0,
+          1,
+          12,
+          15
+        ]
+      ],
+      "signature": "f3a43eacc10138d04a9c4b220845fe52ad816cb99a1898367c5e9a549c9e83b2",
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        6,
+        1,
+        4
+      ],
+      "n": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "L": [
+        9,
+        13,
+        14,
+        23
+      ],
+      "terminals": [
+        4,
+        3,
+        5,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "C": [
+          1
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          1
+        ],
+        "N": [
+          3
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 1,
+        "L": 3,
+        "CL": 1,
+        "N": 3
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          1,
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "O_dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_repeat": 12,
+      "O_T_tail": 8,
+      "O_T_one": 2,
+      "C_dropped_roles": [
+        1,
+        3
+      ],
+      "C_executed_roles": [
+        0,
+        2
+      ],
+      "C_T_repeat": 18,
+      "C_T_tail": 8,
+      "C_T_one": 3,
+      "L_dropped_roles": [
+        3,
+        1
+      ],
+      "L_executed_roles": [
+        0,
+        2
+      ],
+      "L_T_repeat": 18,
+      "L_T_tail": 18,
+      "L_T_one": 3,
+      "CL_dropped_roles": [
+        1,
+        3
+      ],
+      "CL_executed_roles": [
+        0,
+        2
+      ],
+      "CL_T_repeat": 18,
+      "CL_T_tail": 8,
+      "CL_T_one": 3,
+      "N_dropped_roles": [
+        3,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        2
+      ],
+      "N_T_repeat": 18,
+      "N_T_tail": 8,
+      "N_T_one": 3
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "L",
+      "makespan": 18,
+      "work": 24,
+      "throughput": 1.3333333333333333,
+      "first_drop": 18,
+      "dropped_ids": [
+        18,
+        6
+      ],
+      "dropped_roles": [
+        3,
+        1
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        23
+      ],
+      "total_drops": 18,
+      "max_commits": 2,
+      "single_steps": 12,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/f711317e2ae0d89ea7496e1f/attempt-001/raw.json.gz",
+      "raw_sha256": "84dc58c7c3ace4d88edfbb7d045f020ff34aea486d5ed5efd16af623c9927818",
+      "run_id": "f711317e2ae0d89ea7496e1f"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0056-2c1b6da46bdc40",
+      "template": "c4_0056",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "CL",
+      "makespan": 8,
+      "work": 24,
+      "throughput": 3.0,
+      "first_drop": 6,
+      "dropped_ids": [
+        6,
+        18
+      ],
+      "dropped_roles": [
+        1,
+        3
+      ],
+      "executed_ids": [
+        0,
+        12
+      ],
+      "executed_roles": [
+        0,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13,
+          18
+        ],
+        [
+          2,
+          6,
+          14,
+          19
+        ],
+        [
+          3,
+          7,
+          15,
+          20
+        ],
+        [
+          4,
+          8,
+          16,
+          21
+        ],
+        [
+          5,
+          9,
+          17,
+          22
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          11
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11
+      ],
+      "total_drops": 3,
+      "max_commits": 4,
+      "single_steps": 1,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/1f38dbe7bdaa699f1707fddf/attempt-001/raw.json.gz",
+      "raw_sha256": "de0f2a9ec984ebfbd0e72bff8055c55e283f7d51be42050206a9b136f09b52d7",
+      "run_id": "1f38dbe7bdaa699f1707fddf"
+    }
+  },
+  {
+    "basis": "최대 단축",
+    "comparison": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "baseline": "C",
+      "variant": "N",
+      "contrast": "C_to_N",
+      "T_base": 18,
+      "T_variant": 12,
+      "gain": 6,
+      "gain_pct": 33.333333333333336,
+      "throughput_delta": 0.6666666666666667,
+      "first_drop_base": 18,
+      "first_drop_variant": 12,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 0,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "c433240900fd5d7d6bf212ef3653e7cc2d93a652b20c85453f5327925d1eed37",
+      "first_cn_kind": "strict",
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0165",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          3,
+          7,
+          11
+        ],
+        [
+          4,
+          6,
+          8,
+          13
+        ],
+        [
+          1,
+          2,
+          14
+        ],
+        [
+          0,
+          9,
+          10,
+          15
+        ]
+      ],
+      "signature": "ba3b48e9b401a89c06d2c9d5818f6acce6b22d8d38347e5599d54f5405626216",
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "c": [
+        1,
+        4,
+        4,
+        5
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "L": [
+        19,
+        11,
+        13,
+        21
+      ],
+      "terminals": [
+        4,
+        5,
+        4,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "C": [
+          3
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          3
+        ],
+        "N": [
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 3,
+        "L": 3,
+        "CL": 3,
+        "N": 2
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        2,
+        1
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_one": 4,
+      "O_T_tail": 12,
+      "O_T_repeat": 24,
+      "C_dropped_roles": [
+        3,
+        2
+      ],
+      "C_executed_roles": [
+        0,
+        1
+      ],
+      "C_T_one": 3,
+      "C_T_tail": 12,
+      "C_T_repeat": 18,
+      "L_dropped_roles": [
+        3,
+        0,
+        2
+      ],
+      "L_executed_roles": [
+        1
+      ],
+      "L_T_one": 4,
+      "L_T_tail": 17,
+      "L_T_repeat": 24,
+      "CL_dropped_roles": [
+        3,
+        2
+      ],
+      "CL_executed_roles": [
+        0,
+        1
+      ],
+      "CL_T_one": 3,
+      "CL_T_tail": 13,
+      "CL_T_repeat": 18,
+      "N_dropped_roles": [
+        2,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        3
+      ],
+      "N_T_one": 2,
+      "N_T_tail": 12,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "C",
+      "makespan": 18,
+      "work": 24,
+      "throughput": 1.3333333333333333,
+      "first_drop": 18,
+      "dropped_ids": [
+        18,
+        12
+      ],
+      "dropped_roles": [
+        3,
+        2
+      ],
+      "executed_ids": [
+        0,
+        6
+      ],
+      "executed_roles": [
+        0,
+        1
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        17
+      ],
+      "total_drops": 18,
+      "max_commits": 2,
+      "single_steps": 12,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/d29723d87d5fbe761e4b328f/attempt-001/raw.json.gz",
+      "raw_sha256": "3d1321805b560284c75764e999a1a85a05395de154b473b0b2c0cb099059623e",
+      "run_id": "d29723d87d5fbe761e4b328f"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "N",
+      "makespan": 12,
+      "work": 24,
+      "throughput": 2.0,
+      "first_drop": 12,
+      "dropped_ids": [
+        12,
+        6
+      ],
+      "dropped_roles": [
+        2,
+        1
+      ],
+      "executed_ids": [
+        0,
+        18
+      ],
+      "executed_roles": [
+        0,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11,
+        17
+      ],
+      "total_drops": 12,
+      "max_commits": 2,
+      "single_steps": 0,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/54676f09482f60071b53c141/attempt-001/raw.json.gz",
+      "raw_sha256": "b9e8352b1d17c4e4c45864edaa11d751a3e69475620958d533b892361c507a1a",
+      "run_id": "54676f09482f60071b53c141"
+    }
+  },
+  {
+    "basis": "최대 악화",
+    "comparison": {
+      "pair_id": "E2B-s4_0832-80b6da9ab7088d",
+      "template": "s4_0832",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "baseline": "C",
+      "variant": "N",
+      "contrast": "C_to_N",
+      "T_base": 7,
+      "T_variant": 8,
+      "gain": -1,
+      "gain_pct": -14.285714285714286,
+      "throughput_delta": -0.4285714285714284,
+      "first_drop_base": 18,
+      "first_drop_variant": 0,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 0,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "941e2a7702a92c4d5279a45b29258168ffbf449a296acbbd0541bc56b3f02022",
+      "first_cn_kind": "strict",
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "s4_0832",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "heads": [
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          0,
+          4,
+          15
+        ]
+      ],
+      "signature": "ce366c837ef18be2abdddfca9e6fd43108633a18a2189f062feda18107e521f7",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        4,
+        1,
+        6
+      ],
+      "n": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "L": [
+        12,
+        12,
+        15,
+        25
+      ],
+      "terminals": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "C": [
+          3
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          3
+        ],
+        "N": [
+          0
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 3,
+        "L": 3,
+        "CL": 3,
+        "N": 0
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          0
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        1
+      ],
+      "O_executed_roles": [
+        2,
+        3
+      ],
+      "O_T_repeat": 18,
+      "O_T_tail": 8,
+      "O_T_one": 3,
+      "C_dropped_roles": [
+        3,
+        0
+      ],
+      "C_executed_roles": [
+        1,
+        2
+      ],
+      "C_T_repeat": 18,
+      "C_T_tail": 7,
+      "C_T_one": 3,
+      "L_dropped_roles": [
+        3,
+        2,
+        0
+      ],
+      "L_executed_roles": [
+        1
+      ],
+      "L_T_repeat": 24,
+      "L_T_tail": 14,
+      "L_T_one": 4,
+      "CL_dropped_roles": [
+        3,
+        0
+      ],
+      "CL_executed_roles": [
+        1,
+        2
+      ],
+      "CL_T_repeat": 18,
+      "CL_T_tail": 7,
+      "CL_T_one": 3,
+      "N_dropped_roles": [
+        0,
+        1
+      ],
+      "N_executed_roles": [
+        2,
+        3
+      ],
+      "N_T_repeat": 18,
+      "N_T_tail": 8,
+      "N_T_one": 3
+    },
+    "baseline": {
+      "pair_id": "E2B-s4_0832-80b6da9ab7088d",
+      "template": "s4_0832",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "C",
+      "makespan": 7,
+      "work": 24,
+      "throughput": 3.4285714285714284,
+      "first_drop": 18,
+      "dropped_ids": [
+        18,
+        0
+      ],
+      "dropped_roles": [
+        3,
+        0
+      ],
+      "executed_ids": [
+        6,
+        12
+      ],
+      "executed_roles": [
+        1,
+        2
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          6,
+          12
+        ],
+        [
+          0,
+          7,
+          13,
+          18
+        ],
+        [
+          1,
+          8,
+          14,
+          19
+        ],
+        [
+          2,
+          9,
+          15,
+          20
+        ],
+        [
+          3,
+          10,
+          16,
+          21
+        ],
+        [
+          4,
+          11,
+          17,
+          22
+        ],
+        [
+          5,
+          23
+        ]
+      ],
+      "finished_by_role": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5,
+        23
+      ],
+      "total_drops": 2,
+      "max_commits": 4,
+      "single_steps": 0,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/f2a3e8c2ccc1ea49168376c1/attempt-001/raw.json.gz",
+      "raw_sha256": "88261e47ac258ca306cbb366567001a28a57f61c489452bfc004b480dd4f195e",
+      "run_id": "f2a3e8c2ccc1ea49168376c1"
+    },
+    "variant": {
+      "pair_id": "E2B-s4_0832-80b6da9ab7088d",
+      "template": "s4_0832",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "spaced",
+      "supply": "F1",
+      "mode": "tail",
+      "policy": "N",
+      "makespan": 8,
+      "work": 24,
+      "throughput": 3.0,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        6
+      ],
+      "dropped_roles": [
+        0,
+        1
+      ],
+      "executed_ids": [
+        12,
+        18
+      ],
+      "executed_roles": [
+        2,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          12,
+          18
+        ],
+        [
+          6,
+          13,
+          19
+        ],
+        [
+          0,
+          7,
+          14
+        ],
+        [
+          1,
+          8,
+          15,
+          20
+        ],
+        [
+          2,
+          9,
+          16,
+          21
+        ],
+        [
+          3,
+          10,
+          17,
+          22
+        ],
+        [
+          4,
+          11,
+          23
+        ],
+        [
+          5
+        ]
+      ],
+      "finished_by_role": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        5
+      ],
+      "total_drops": 4,
+      "max_commits": 4,
+      "single_steps": 1,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/85a9da8b9788958c55894c32/attempt-001/raw.json.gz",
+      "raw_sha256": "37995d5c6d48aee3d155212750035033004f57c7bf3d8addf3c2d93f8440b8d5",
+      "run_id": "85a9da8b9788958c55894c32"
+    }
+  },
+  {
+    "basis": "첫 완료 수 증가 후 동률",
+    "comparison": {
+      "pair_id": "E2B-c4_0044-1cf08d1dfa5a9d",
+      "template": "c4_0044",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "baseline": "C",
+      "variant": "N",
+      "contrast": "C_to_N",
+      "T_base": 3,
+      "T_variant": 3,
+      "gain": 0,
+      "gain_pct": 0.0,
+      "throughput_delta": 0.0,
+      "first_drop_base": 3,
+      "first_drop_variant": 0,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 1,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "03dbbcc40c7868b202ea8de791b8537eb65656ae5bea0862041247ef1fd4e520",
+      "first_cn_kind": "strict",
+      "initial_tie_base": 0,
+      "initial_tie_variant": 1
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0044",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          3,
+          5,
+          11
+        ],
+        [
+          2,
+          4,
+          12,
+          14
+        ]
+      ],
+      "signature": "cb4db1b246fcc15eb10de45ce860acd9f89eb1cfab52d17f1179d51d1a5da1a9",
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "c": [
+        5,
+        2,
+        5,
+        6
+      ],
+      "n": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "L": [
+        13,
+        9,
+        18,
+        19
+      ],
+      "terminals": [
+        4,
+        3,
+        4,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "C": [
+          3
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          3
+        ],
+        "N": [
+          0,
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 1,
+        "C": 3,
+        "L": 3,
+        "CL": 3,
+        "N": 0
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 1,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "O_dropped_roles": [
+        1,
+        0,
+        2
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_one": 3,
+      "O_T_repeat": 18,
+      "O_T_tail": 8,
+      "C_dropped_roles": [
+        3,
+        1,
+        0
+      ],
+      "C_executed_roles": [
+        2
+      ],
+      "C_T_one": 3,
+      "C_T_repeat": 18,
+      "C_T_tail": 8,
+      "L_dropped_roles": [
+        3,
+        2,
+        0
+      ],
+      "L_executed_roles": [
+        1
+      ],
+      "L_T_one": 4,
+      "L_T_repeat": 24,
+      "L_T_tail": 12,
+      "CL_dropped_roles": [
+        3,
+        2,
+        0
+      ],
+      "CL_executed_roles": [
+        1
+      ],
+      "CL_T_one": 4,
+      "CL_T_repeat": 24,
+      "CL_T_tail": 12,
+      "N_dropped_roles": [
+        0,
+        2
+      ],
+      "N_executed_roles": [
+        1,
+        3
+      ],
+      "N_T_one": 3,
+      "N_T_repeat": 18,
+      "N_T_tail": 8
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0044-1cf08d1dfa5a9d",
+      "template": "c4_0044",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "C",
+      "makespan": 3,
+      "work": 4,
+      "throughput": 1.3333333333333333,
+      "first_drop": 3,
+      "dropped_ids": [
+        3,
+        1,
+        0
+      ],
+      "dropped_roles": [
+        3,
+        1,
+        0
+      ],
+      "executed_ids": [
+        2
+      ],
+      "executed_roles": [
+        2
+      ],
+      "count": 1,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "finished_by_role": [
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "head_K": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        0
+      ],
+      "total_drops": 4,
+      "max_commits": 2,
+      "single_steps": 2,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/1e97fa64f68497a13099fd67/attempt-001/raw.json.gz",
+      "raw_sha256": "871f69aad7b764722708d8481806651877841515798f46905e9a319bb9e4f2a2",
+      "run_id": "1e97fa64f68497a13099fd67"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0044-1cf08d1dfa5a9d",
+      "template": "c4_0044",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "one",
+      "policy": "N",
+      "makespan": 3,
+      "work": 4,
+      "throughput": 1.3333333333333333,
+      "first_drop": 0,
+      "dropped_ids": [
+        0,
+        2
+      ],
+      "dropped_roles": [
+        0,
+        2
+      ],
+      "executed_ids": [
+        1,
+        3
+      ],
+      "executed_roles": [
+        1,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 1,
+      "schedule": [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "finished_by_role": [
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "head_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "head_K": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "last_ids": [
+        0
+      ],
+      "total_drops": 3,
+      "max_commits": 2,
+      "single_steps": 2,
+      "strict_cn": 1,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/0e9fa2043c208381d944b3a4/attempt-001/raw.json.gz",
+      "raw_sha256": "18e366ae9a359ca91087799cb3ec6bbeea7d00150d370fd2e3cb22a2b001d5b3",
+      "run_id": "0e9fa2043c208381d944b3a4"
+    }
+  },
+  {
+    "basis": "첫 완료 수 동일 후 시간 차이",
+    "comparison": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "baseline": "C",
+      "variant": "N",
+      "contrast": "C_to_N",
+      "T_base": 18,
+      "T_variant": 12,
+      "gain": 6,
+      "gain_pct": 33.333333333333336,
+      "throughput_delta": 0.6666666666666667,
+      "first_drop_base": 18,
+      "first_drop_variant": 12,
+      "first_pick_changed": 1,
+      "first_ids_changed": 1,
+      "first_count_delta": 0,
+      "t_drop": 0,
+      "t_exec": 0,
+      "drop_index": 0,
+      "first_state_id": "c433240900fd5d7d6bf212ef3653e7cc2d93a652b20c85453f5327925d1eed37",
+      "first_cn_kind": "strict",
+      "initial_tie_base": 0,
+      "initial_tie_variant": 0
+    },
+    "geometry": {
+      "block": "E2B",
+      "template": "c4_0165",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "heads": [
+        [
+          3,
+          7,
+          11
+        ],
+        [
+          4,
+          6,
+          8,
+          13
+        ],
+        [
+          1,
+          2,
+          14
+        ],
+        [
+          0,
+          9,
+          10,
+          15
+        ]
+      ],
+      "signature": "ba3b48e9b401a89c06d2c9d5818f6acce6b22d8d38347e5599d54f5405626216",
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "c": [
+        1,
+        4,
+        4,
+        5
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "L": [
+        19,
+        11,
+        13,
+        21
+      ],
+      "terminals": [
+        4,
+        5,
+        4,
+        5
+      ],
+      "cn_kind": "strict",
+      "candidate_roles": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "max_roles": {
+        "O": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "C": [
+          3
+        ],
+        "L": [
+          3
+        ],
+        "CL": [
+          3
+        ],
+        "N": [
+          2
+        ]
+      },
+      "pick_roles": {
+        "O": 0,
+        "C": 3,
+        "L": 3,
+        "CL": 3,
+        "N": 2
+      },
+      "L_tie": 0,
+      "C_tie": 0,
+      "N_tie": 0,
+      "terminals_equal": 0,
+      "triple_shared": null,
+      "overlaps": [
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ],
+      "O_dropped_roles": [
+        0,
+        2,
+        1
+      ],
+      "O_executed_roles": [
+        3
+      ],
+      "O_T_one": 4,
+      "O_T_tail": 12,
+      "O_T_repeat": 24,
+      "C_dropped_roles": [
+        3,
+        2
+      ],
+      "C_executed_roles": [
+        0,
+        1
+      ],
+      "C_T_one": 3,
+      "C_T_tail": 12,
+      "C_T_repeat": 18,
+      "L_dropped_roles": [
+        3,
+        0,
+        2
+      ],
+      "L_executed_roles": [
+        1
+      ],
+      "L_T_one": 4,
+      "L_T_tail": 17,
+      "L_T_repeat": 24,
+      "CL_dropped_roles": [
+        3,
+        2
+      ],
+      "CL_executed_roles": [
+        0,
+        1
+      ],
+      "CL_T_one": 3,
+      "CL_T_tail": 13,
+      "CL_T_repeat": 18,
+      "N_dropped_roles": [
+        2,
+        1
+      ],
+      "N_executed_roles": [
+        0,
+        3
+      ],
+      "N_T_one": 2,
+      "N_T_tail": 12,
+      "N_T_repeat": 12
+    },
+    "baseline": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "C",
+      "makespan": 18,
+      "work": 24,
+      "throughput": 1.3333333333333333,
+      "first_drop": 18,
+      "dropped_ids": [
+        18,
+        12
+      ],
+      "dropped_roles": [
+        3,
+        2
+      ],
+      "executed_ids": [
+        0,
+        6
+      ],
+      "executed_roles": [
+        0,
+        1
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        17
+      ],
+      "total_drops": 18,
+      "max_commits": 2,
+      "single_steps": 12,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/d29723d87d5fbe761e4b328f/attempt-001/raw.json.gz",
+      "raw_sha256": "3d1321805b560284c75764e999a1a85a05395de154b473b0b2c0cb099059623e",
+      "run_id": "d29723d87d5fbe761e4b328f"
+    },
+    "variant": {
+      "pair_id": "E2B-c4_0165-f1746da3701667",
+      "template": "c4_0165",
+      "block": "E2B",
+      "topology": "four",
+      "layout": "compact",
+      "supply": "F1",
+      "mode": "repeat",
+      "policy": "N",
+      "makespan": 12,
+      "work": 24,
+      "throughput": 2.0,
+      "first_drop": 12,
+      "dropped_ids": [
+        12,
+        6
+      ],
+      "dropped_roles": [
+        2,
+        1
+      ],
+      "executed_ids": [
+        0,
+        18
+      ],
+      "executed_roles": [
+        0,
+        3
+      ],
+      "count": 2,
+      "first_drop_tie": 0,
+      "schedule": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          17
+        ]
+      ],
+      "finished_by_role": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "head_ids": [
+        0,
+        6,
+        12,
+        18
+      ],
+      "head_K": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "last_ids": [
+        11,
+        17
+      ],
+      "total_drops": 12,
+      "max_commits": 2,
+      "single_steps": 0,
+      "strict_cn": 6,
+      "tie_split_cn": 0,
+      "raw_file": "results/followup/E/runs/54676f09482f60071b53c141/attempt-001/raw.json.gz",
+      "raw_sha256": "b9e8352b1d17c4e4c45864edaa11d751a3e69475620958d533b892361c507a1a",
+      "run_id": "54676f09482f60071b53c141"
+    }
+  }
+]

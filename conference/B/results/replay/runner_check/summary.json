@@ -1,0 +1,83 @@
+{
+  "groups": [
+    {
+      "axis": "all",
+      "choice_changed": 0,
+      "equal": 0,
+      "improved": 0,
+      "invalid_or_missing": 1,
+      "label": "all",
+      "median_delta_pct": null,
+      "median_delta_steps": null,
+      "planned": 1,
+      "range_delta_pct": null,
+      "range_delta_steps": null,
+      "valid": 0,
+      "worse": 0
+    },
+    {
+      "axis": "family",
+      "choice_changed": 0,
+      "equal": 0,
+      "improved": 0,
+      "invalid_or_missing": 1,
+      "label": "qft",
+      "median_delta_pct": null,
+      "median_delta_steps": null,
+      "planned": 1,
+      "range_delta_pct": null,
+      "range_delta_steps": null,
+      "valid": 0,
+      "worse": 0
+    },
+    {
+      "axis": "size",
+      "choice_changed": 0,
+      "equal": 0,
+      "improved": 0,
+      "invalid_or_missing": 1,
+      "label": "small",
+      "median_delta_pct": null,
+      "median_delta_steps": null,
+      "planned": 1,
+      "range_delta_pct": null,
+      "range_delta_steps": null,
+      "valid": 0,
+      "worse": 0
+    },
+    {
+      "axis": "layout",
+      "choice_changed": 0,
+      "equal": 0,
+      "improved": 0,
+      "invalid_or_missing": 1,
+      "label": "compact",
+      "median_delta_pct": null,
+      "median_delta_steps": null,
+      "planned": 1,
+      "range_delta_pct": null,
+      "range_delta_steps": null,
+      "valid": 0,
+      "worse": 0
+    },
+    {
+      "axis": "supply",
+      "choice_changed": 0,
+      "equal": 0,
+      "improved": 0,
+      "invalid_or_missing": 1,
+      "label": "unlimited",
+      "median_delta_pct": null,
+      "median_delta_steps": null,
+      "planned": 1,
+      "range_delta_pct": null,
+      "range_delta_steps": null,
+      "valid": 0,
+      "worse": 0
+    }
+  ],
+  "run_status": {
+    "diagnostic/congestion/timeout": 1,
+    "diagnostic/criticality/timeout": 1
+  }
+}

@@ -1,0 +1,6 @@
+axis,label,planned,valid,invalid_or_missing,improved,equal,worse,choice_changed,median_delta_steps,range_delta_steps,median_delta_pct,range_delta_pct
+all,all,1,0,1,0,0,0,0,,,,
+family,qft,1,0,1,0,0,0,0,,,,
+size,small,1,0,1,0,0,0,0,,,,
+layout,compact,1,0,1,0,0,0,0,,,,
+supply,unlimited,1,0,1,0,0,0,0,,,,

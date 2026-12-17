@@ -1,0 +1,267 @@
+{
+  "checks": [
+    {
+      "committed_step12": [
+        17,
+        21
+      ],
+      "corrected_steps": [
+        12
+      ],
+      "eligible_steps": [
+        12,
+        142,
+        149,
+        162,
+        203,
+        231
+      ],
+      "first_common_state_id": "11924af911fa7803fbf0e69927deff3b698d55abb08937e29d4913090c45e27c",
+      "index": 0,
+      "makespan": 318,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 318
+      },
+      "observer": true,
+      "pid": 93845,
+      "policy": "KCL-P3-1",
+      "schedule_sha256": "c75fa5d5f774f79a93e96b7145a8a6f8a97393e2aaf06e91ebc85636267dd712",
+      "supply": {
+        "current_time": 318,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "trace_sha256": "3e0d89f79b3e73ab05cfd505701c85c8cdc7b9bd20dad91bfdc07cad172a2627"
+    },
+    {
+      "committed_step12": [
+        17,
+        21
+      ],
+      "index": 1,
+      "makespan": 318,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 318
+      },
+      "observer": false,
+      "pid": 93845,
+      "policy": "KCL-P3-1",
+      "schedule_sha256": "c75fa5d5f774f79a93e96b7145a8a6f8a97393e2aaf06e91ebc85636267dd712",
+      "supply": {
+        "current_time": 318,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      }
+    },
+    {
+      "committed_step12": [
+        17,
+        21
+      ],
+      "corrected_steps": [
+        12
+      ],
+      "eligible_steps": [
+        12,
+        142,
+        149,
+        162,
+        203,
+        231
+      ],
+      "first_common_state_id": "11924af911fa7803fbf0e69927deff3b698d55abb08937e29d4913090c45e27c",
+      "index": 2,
+      "makespan": 318,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 318
+      },
+      "observer": true,
+      "pid": 93845,
+      "policy": "KCL-P3-1",
+      "schedule_sha256": "c75fa5d5f774f79a93e96b7145a8a6f8a97393e2aaf06e91ebc85636267dd712",
+      "supply": {
+        "current_time": 318,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "trace_sha256": "3e0d89f79b3e73ab05cfd505701c85c8cdc7b9bd20dad91bfdc07cad172a2627"
+    },
+    {
+      "committed_step12": [
+        17,
+        21
+      ],
+      "corrected_steps": [
+        12,
+        142,
+        149,
+        161,
+        165,
+        181,
+        202,
+        208,
+        228,
+        267
+      ],
+      "eligible_steps": [
+        12,
+        142,
+        149,
+        161,
+        165,
+        181,
+        202,
+        208,
+        228,
+        267
+      ],
+      "first_common_state_id": "11924af911fa7803fbf0e69927deff3b698d55abb08937e29d4913090c45e27c",
+      "index": 0,
+      "makespan": 315,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": true,
+      "pid": 93845,
+      "policy": "KCL-P3",
+      "schedule_sha256": "adc198bcf7fefc59f12e5eb82badc48db54ce421b4edf3095cb6e219aa3bd1e4",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "trace_sha256": "3d91c00c4ad33907decdfcb4cd9b0f42c6e150e57f6d4cfb60c5ee5b68f0ccf1"
+    },
+    {
+      "committed_step12": [
+        17,
+        21
+      ],
+      "index": 1,
+      "makespan": 315,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": false,
+      "pid": 93845,
+      "policy": "KCL-P3",
+      "schedule_sha256": "adc198bcf7fefc59f12e5eb82badc48db54ce421b4edf3095cb6e219aa3bd1e4",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      }
+    },
+    {
+      "committed_step12": [
+        17,
+        21
+      ],
+      "corrected_steps": [
+        12,
+        142,
+        149,
+        161,
+        165,
+        181,
+        202,
+        208,
+        228,
+        267
+      ],
+      "eligible_steps": [
+        12,
+        142,
+        149,
+        161,
+        165,
+        181,
+        202,
+        208,
+        228,
+        267
+      ],
+      "first_common_state_id": "11924af911fa7803fbf0e69927deff3b698d55abb08937e29d4913090c45e27c",
+      "index": 2,
+      "makespan": 315,
+      "metadata": {
+        "completed": true,
+        "num_nodes_completed": 686,
+        "num_nodes_total": 686,
+        "total_elapsed_steps": 315
+      },
+      "observer": true,
+      "pid": 93845,
+      "policy": "KCL-P3",
+      "schedule_sha256": "adc198bcf7fefc59f12e5eb82badc48db54ce421b4edf3095cb6e219aa3bd1e4",
+      "supply": {
+        "current_time": 315,
+        "num_ready": 1,
+        "num_terminals": 3,
+        "preparation_cycles": 1,
+        "source_type": "factory",
+        "total_consumed": 686,
+        "total_wait_cycles": 0,
+        "unlimited": false
+      },
+      "trace_sha256": "3d91c00c4ad33907decdfcb4cd9b0f42c6e150e57f6d4cfb60c5ee5b68f0ccf1"
+    }
+  ],
+  "guard": {
+    "a0_operations": 96,
+    "a1_dag_sha256": "e297e4bdb9b0f6bd44a4a226a8769e1f26d446ae987eed262e8643166ad14445",
+    "a1_operations": 72,
+    "a1_structural_sha256": "668673932a1afd1a07f378acf315eb5a2f371eb7a2b0aff6e9f752b9f0ec4c8e",
+    "input_sha256": "9bb2bc4df92909e6dec0a12974ec88cb806711179fcb341fb4f5e942f6f1b6b9",
+    "instance": "qnn-12",
+    "passed": true,
+    "pid": 93845,
+    "removed": 24
+  },
+  "pair_id": "qaoa-32-s103200-compact-F1-080727c24e91",
+  "passed": true,
+  "pid": 93845,
+  "role": "observer",
+  "runs": 6,
+  "second_opportunity": 142
+}

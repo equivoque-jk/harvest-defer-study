@@ -1,0 +1,12 @@
+{
+  "active": [],
+  "budget_seconds_used": 210.268,
+  "manifest_id": "4bfc854ab4bd07611af17afcae54e8e190d55d41499e1c71143da94bf92a1b45",
+  "planned": 160,
+  "recorded": 160,
+  "state": "finished",
+  "statuses": {
+    "complete": 160
+  },
+  "updated_utc": "2026-12-16T23:28:38+00:00"
+}

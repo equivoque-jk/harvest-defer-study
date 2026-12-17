@@ -1,0 +1,22 @@
+{
+  "followup_fresh_runs": 6540,
+  "fresh_diagnostic_runs": {
+    "A0": 2112,
+    "A1": 2112,
+    "B_new": 3168,
+    "C_new": 1260,
+    "initial_16": 32
+  },
+  "initial_and_expanded_fresh_runs": 2144,
+  "note": "Reused A1 and B observations, square controls, pilots, timing repeats are excluded from fresh counts.",
+  "statistics_file": "results/followup/C/integrated_stage_results.csv",
+  "summary_sha256": {
+    "results/expanded/main/summary.csv": "b52b9647d460b51af5ab0d3c8f3d99b09c93d5560a56a1d7ab01225ae682adde",
+    "results/followup/A/summary.csv": "f04007fe67999eb002ad6ed1ee9f4680b98215367eaf078a3887065cec835527",
+    "results/followup/B/summary.csv": "19b442fc30a92693b36cbcb7165eb555d31b65441a55d3293c4e1a33968a285b",
+    "results/followup/C/orientation_pairs.csv": "d4de1039eb77229c7870506ad8d60d8b1c270ef88e6a122e18430e3488e6f1a6",
+    "results/followup/C/summary.csv": "bb42ec9ba0b264ee8c350c33319244146bc57e95e9c1a8756d87a11fc712b5ea",
+    "results/main/summary.csv": "93ffcd3422bb8b52e57ef6e67fe8c68297b723d187779c954cd47410ab328f74"
+  },
+  "total_unique_diagnostic_runs": 8684
+}

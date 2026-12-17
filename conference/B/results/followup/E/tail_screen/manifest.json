@@ -1,0 +1,109 @@
+{
+  "source": "results/followup/E/e0/p3.json",
+  "input_sha256": "68893787217796f3d6488dfad77a63814193e548ea6cc320de522d3c5936cbcd",
+  "sources": {
+    "experiment_e/tail_screen.py": "985a37b809a940c828d3ec31a5fd709c68ee9c5a7e0d2212f491114803b31e83",
+    "study/experiment.py": "4ad529b4487353449946acc3d63ab1e7e5855168b84064b78f382410ed15616e",
+    "study/identity_batch.py": "fa3dd099161dcd13d68b7cd7b7cc35334fe3bc68e46b91c2b64d35d8bdf06953",
+    "plans/E_controlled_circuits_v2.md": "ee12d0b232a2b02f16d1f1ef0879b46dc056a01403de62fe460aca4437ed8578",
+    "experiment_d/runtime/harvest/routing/scheduler.py": "8ee366db3cf895bd235a808a7206b96fa2aab81eccae4ed75fe7e40f42081069",
+    "experiment_d/runtime/harvest/routing/processor.py": "a1b0dab4534ed39b111419e7e2ca1a2cc7c4ed3086c29baa95d901df00e25fbb",
+    "experiment_d/runtime/harvest/layout/engine.py": "4125b6f74021925fa9beba6515e71d56b56e62b453453e5a3860746daacf3aae",
+    "experiment_d/runtime/harvest/layout/presets.py": "bc026644712d4c2cc4215ffb2eda1e8352bc0f0f5368ce25d31750a9ea75a6df"
+  },
+  "seed": 151903,
+  "max_templates": 12,
+  "proposals_per_template": 300,
+  "packer": {
+    "max_iters": 4,
+    "alpha": 2.0,
+    "beta": 1.5,
+    "stagnation_limit": 2,
+    "greedy_order": "min_size",
+    "capacity": 1,
+    "prune_cycles": true,
+    "seed": null
+  },
+  "workers": 6,
+  "layout": [
+    4,
+    4
+  ],
+  "ports": 3,
+  "side": "top",
+  "cooldown": 1,
+  "frontiers": [
+    "aBC",
+    "Abc",
+    "abc",
+    "ab",
+    "ac",
+    "Ab",
+    "Ac",
+    "bc"
+  ],
+  "order_checks_per_proposal": 28,
+  "targets": [
+    "parallel",
+    "serial"
+  ],
+  "parallel": "no post-negotiation overlap in any frontier order",
+  "serial": "only b and c overlap, whenever both are present",
+  "ranking": [
+    "failed_frontiers",
+    "failed_orders",
+    "failed_inherited_bc_abc",
+    "proposal"
+  ],
+  "ordered": "first passing all eight inherited orders when no exact solution",
+  "proposals": [
+    {
+      "template": "c3_0010",
+      "sha256": "b233b87e3ded77d65b39d87bf3f3c74a177982917787ef66ff4dd72fc128f129"
+    },
+    {
+      "template": "c3_0004",
+      "sha256": "18c2c29315a10c90f630d9fde1d82a7de3c7f5b1c0e030dc3c613dc78b88d6b1"
+    },
+    {
+      "template": "c3_0017",
+      "sha256": "92ed0920ccf8cdf50ed362b62af69a8a1ae13921fd5a6674f09022b9e8812010"
+    },
+    {
+      "template": "c3_0011",
+      "sha256": "51e4b7da1182bfe58bce0ed8a39fbbfe4d0541745a8304d0c511ec2ab09aca0e"
+    },
+    {
+      "template": "c3_0131",
+      "sha256": "cec352b0f7cf0f88db656ccf3dfedf55170ed73a36008d89c59a1a4723030f95"
+    },
+    {
+      "template": "c3_0018",
+      "sha256": "180e932ffdc55161d79cb8145057de39ea59fb1aad9b0d0650115a14d48d6f34"
+    },
+    {
+      "template": "s3_0006",
+      "sha256": "512742ac854e7472b7c2d1c681263a3d68aaaa67f9a26e7319f9032940418fd7"
+    },
+    {
+      "template": "s3_0486",
+      "sha256": "e65d10c7f56d1ddae542a4bb185425c6648446a61a4275a3b332102c38239c16"
+    },
+    {
+      "template": "s3_0114",
+      "sha256": "a3e7796183639a5fa79e7a76cd929b78f96e13a1f04b27026973e4a282e7618f"
+    },
+    {
+      "template": "s3_0013",
+      "sha256": "ae906758f8f6393452e9c84ce1d4f3e7f5869f54175d46ca71b6b13b3a492a2d"
+    },
+    {
+      "template": "s3_0961",
+      "sha256": "6166a65d0b8b2ef22a75e0db01a7a0c832d2042c997c11f6531fcf65939b941d"
+    },
+    {
+      "template": "s3_0126",
+      "sha256": "35bb91001d366397c77c2bcfbb98be560ec03764082d0243174532911e4f2212"
+    }
+  ]
+}

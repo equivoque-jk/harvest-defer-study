@@ -1,0 +1,1565 @@
+{
+ "affected_operations": [
+  {
+   "dependencies": [
+    4,
+    7
+   ],
+   "direct_member": true,
+   "operation": 8,
+   "steps": {
+    "KCL": 7,
+    "KCL-P3": 6,
+    "KCL-P3-1": 6
+   }
+  },
+  {
+   "dependencies": [
+    8,
+    11
+   ],
+   "direct_member": false,
+   "operation": 12,
+   "steps": {
+    "KCL": 10,
+    "KCL-P3": 7,
+    "KCL-P3-1": 10
+   }
+  },
+  {
+   "dependencies": [
+    8,
+    12
+   ],
+   "direct_member": false,
+   "operation": 13,
+   "steps": {
+    "KCL": 12,
+    "KCL-P3": 9,
+    "KCL-P3-1": 12
+   }
+  },
+  {
+   "dependencies": [
+    10,
+    15
+   ],
+   "direct_member": true,
+   "operation": 16,
+   "steps": {
+    "KCL": 6,
+    "KCL-P3": 6,
+    "KCL-P3-1": 6
+   }
+  },
+  {
+   "dependencies": [
+    11,
+    16
+   ],
+   "direct_member": false,
+   "operation": 17,
+   "steps": {
+    "KCL": 7,
+    "KCL-P3": 7,
+    "KCL-P3-1": 7
+   }
+  },
+  {
+   "dependencies": [
+    16
+   ],
+   "direct_member": false,
+   "operation": 19,
+   "steps": {
+    "KCL": 9,
+    "KCL-P3": 8,
+    "KCL-P3-1": 9
+   }
+  },
+  {
+   "dependencies": [
+    9
+   ],
+   "direct_member": true,
+   "operation": 23,
+   "steps": {
+    "KCL": 8,
+    "KCL-P3": 10,
+    "KCL-P3-1": 8
+   }
+  },
+  {
+   "dependencies": [
+    15,
+    23
+   ],
+   "direct_member": false,
+   "operation": 24,
+   "steps": {
+    "KCL": 10,
+    "KCL-P3": 11,
+    "KCL-P3-1": 10
+   }
+  },
+  {
+   "dependencies": [
+    23
+   ],
+   "direct_member": false,
+   "operation": 31,
+   "steps": {
+    "KCL": 14,
+    "KCL-P3": 12,
+    "KCL-P3-1": 14
+   }
+  }
+ ],
+ "correction_state_ids": [
+  "9febc254fe56c75b9e075735cefaf0b198852365695a763896e10dafb75366bd",
+  "807ea5ad4f52999a9ba9bfbbe071fc3b4196a3e1b930acc7bac524f389a0f6b0",
+  "e773dc59dcb6192088c8f363a0e71f82372db371d1f8d32b67c45f4eb4b6fc00",
+  "3f53d431fd08d82d708ce92c12cc71b1a1692dce7b3d1fe0eb6529c622f81bba",
+  "0463ab618decc1a70c746c6d19b720487953f1629bcea1697da1e2d33c775439",
+  "fc2bbdcfbc185a8a79d92d2384079d09f7c43e7724f4641bc3ebaa53749563a0",
+  "0eb648aef377c4f30a1b1395bef319b4ec197ff8657d4c40311846ed68e2f96e",
+  "6459b09f2c17595c8793aba269e20d35fe864b08a9e1ad71f06ecc7d502661cf",
+  "9d81facd75b353300cfe1d63fa93e7e78e91969026a7039c40159e5f951dcd51",
+  "6fc04432aff3c9df398d617907fa01523e3b7c3bc7cd911832fcfeff68610dde",
+  "bb29a44f73657d59f190e67caa48c0cffd65b24e4147b9346be78f39349a60de",
+  "43fbb99e9d6fb09023b8e96d74813e6a1be8e8d5911be357b5e8f506e0de111c",
+  "9e160176f4c8e9bc3d1ee028666a0332b8ac00153da9e33c27e6373ff17e0602",
+  "3e1822a5e9bde00e07d1dcf07d432dc0c312cc4aa017229792e7583e2a41df96",
+  "f714b17c98e331d65462d17873a809c8ee5cf9d5a7da207a38d642c409e26ffa",
+  "606428841073875794e25c4b4a31e9e0e4954ebcbb0f7706e5c918ebb515e54a",
+  "858bc62f629d65d7b8faca8236550ea313b8a54ddae62f29f797fd0f46e1e7c6",
+  "aeb20aa1d9f873a864681c19eb57aa001f2d889fc38f7c50d848e2060a3220f6",
+  "3cc1fa372ad031568a9b069b17b9f4f57fd6fe8b06a26a2d1e784c313883c635",
+  "3fc149c1cef35b95df4bab74284152fa276950127dc35ff56203b94bb12b7ee3",
+  "3255ac180bcd6fd7e67d9477965246d4d999de0ab6ac46919173e10fe674884a",
+  "ca581be5ee7f0b65ba358d8c5b819eeed3ec0d9e0334ab52cc3f429c8512efdf",
+  "c2f9d45274d30fcc216f4dc8176819e5ed4fcca1a9dcf6ad66e4ae6475f993e0",
+  "033f0d2c69af36451bdb0f0f3ce019b45fee0f14cb2c5fdddfa515f41cb569a6"
+ ],
+ "corrections": [
+  6,
+  7,
+  9,
+  20,
+  39,
+  41,
+  64,
+  73,
+  80,
+  107,
+  133,
+  152,
+  154,
+  157,
+  220,
+  235,
+  241,
+  259,
+  260,
+  318,
+  353,
+  359,
+  367,
+  432
+ ],
+ "first_choice": {
+  "active_routes": [
+   {
+    "operation": 8,
+    "route_cells": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "terminals": [
+     "P:mT1:M_S:M",
+     "P:q_5:S:X",
+     "P:q_6:S:X"
+    ]
+   },
+   {
+    "operation": 16,
+    "route_cells": [
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ]
+    ],
+    "terminals": [
+     "P:mT9:M_S:M",
+     "P:q_2:S:X",
+     "P:q_9:S:X"
+    ]
+   },
+   {
+    "operation": 23,
+    "route_cells": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      11,
+      1
+     ],
+     [
+      11,
+      2
+     ],
+     [
+      11,
+      3
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      16,
+      1
+     ],
+     [
+      17,
+      1
+     ]
+    ],
+    "terminals": [
+     "P:mT17:M_S:M",
+     "P:q_0:S:X",
+     "P:q_11:S:X"
+    ]
+   }
+  ],
+  "candidates": [
+   {
+    "conflict_count": 2,
+    "congestion_key": [
+     2,
+     13
+    ],
+    "criticality": 95,
+    "criticality_key": [
+     -95,
+     2,
+     13
+    ],
+    "operation": 8,
+    "route_cells": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "route_size": 13,
+    "terminals": [
+     "P:mT1:M_S:M",
+     "P:q_5:S:X",
+     "P:q_6:S:X"
+    ]
+   },
+   {
+    "conflict_count": 1,
+    "congestion_key": [
+     1,
+     19
+    ],
+    "criticality": 96,
+    "criticality_key": [
+     -96,
+     1,
+     19
+    ],
+    "operation": 16,
+    "route_cells": [
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      11
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ]
+    ],
+    "route_size": 19,
+    "terminals": [
+     "P:mT9:M_S:M",
+     "P:q_2:S:X",
+     "P:q_9:S:X"
+    ]
+   },
+   {
+    "conflict_count": 3,
+    "congestion_key": [
+     3,
+     22
+    ],
+    "criticality": 96,
+    "criticality_key": [
+     -96,
+     3,
+     22
+    ],
+    "operation": 23,
+    "route_cells": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      11,
+      1
+     ],
+     [
+      11,
+      2
+     ],
+     [
+      11,
+      3
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      16,
+      1
+     ],
+     [
+      17,
+      1
+     ]
+    ],
+    "route_size": 22,
+    "terminals": [
+     "P:mT17:M_S:M",
+     "P:q_0:S:X",
+     "P:q_11:S:X"
+    ]
+   }
+  ],
+  "chosen": 23,
+  "common_state_id": "9febc254fe56c75b9e075735cefaf0b198852365695a763896e10dafb75366bd",
+  "congestion": 23,
+  "criticality": 8,
+  "drop_index": 0,
+  "overfull": [
+   [
+    [
+     3,
+     3
+    ],
+    2
+   ],
+   [
+    [
+     4,
+     3
+    ],
+    2
+   ],
+   [
+    [
+     7,
+     5
+    ],
+    2
+   ]
+  ],
+  "shadow": {
+   "center": 23,
+   "corrections": 1,
+   "eligible": true,
+   "fired": true,
+   "first": 8,
+   "leaves": [
+    8,
+    16
+   ],
+   "p3": true,
+   "reason": "applied",
+   "residual": [
+    [
+     16,
+     96,
+     1,
+     19
+    ],
+    [
+     23,
+     96,
+     1,
+     22
+    ]
+   ],
+   "second": 23,
+   "used_after": true,
+   "used_before": false
+  },
+  "step": 6
+ },
+ "first_label": "The correction state is common. Later rows are aligned by physical step only.",
+ "local_window": {
+  "KCL": [
+   {
+    "admitted": [
+     7,
+     11,
+     16
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     7,
+     11
+    ],
+    "consumed_by_op": {
+     "7": "P:mT1:M_S:M",
+     "11": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 2,
+    "cumulative": 12,
+    "deferred": [
+     16
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 6,
+     "P:mT9:M_S:M": 6
+    },
+    "offset": -1,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     7,
+     11,
+     16,
+     23
+    ],
+    "reserved_by_op": {
+     "7": "P:mT1:M_S:M",
+     "11": "P:mT9:M_S:M",
+     "16": "P:mT17:M_S:M"
+    },
+    "run_id": "bd4aa4ffa15bc4f5ea415a7a",
+    "step": 5
+   },
+   {
+    "admitted": [
+     8,
+     16,
+     23
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     16
+    ],
+    "consumed_by_op": {
+     "16": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 13,
+    "deferred": [
+     8,
+     23
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 6,
+     "P:mT9:M_S:M": 7
+    },
+    "offset": 0,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     8,
+     16,
+     23
+    ],
+    "reserved_by_op": {
+     "8": "P:mT1:M_S:M",
+     "16": "P:mT9:M_S:M",
+     "23": "P:mT17:M_S:M"
+    },
+    "run_id": "bd4aa4ffa15bc4f5ea415a7a",
+    "step": 6
+   },
+   {
+    "admitted": [
+     8,
+     17,
+     19
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     8,
+     17
+    ],
+    "consumed_by_op": {
+     "8": "P:mT1:M_S:M",
+     "17": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 2,
+    "cumulative": 15,
+    "deferred": [
+     19
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 8,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 1,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     8,
+     17,
+     19,
+     23
+    ],
+    "reserved_by_op": {
+     "8": "P:mT1:M_S:M",
+     "17": "P:mT9:M_S:M",
+     "19": "P:mT17:M_S:M"
+    },
+    "run_id": "bd4aa4ffa15bc4f5ea415a7a",
+    "step": 7
+   },
+   {
+    "admitted": [
+     12,
+     19,
+     23
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     23
+    ],
+    "consumed_by_op": {
+     "23": "P:mT17:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 16,
+    "deferred": [
+     12,
+     19
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 9,
+     "P:mT1:M_S:M": 8,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 2,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     12,
+     19,
+     23
+    ],
+    "reserved_by_op": {
+     "12": "P:mT1:M_S:M",
+     "19": "P:mT9:M_S:M",
+     "23": "P:mT17:M_S:M"
+    },
+    "run_id": "bd4aa4ffa15bc4f5ea415a7a",
+    "step": 8
+   },
+   {
+    "admitted": [
+     12,
+     19,
+     24
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     19
+    ],
+    "consumed_by_op": {
+     "19": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 17,
+    "deferred": [
+     12,
+     24
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 9,
+     "P:mT1:M_S:M": 8,
+     "P:mT9:M_S:M": 10
+    },
+    "offset": 3,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     12,
+     19,
+     24,
+     31
+    ],
+    "reserved_by_op": {
+     "12": "P:mT1:M_S:M",
+     "19": "P:mT9:M_S:M",
+     "24": "P:mT17:M_S:M"
+    },
+    "run_id": "bd4aa4ffa15bc4f5ea415a7a",
+    "step": 9
+   }
+  ],
+  "KCL-P3": [
+   {
+    "admitted": [
+     7,
+     11,
+     16
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     7,
+     11
+    ],
+    "consumed_by_op": {
+     "7": "P:mT1:M_S:M",
+     "11": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 2,
+    "cumulative": 12,
+    "deferred": [
+     16
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 6,
+     "P:mT9:M_S:M": 6
+    },
+    "offset": -1,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     7,
+     11,
+     16,
+     23
+    ],
+    "reserved_by_op": {
+     "7": "P:mT1:M_S:M",
+     "11": "P:mT9:M_S:M",
+     "16": "P:mT17:M_S:M"
+    },
+    "run_id": "51bc166fe80bbf5e1ff6f2f5",
+    "step": 5
+   },
+   {
+    "admitted": [
+     8,
+     16,
+     23
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     8,
+     16
+    ],
+    "consumed_by_op": {
+     "8": "P:mT1:M_S:M",
+     "16": "P:mT9:M_S:M"
+    },
+    "corrected": 1,
+    "count": 2,
+    "cumulative": 14,
+    "deferred": [
+     23
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 7,
+     "P:mT9:M_S:M": 7
+    },
+    "offset": 0,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     8,
+     16,
+     23
+    ],
+    "reserved_by_op": {
+     "8": "P:mT1:M_S:M",
+     "16": "P:mT9:M_S:M",
+     "23": "P:mT17:M_S:M"
+    },
+    "run_id": "51bc166fe80bbf5e1ff6f2f5",
+    "step": 6
+   },
+   {
+    "admitted": [
+     12,
+     17,
+     19
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     12,
+     17
+    ],
+    "consumed_by_op": {
+     "12": "P:mT1:M_S:M",
+     "17": "P:mT9:M_S:M"
+    },
+    "corrected": 1,
+    "count": 2,
+    "cumulative": 16,
+    "deferred": [
+     19
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 8,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 1,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     12,
+     17,
+     19,
+     23
+    ],
+    "reserved_by_op": {
+     "12": "P:mT1:M_S:M",
+     "17": "P:mT9:M_S:M",
+     "19": "P:mT17:M_S:M"
+    },
+    "run_id": "51bc166fe80bbf5e1ff6f2f5",
+    "step": 7
+   },
+   {
+    "admitted": [
+     13,
+     14,
+     19
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     19
+    ],
+    "consumed_by_op": {
+     "19": "P:mT17:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 17,
+    "deferred": [
+     13,
+     14
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 9,
+     "P:mT1:M_S:M": 8,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 2,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     13,
+     14,
+     19,
+     23
+    ],
+    "reserved_by_op": {
+     "13": "P:mT1:M_S:M",
+     "14": "P:mT9:M_S:M",
+     "19": "P:mT17:M_S:M"
+    },
+    "run_id": "51bc166fe80bbf5e1ff6f2f5",
+    "step": 8
+   },
+   {
+    "admitted": [
+     13,
+     14,
+     20
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     13,
+     20
+    ],
+    "consumed_by_op": {
+     "13": "P:mT1:M_S:M",
+     "20": "P:mT17:M_S:M"
+    },
+    "corrected": 1,
+    "count": 2,
+    "cumulative": 19,
+    "deferred": [
+     14
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 10,
+     "P:mT1:M_S:M": 10,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 3,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     13,
+     14,
+     20,
+     23
+    ],
+    "reserved_by_op": {
+     "13": "P:mT1:M_S:M",
+     "14": "P:mT9:M_S:M",
+     "20": "P:mT17:M_S:M"
+    },
+    "run_id": "51bc166fe80bbf5e1ff6f2f5",
+    "step": 9
+   }
+  ],
+  "KCL-P3-1": [
+   {
+    "admitted": [
+     7,
+     11,
+     16
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     7,
+     11
+    ],
+    "consumed_by_op": {
+     "7": "P:mT1:M_S:M",
+     "11": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 2,
+    "cumulative": 12,
+    "deferred": [
+     16
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 6,
+     "P:mT9:M_S:M": 6
+    },
+    "offset": -1,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     7,
+     11,
+     16,
+     23
+    ],
+    "reserved_by_op": {
+     "7": "P:mT1:M_S:M",
+     "11": "P:mT9:M_S:M",
+     "16": "P:mT17:M_S:M"
+    },
+    "run_id": "12f2930392975150776072c4",
+    "step": 5
+   },
+   {
+    "admitted": [
+     8,
+     16,
+     23
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     8,
+     16
+    ],
+    "consumed_by_op": {
+     "8": "P:mT1:M_S:M",
+     "16": "P:mT9:M_S:M"
+    },
+    "corrected": 1,
+    "count": 2,
+    "cumulative": 14,
+    "deferred": [
+     23
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 7,
+     "P:mT9:M_S:M": 7
+    },
+    "offset": 0,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     8,
+     16,
+     23
+    ],
+    "reserved_by_op": {
+     "8": "P:mT1:M_S:M",
+     "16": "P:mT9:M_S:M",
+     "23": "P:mT17:M_S:M"
+    },
+    "run_id": "12f2930392975150776072c4",
+    "step": 6
+   },
+   {
+    "admitted": [
+     12,
+     17,
+     19
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     17
+    ],
+    "consumed_by_op": {
+     "17": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 15,
+    "deferred": [
+     12,
+     19
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 5,
+     "P:mT1:M_S:M": 7,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 1,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     12,
+     17,
+     19,
+     23
+    ],
+    "reserved_by_op": {
+     "12": "P:mT1:M_S:M",
+     "17": "P:mT9:M_S:M",
+     "19": "P:mT17:M_S:M"
+    },
+    "run_id": "12f2930392975150776072c4",
+    "step": 7
+   },
+   {
+    "admitted": [
+     12,
+     19,
+     23
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     23
+    ],
+    "consumed_by_op": {
+     "23": "P:mT17:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 16,
+    "deferred": [
+     12,
+     19
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 9,
+     "P:mT1:M_S:M": 7,
+     "P:mT9:M_S:M": 8
+    },
+    "offset": 2,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     12,
+     19,
+     23
+    ],
+    "reserved_by_op": {
+     "12": "P:mT1:M_S:M",
+     "19": "P:mT9:M_S:M",
+     "23": "P:mT17:M_S:M"
+    },
+    "run_id": "12f2930392975150776072c4",
+    "step": 8
+   },
+   {
+    "admitted": [
+     12,
+     19,
+     24
+    ],
+    "case": "qaoa_gain",
+    "commits": [
+     19
+    ],
+    "consumed_by_op": {
+     "19": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 17,
+    "deferred": [
+     12,
+     24
+    ],
+    "next_available_step": {
+     "P:mT17:M_S:M": 9,
+     "P:mT1:M_S:M": 7,
+     "P:mT9:M_S:M": 10
+    },
+    "offset": 3,
+    "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT9:M_S:M",
+     "P:mT17:M_S:M"
+    ],
+    "ready": [
+     12,
+     19,
+     24,
+     31
+    ],
+    "reserved_by_op": {
+     "12": "P:mT1:M_S:M",
+     "19": "P:mT9:M_S:M",
+     "24": "P:mT17:M_S:M"
+    },
+    "run_id": "12f2930392975150776072c4",
+    "step": 9
+   }
+  ]
+ },
+ "next_correction": {
+  "once_defer": 12,
+  "repeat_defer": 19,
+  "state_id": "807ea5ad4f52999a9ba9bfbbe071fc3b4196a3e1b930acc7bac524f389a0f6b0",
+  "step": 7
+ },
+ "sources": {
+  "CK": {
+   "raw_file": "results/followup/F/new/runs/30e6411adf4aec7cb0649f30/attempt-001/raw.json.gz",
+   "raw_sha256": "40d18443e0b8eb28c5e5a1c658a176e463b37374e388dd00db2f9251110e2f1e",
+   "run_id": "30e6411adf4aec7cb0649f30",
+   "source": "new"
+  },
+  "CKL": {
+   "raw_file": "results/followup/F/new/runs/3ffb2affbcc28839a78a7f62/attempt-001/raw.json.gz",
+   "raw_sha256": "5f19c5686d5011bf34be1d006e7cc40d1cdbc688cc4b2511632a03fb086d60bd",
+   "run_id": "3ffb2affbcc28839a78a7f62",
+   "source": "new"
+  },
+  "CL": {
+   "raw_file": "results/followup/F/new/runs/8dde904c3c809299a5920c0f/attempt-001/raw.json.gz",
+   "raw_sha256": "b2f6531e4338a759da009db4ee7470be717c57a9b6ec95b761ddc7931b56d520",
+   "run_id": "8dde904c3c809299a5920c0f",
+   "source": "new"
+  },
+  "KCL": {
+   "raw_file": "results/followup/F/new/runs/bd4aa4ffa15bc4f5ea415a7a/attempt-001/raw.json.gz",
+   "raw_sha256": "5fdb76c9c88974d4afda38902d51c72b00dcd7a42125f32c94f0a7e6ae9c4e41",
+   "run_id": "bd4aa4ffa15bc4f5ea415a7a",
+   "source": "new"
+  },
+  "KCL-P3": {
+   "raw_file": "results/followup/F/new/runs/51bc166fe80bbf5e1ff6f2f5/attempt-001/raw.json.gz",
+   "raw_sha256": "844435c2d5fe7cd4799a55b5960c604ffd7316edde18e55de3d4ddbfaaa0ebad",
+   "run_id": "51bc166fe80bbf5e1ff6f2f5",
+   "source": "new"
+  },
+  "KCL-P3-1": {
+   "raw_file": "results/followup/F/new/runs/12f2930392975150776072c4/attempt-001/raw.json.gz",
+   "raw_sha256": "0f4ba6aed238c10a47e771945f87d532b8d2c81ad9bd7bf02ad25a6fe67c08b7",
+   "run_id": "12f2930392975150776072c4",
+   "source": "new"
+  }
+ },
+ "summary": {
+  "CK": 452,
+  "CKL": 456,
+  "CL": 449,
+  "G1": 0,
+  "GR": 29,
+  "G_plus": 29,
+  "T0": 493,
+  "T1": 493,
+  "TR": 464,
+  "a": "",
+  "block": "NEW",
+  "case": "qaoa_gain",
+  "center": 23,
+  "condition_id": "fcc2f592e90ac881c8aaca813f5cf75d8a05b72eab3f1bbd8d0c9cadb5aa2555",
+  "cooldown": "1",
+  "corrections": 24,
+  "extra_leaf": 8,
+  "family": "qaoa",
+  "first_catch_up": 492,
+  "first_state": "9febc254fe56c75b9e075735cefaf0b198852365695a763896e10dafb75366bd",
+  "first_trailing": null,
+  "gap": "",
+  "instance": "qaoa-40-s104033",
+  "layout": "compact",
+  "leaf": "",
+  "m": "",
+  "mode": "",
+  "next_repeat": 7,
+  "observed": 1,
+  "original_leaf": 16,
+  "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+  "proposal": "",
+  "repeat": "",
+  "seed": "104033",
+  "supply": "F1",
+  "t_first": 6,
+  "template": "",
+  "tier": "",
+  "width": "40"
+ }
+}

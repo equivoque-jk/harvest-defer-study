@@ -1,0 +1,22 @@
+{
+ "cmd": [
+  "/Users/gwaec/Desktop/고려대학교/QUICK/2026/26-2/FTQC_Compilation_Project/conference/B/.venv/bin/python",
+  "-B",
+  "-m",
+  "pytest",
+  "-q",
+  "-p",
+  "no:cacheprovider",
+  "experiment_g/test_policy_g.py",
+  "experiment_g/test_verify_g.py",
+  "experiment_g2b/test_b.py"
+ ],
+ "files": {
+  "experiment_g/test_policy_g.py": "19fb8e8bd8916fecdfbe35c14c5e247b2f6b5227fa0a3a889224d379e4e6fb8d",
+  "experiment_g/test_verify_g.py": "7dcc10412d051cd23e003c9df7e12e4f14f64f8b90b2553410b203dc86655748",
+  "experiment_g2b/test_b.py": "73c4db7bd8673aa61cea1b2e4f64846a2e79eb0c4743bc9f28226770224d25ce"
+ },
+ "output": "..........................................                               [100%]\n42 passed in 1.41s\n",
+ "passed": true,
+ "utc": "2026-12-16T23:23:46+00:00"
+}

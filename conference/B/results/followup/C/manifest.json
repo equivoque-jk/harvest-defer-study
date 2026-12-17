@@ -1,0 +1,59 @@
+{
+  "fresh_runs": 1260,
+  "frozen_utc": "2026-12-11T19:07:25+00:00",
+  "geometry_sha256": "e4b58567b4f3ec05f28f9f61b0c285f6796b47173ad229c31a700ca4d43baab3",
+  "manifest_id": "f77c8fce7c857c713e38c89b4413639a4e297c7a52e45f39dd77bfc6694ea5b9",
+  "order": [
+    "U",
+    "F1",
+    "F5"
+  ],
+  "phases": [
+    {
+      "budget": 11000,
+      "manifest_id": "eecb7e76e03429af37a4262034b4c582347f3cdac9e9b4d450f53a0edd3b6beb",
+      "pairs": 210,
+      "path": "results/followup/C/phases/U/manifest.json",
+      "phase": "U",
+      "sha256": "830ac6279c3528e0a510bd1ef912a2677e810d4841135d40c93942afe70c4dec"
+    },
+    {
+      "budget": 3600,
+      "manifest_id": "e7e3061703a022a715f67d09c19a43e562705c942c70bc88138da6e2458fe579",
+      "pairs": 210,
+      "path": "results/followup/C/phases/F1/manifest.json",
+      "phase": "F1",
+      "sha256": "a974ae227620e745d575cfc5a038e492d94077bcb2c0d38d60aa96458f371f81"
+    },
+    {
+      "budget": 3600,
+      "manifest_id": "7e9ad4f25dddbc3705bab29bae55db4e206aaf6db9c9620522cfe634b8a97ccd",
+      "pairs": 210,
+      "path": "results/followup/C/phases/F5/manifest.json",
+      "phase": "F5",
+      "sha256": "7242b6aba84a2da8e8dbd14c927f772a730354c621344a021949b8a754a2354a"
+    }
+  ],
+  "pilot_sha256": "e1f029bdc1c3d8616bf20214de9fa88df63fd37017249be0f86aa5c92e4075cf",
+  "remaining_before_main_seconds": 26424.446000000004,
+  "source_pairs": 630,
+  "sources": {
+    "plans/C_layout_orientation_v2.md": "445454adf68c0e9e5220888d9aa949f31b31eb6b6388345f58212ac03366085c",
+    "results/followup/A/manifest.json": "cbec0270f854b3548e35e53909ae626bfb4b042e66bb28241746665bd92f68b2",
+    "results/followup/A/preservation_check.json": "4a219e5d2f2ba5c8e72fb9339836de67dd769c5598bfca74a08ed7ca2d75adf8",
+    "results/followup/B/manifest.json": "88857c09b6b981f63817ca153cd99c9953d905d810d5203962154251a5bc44d3",
+    "results/followup/B/preservation_check.json": "a67c5d9bb7a45aa7fa1b07a638de9e4e8437bda6e069000158223acd91e912e9",
+    "results/followup/B/runs.csv": "2607f9e7af10f682dc8861308d8062f26384fbc1e90a97774af928a99dea350f",
+    "results/followup/C/geometry_check.json": "37b4f663be0daf3e7d37810c428c8a1ee71f7969cd83c76c4534481997d5062f",
+    "results/followup/C/layout_map.json": "e4b58567b4f3ec05f28f9f61b0c285f6796b47173ad229c31a700ca4d43baab3",
+    "results/followup/C/layout_resources.csv": "97f14c3633474e9d287ae31bda81076e42dd8aff343bc46d500d823e1083b820",
+    "results/followup/C/preserved_sha256.json": "769147a0c133f23415470c0c6533bace2389f8b31d4205dc9d6b1a8a9f842a64",
+    "study/identity_batch.py": "fa3dd099161dcd13d68b7cd7b7cc35334fe3bc68e46b91c2b64d35d8bdf06953",
+    "study/orientation_batch.py": "8adb251adbdf62512104fcff76bc340c8e237e88f724497342e8b6ac3646efd8",
+    "study/orientation_geometry.py": "064c41178881df422b810d1f2a0a9758db78abf466e662c3bcb976c97edcf42a",
+    "study/supply_batch.py": "15ecec7d422f3543e796de7ce69c53493d8ed3ec2927ae2058a54819cbd2ea0e"
+  },
+  "square_sha256": "6c8661a7092ac3443f1ddb54b254e30024359248c5482b17911943b5d56ece72",
+  "stage": "orientation-main",
+  "units": 630
+}

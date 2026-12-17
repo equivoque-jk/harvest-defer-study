@@ -1,0 +1,4500 @@
+{
+  "a1_manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+  "b_manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+  "batch_budget_seconds": 1200,
+  "cases": [
+    {
+      "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+      "condition_id": "acc501e4770d9ad8d26d1939f062f71239b7ed2c46f4e851ecdc421ec8c11f1d",
+      "cooldown": null,
+      "family": "qft",
+      "gates": {
+        "cx": 264,
+        "h": 16,
+        "rz": 360
+      },
+      "geometry_key": "16-compact-T",
+      "identity": {
+        "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+        "layout_details": {
+          "area": 121,
+          "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+          "height": 11,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ],
+            [
+              9.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT5:M_S:M",
+            "P:mT9:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              [
+                4,
+                8
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                6
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "width": 11
+        },
+        "layout_sha256": "dddadcdb58952a34f7ac4cf8f456917dbb10d215f9fbea5b81d7af548e7f631d",
+        "operations": 360,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "results/expanded/main/inputs/qft-16.qpy",
+      "instance": "qft-16",
+      "layout": "compact",
+      "mode": "U",
+      "orientation": "T",
+      "original_pair_id": "qft-16-compact-unlimited",
+      "pair_id": "qft-16-compact-unlimited",
+      "ports": 3,
+      "removed": 0,
+      "seed": null,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+      "condition_id": "2f5a0ef3a37ea26c3f3030343c4cf79aef746ca111b1744ea011903806017501",
+      "cooldown": null,
+      "family": "qft",
+      "gates": {
+        "cx": 264,
+        "h": 16,
+        "rz": 360
+      },
+      "geometry_key": "16-spaced-T",
+      "identity": {
+        "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+        "layout_details": {
+          "area": 196,
+          "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+          "height": 14,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              7.5,
+              1.05
+            ],
+            [
+              12.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT7:M_S:M",
+            "P:mT12:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                11
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                8
+              ]
+            ],
+            [
+              [
+                5,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                11
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                8
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "width": 14
+        },
+        "layout_sha256": "86155e18acefec536a34a64099f2cb668c23aa1709323abf10659ae66f74b54d",
+        "operations": 360,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "results/expanded/main/inputs/qft-16.qpy",
+      "instance": "qft-16",
+      "layout": "spaced",
+      "mode": "U",
+      "orientation": "T",
+      "original_pair_id": "qft-16-spaced-unlimited",
+      "pair_id": "qft-16-spaced-unlimited",
+      "ports": 3,
+      "removed": 0,
+      "seed": null,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+      "condition_id": "78487821804d756d6d6a7daa1647f4f26211a0cb99273729f3072f49e3d97925",
+      "cooldown": null,
+      "family": "qaoa",
+      "gates": {
+        "cx": 252,
+        "h": 80,
+        "rz": 222,
+        "sdg": 128
+      },
+      "geometry_key": "16-compact-T",
+      "identity": {
+        "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+        "layout_details": {
+          "area": 121,
+          "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+          "height": 11,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ],
+            [
+              9.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT5:M_S:M",
+            "P:mT9:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              [
+                4,
+                8
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                6
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "width": 11
+        },
+        "layout_sha256": "dddadcdb58952a34f7ac4cf8f456917dbb10d215f9fbea5b81d7af548e7f631d",
+        "operations": 222,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+      "instance": "qaoa-16-s101600",
+      "layout": "compact",
+      "mode": "U",
+      "orientation": "T",
+      "original_pair_id": "qaoa-16-s101600-compact-unlimited",
+      "pair_id": "qaoa-16-s101600-compact-unlimited",
+      "ports": 3,
+      "removed": 0,
+      "seed": 101600,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+      "condition_id": "7d8c5ac0282caf748e74c83189130b8852a46540db105274c380c2f1ea4fea8c",
+      "cooldown": null,
+      "family": "qaoa",
+      "gates": {
+        "cx": 252,
+        "h": 80,
+        "rz": 222,
+        "sdg": 128
+      },
+      "geometry_key": "16-spaced-T",
+      "identity": {
+        "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+        "layout_details": {
+          "area": 196,
+          "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+          "height": 14,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              7.5,
+              1.05
+            ],
+            [
+              12.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT7:M_S:M",
+            "P:mT12:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                11
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                8
+              ]
+            ],
+            [
+              [
+                5,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                11
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                8
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "width": 14
+        },
+        "layout_sha256": "86155e18acefec536a34a64099f2cb668c23aa1709323abf10659ae66f74b54d",
+        "operations": 222,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+      "instance": "qaoa-16-s101600",
+      "layout": "spaced",
+      "mode": "U",
+      "orientation": "T",
+      "original_pair_id": "qaoa-16-s101600-spaced-unlimited",
+      "pair_id": "qaoa-16-s101600-spaced-unlimited",
+      "ports": 3,
+      "removed": 0,
+      "seed": 101600,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+      "condition_id": "ccd30f4b7593188561618a6f9656b6914f3e9b46536d2d43b5b9c75ac3db10ac",
+      "cooldown": 1,
+      "family": "qft",
+      "gates": {
+        "cx": 264,
+        "h": 16,
+        "rz": 360
+      },
+      "geometry_key": "16-compact-T",
+      "identity": {
+        "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+        "layout_details": {
+          "area": 121,
+          "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+          "height": 11,
+          "initial_supply": {
+            "cooldown": 1,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ],
+            [
+              9.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT5:M_S:M",
+            "P:mT9:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              [
+                4,
+                8
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                6
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "width": 11
+        },
+        "layout_sha256": "fe2348bca8ce7ff781bc565e6f44e2a5b351f59223e6106600d65314760825ed",
+        "operations": 360,
+        "supply": {
+          "cooldown": 1,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qft-16.qpy",
+      "instance": "qft-16",
+      "layout": "compact",
+      "mode": "F1",
+      "orientation": "T",
+      "original_pair_id": "qft-16-compact-F1-1f1026d64c17",
+      "pair_id": "qft-16-compact-F1-1f1026d64c17",
+      "ports": 3,
+      "removed": 0,
+      "seed": null,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+      "condition_id": "705a46e7876d17444f267889f51c5e1f95059bc9a75b5eab9c796321d6a644d9",
+      "cooldown": 1,
+      "family": "qft",
+      "gates": {
+        "cx": 264,
+        "h": 16,
+        "rz": 360
+      },
+      "geometry_key": "16-spaced-T",
+      "identity": {
+        "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+        "layout_details": {
+          "area": 196,
+          "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+          "height": 14,
+          "initial_supply": {
+            "cooldown": 1,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              7.5,
+              1.05
+            ],
+            [
+              12.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT7:M_S:M",
+            "P:mT12:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                11
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                8
+              ]
+            ],
+            [
+              [
+                5,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                11
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                8
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "width": 14
+        },
+        "layout_sha256": "2ba6bd77a68c9db7a515d1b7a9646a6d684988eaf1509ac439adb626e9d7312e",
+        "operations": 360,
+        "supply": {
+          "cooldown": 1,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qft-16.qpy",
+      "instance": "qft-16",
+      "layout": "spaced",
+      "mode": "F1",
+      "orientation": "T",
+      "original_pair_id": "qft-16-spaced-F1-a3666f7188c3",
+      "pair_id": "qft-16-spaced-F1-a3666f7188c3",
+      "ports": 3,
+      "removed": 0,
+      "seed": null,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+      "condition_id": "f20ad9cce22c00b3a74a9d24c27c6f2d5c9b9ea5cdc2c1d9f65548b985cfb7ef",
+      "cooldown": 1,
+      "family": "qaoa",
+      "gates": {
+        "cx": 252,
+        "h": 80,
+        "rz": 222,
+        "sdg": 128
+      },
+      "geometry_key": "16-compact-T",
+      "identity": {
+        "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+        "layout_details": {
+          "area": 121,
+          "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+          "height": 11,
+          "initial_supply": {
+            "cooldown": 1,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ],
+            [
+              9.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT5:M_S:M",
+            "P:mT9:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              [
+                4,
+                8
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                6
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "width": 11
+        },
+        "layout_sha256": "fe2348bca8ce7ff781bc565e6f44e2a5b351f59223e6106600d65314760825ed",
+        "operations": 222,
+        "supply": {
+          "cooldown": 1,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+      "instance": "qaoa-16-s101600",
+      "layout": "compact",
+      "mode": "F1",
+      "orientation": "T",
+      "original_pair_id": "qaoa-16-s101600-compact-F1-8f802a7ea0d3",
+      "pair_id": "qaoa-16-s101600-compact-F1-8f802a7ea0d3",
+      "ports": 3,
+      "removed": 0,
+      "seed": 101600,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+      "condition_id": "0af9ba74e889204f80a971fed068f7f5a2ba235a1ee63e504ecb86295a15340c",
+      "cooldown": 1,
+      "family": "qaoa",
+      "gates": {
+        "cx": 252,
+        "h": 80,
+        "rz": 222,
+        "sdg": 128
+      },
+      "geometry_key": "16-spaced-T",
+      "identity": {
+        "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+        "layout_details": {
+          "area": 196,
+          "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+          "height": 14,
+          "initial_supply": {
+            "cooldown": 1,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              7.5,
+              1.05
+            ],
+            [
+              12.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT7:M_S:M",
+            "P:mT12:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                11
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                8
+              ]
+            ],
+            [
+              [
+                5,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                11
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                8
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "width": 14
+        },
+        "layout_sha256": "2ba6bd77a68c9db7a515d1b7a9646a6d684988eaf1509ac439adb626e9d7312e",
+        "operations": 222,
+        "supply": {
+          "cooldown": 1,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+      "instance": "qaoa-16-s101600",
+      "layout": "spaced",
+      "mode": "F1",
+      "orientation": "T",
+      "original_pair_id": "qaoa-16-s101600-spaced-F1-e7c0324ef8a3",
+      "pair_id": "qaoa-16-s101600-spaced-F1-e7c0324ef8a3",
+      "ports": 3,
+      "removed": 0,
+      "seed": 101600,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+      "condition_id": "9bf2fa5ad08db33f7a7cd9d457ba3ddcfbc4a69177c5fb40cf557256eb8b098f",
+      "cooldown": 5,
+      "family": "qft",
+      "gates": {
+        "cx": 264,
+        "h": 16,
+        "rz": 360
+      },
+      "geometry_key": "16-compact-T",
+      "identity": {
+        "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+        "layout_details": {
+          "area": 121,
+          "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+          "height": 11,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ],
+            [
+              9.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT5:M_S:M",
+            "P:mT9:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              [
+                4,
+                8
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                6
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "width": 11
+        },
+        "layout_sha256": "083b69c692558ad3c4e7163abfbc74131c7c6258740cea0ee80a7be3f3a97e0e",
+        "operations": 360,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qft-16.qpy",
+      "instance": "qft-16",
+      "layout": "compact",
+      "mode": "F5",
+      "orientation": "T",
+      "original_pair_id": "qft-16-compact-limited",
+      "pair_id": "qft-16-compact-limited",
+      "ports": 3,
+      "removed": 0,
+      "seed": null,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+      "condition_id": "fdb70edf8c7fa96fce8d50cc33f8ec9caf450f6c27af240060d99b1d848e47aa",
+      "cooldown": 5,
+      "family": "qft",
+      "gates": {
+        "cx": 264,
+        "h": 16,
+        "rz": 360
+      },
+      "geometry_key": "16-spaced-T",
+      "identity": {
+        "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+        "layout_details": {
+          "area": 196,
+          "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+          "height": 14,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              7.5,
+              1.05
+            ],
+            [
+              12.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT7:M_S:M",
+            "P:mT12:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                11
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                8
+              ]
+            ],
+            [
+              [
+                5,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                11
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                8
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "width": 14
+        },
+        "layout_sha256": "6d452af196e12b258026daef39d0c8b96da583bbea1f6c33ee68149a2ede49ab",
+        "operations": 360,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qft-16.qpy",
+      "instance": "qft-16",
+      "layout": "spaced",
+      "mode": "F5",
+      "orientation": "T",
+      "original_pair_id": "qft-16-spaced-limited",
+      "pair_id": "qft-16-spaced-limited",
+      "ports": 3,
+      "removed": 0,
+      "seed": null,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+      "condition_id": "54349f0b9ee6131abc3bf379130c2d768e4c34faa306ed07d89beb602828b3a1",
+      "cooldown": 5,
+      "family": "qaoa",
+      "gates": {
+        "cx": 252,
+        "h": 80,
+        "rz": 222,
+        "sdg": 128
+      },
+      "geometry_key": "16-compact-T",
+      "identity": {
+        "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+        "layout_details": {
+          "area": 121,
+          "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+          "height": 11,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ],
+            [
+              9.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT5:M_S:M",
+            "P:mT9:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              [
+                4,
+                8
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                6
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "width": 11
+        },
+        "layout_sha256": "083b69c692558ad3c4e7163abfbc74131c7c6258740cea0ee80a7be3f3a97e0e",
+        "operations": 222,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+      "instance": "qaoa-16-s101600",
+      "layout": "compact",
+      "mode": "F5",
+      "orientation": "T",
+      "original_pair_id": "qaoa-16-s101600-compact-limited",
+      "pair_id": "qaoa-16-s101600-compact-limited",
+      "ports": 3,
+      "removed": 0,
+      "seed": 101600,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+      "width": 16
+    },
+    {
+      "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+      "condition_id": "15e74872e164b27d34c8a9ec37dfce4fd46a91593a5c5572a49c5e5361997e01",
+      "cooldown": 5,
+      "family": "qaoa",
+      "gates": {
+        "cx": 252,
+        "h": 80,
+        "rz": 222,
+        "sdg": 128
+      },
+      "geometry_key": "16-spaced-T",
+      "identity": {
+        "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+        "layout_details": {
+          "area": 196,
+          "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+          "height": 14,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              7.5,
+              1.05
+            ],
+            [
+              12.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT7:M_S:M",
+            "P:mT12:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                11
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                8
+              ]
+            ],
+            [
+              [
+                5,
+                11
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                8
+              ]
+            ],
+            [
+              [
+                8,
+                11
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                8
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "width": 14
+        },
+        "layout_sha256": "6d452af196e12b258026daef39d0c8b96da583bbea1f6c33ee68149a2ede49ab",
+        "operations": 222,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+      "instance": "qaoa-16-s101600",
+      "layout": "spaced",
+      "mode": "F5",
+      "orientation": "T",
+      "original_pair_id": "qaoa-16-s101600-spaced-limited",
+      "pair_id": "qaoa-16-s101600-spaced-limited",
+      "ports": 3,
+      "removed": 0,
+      "seed": 101600,
+      "shape": [
+        4,
+        4
+      ],
+      "side": "top",
+      "size": "16",
+      "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+      "width": 16
+    }
+  ],
+  "environment": {
+    "code_sha256": "51f5fb2cc5c13b6569daed238464476ecaab444b89206d454a7f0a22f948196a",
+    "harvest_commit": "05b260e08f0199a8159219f9678ebd8fb0d55a39",
+    "lock_sha256": "dfae33c33aa97d78526c93acb146d6c6d1862698a92d107fbcba0b327df136df",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "packages": {
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "Pygments": "2.21.0",
+      "antlr4-python3-runtime": "4.13.2",
+      "bqskit": "1.2.1",
+      "bqskit-ft": "0.2.0",
+      "bqskitrs": "0.4.1",
+      "cffi": "2.1.1",
+      "clarabel": "0.11.1",
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cvxpy": "1.9.4",
+      "cycler": "0.12.1",
+      "dill": "0.4.1",
+      "fonttools": "4.69.1",
+      "highspy": "1.16.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "lark": "1.3.1",
+      "llvmlite": "0.50.0",
+      "matplotlib": "3.11.2",
+      "mpmath": "1.4.1",
+      "mqt-bench": "2.3.0",
+      "mqt-core": "4.2.1",
+      "nanobind-backend": "1.0.0",
+      "narwhals": "2.31.0",
+      "networkx": "3.7",
+      "numba": "0.68.1",
+      "numpy": "2.5.5",
+      "openqasm3": "1.0.2",
+      "osqp": "1.1.3",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "pluggy": "1.7.0",
+      "pycparser": "3.12",
+      "pygridsynth": "2.0.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "qdldl": "0.1.9.post1",
+      "qiskit": "2.3.1",
+      "qiskit-qasm3-import": "0.6.0",
+      "rustworkx": "0.18.1",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "scs": "3.3.2",
+      "seaborn": "0.13.2",
+      "setuptools": "84.2.1",
+      "sparsediffpy": "0.10.0",
+      "stevedore": "5.10.0",
+      "threadpoolctl": "3.8.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "python": "3.12.13",
+    "pythonhashseed": "0"
+  },
+  "expansion": {
+    "sources": {
+      "expanded_batch.py": "10120c921b5695732349043addc823c8c278837c700cb4328ee210d0ce22b45a",
+      "expanded_inputs.py": "93f9852a87605e62bc06baff949e4c4ee18ec95293bb434783cb09b15f0419b9",
+      "verify_replay.py": "16459f278b9aca7eca0e442934a8aa60c36e50c7cccb184f1e7a5c43726ad9db"
+    },
+    "thread_limits": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "RAYON_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "frozen_utc": "2026-12-11T19:02:08+00:00",
+  "instrumentation": "diagnostic",
+  "manifest_id": "df3085433e4c52acddc330e94863e5a95d43a51721c4dd190baad50096d3a315",
+  "packer": {
+    "alpha": 2.0,
+    "beta": 1.5,
+    "capacity": 1,
+    "greedy_order": "min_size",
+    "max_iters": 4,
+    "prune_cycles": true,
+    "seed": null,
+    "stagnation_limit": 2
+  },
+  "pcb": {
+    "filter": "single Pauli term, finite real coefficient, finite numeric time exactly equal to zero",
+    "fix_clifford": false,
+    "mqt_basis": [
+      "h",
+      "s",
+      "sdg",
+      "x",
+      "cx",
+      "rz"
+    ],
+    "optimization_level": 1
+  },
+  "policies": [
+    "congestion",
+    "criticality"
+  ],
+  "reference_links": {
+    "qaoa-16-s101600-compact-F1-8f802a7ea0d3": {
+      "case": {
+        "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "condition_id": "42a947f7b8cee6aed38aa6abffb2ac4ea3bf757e5409d60969ea5d71c34de740",
+        "cooldown": 1,
+        "family": "qaoa",
+        "gates": {
+          "cx": 252,
+          "h": 80,
+          "rz": 222,
+          "sdg": 128
+        },
+        "geometry_key": "16-compact-O",
+        "identity": {
+          "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+          "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+          "layout_details": {
+            "area": 121,
+            "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+            "height": 11,
+            "initial_supply": {
+              "cooldown": 1,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT5:M_S:M",
+                "P:mT9:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                5.5,
+                1.05
+              ],
+              [
+                9.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  6
+                ]
+              ],
+              [
+                [
+                  4,
+                  8
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                [
+                  6,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  4
+                ]
+              ],
+              [
+                [
+                  8,
+                  6
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ]
+            ],
+            "width": 11
+          },
+          "layout_sha256": "fe2348bca8ce7ff781bc565e6f44e2a5b351f59223e6106600d65314760825ed",
+          "operations": 222,
+          "supply": {
+            "cooldown": 1,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+        "instance": "qaoa-16-s101600",
+        "layout": "compact",
+        "mode": "F1",
+        "orientation": "O",
+        "original_pair_id": "qaoa-16-s101600-compact-F1-8f802a7ea0d3",
+        "pair_id": "qaoa-16-s101600-compact-F1-8f802a7ea0d3",
+        "ports": 3,
+        "removed": 0,
+        "seed": 101600,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 93,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/3147a4c845490483b59a2f26/attempt-001/raw.json.gz",
+          "raw_sha256": "81dd7be177c5db3d0cb67d770a2c0f04f59465a13302f9c6916743e9d8e0a74c",
+          "run_id": "3147a4c845490483b59a2f26",
+          "source": "B"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 98,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/e0ac2b452b75cb8bf35916af/attempt-001/raw.json.gz",
+          "raw_sha256": "57e13c6802557b3fe73e99637d59c54ccbd6107e3e98658db67e5c73de527db7",
+          "run_id": "e0ac2b452b75cb8bf35916af",
+          "source": "B"
+        }
+      }
+    },
+    "qaoa-16-s101600-compact-limited": {
+      "case": {
+        "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "condition_id": "29ab30031116697c6c96b49de98500123573dd99daa67b3162655f4b437e4e8c",
+        "cooldown": 5,
+        "family": "qaoa",
+        "gates": {
+          "cx": 252,
+          "h": 80,
+          "rz": 222,
+          "sdg": 128
+        },
+        "geometry_key": "16-compact-O",
+        "identity": {
+          "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+          "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+          "layout_details": {
+            "area": 121,
+            "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+            "height": 11,
+            "initial_supply": {
+              "cooldown": 5,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT5:M_S:M",
+                "P:mT9:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                5.5,
+                1.05
+              ],
+              [
+                9.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  6
+                ]
+              ],
+              [
+                [
+                  4,
+                  8
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                [
+                  6,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  4
+                ]
+              ],
+              [
+                [
+                  8,
+                  6
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ]
+            ],
+            "width": 11
+          },
+          "layout_sha256": "083b69c692558ad3c4e7163abfbc74131c7c6258740cea0ee80a7be3f3a97e0e",
+          "operations": 222,
+          "supply": {
+            "cooldown": 5,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+        "instance": "qaoa-16-s101600",
+        "layout": "compact",
+        "mode": "F5",
+        "orientation": "O",
+        "original_pair_id": "qaoa-16-s101600-compact-limited",
+        "pair_id": "qaoa-16-s101600-compact-limited",
+        "ports": 3,
+        "removed": 0,
+        "seed": 101600,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 368,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/2461810442f9a43fc5511a07/attempt-001/raw.json.gz",
+          "raw_sha256": "c40d5b1fb148f1ae8b291c83af04505e9ced374cab746e2a069578852beb73e3",
+          "run_id": "2461810442f9a43fc5511a07",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 368,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/a7b56ac9f69a33fd701d918e/attempt-001/raw.json.gz",
+          "raw_sha256": "ac504fbd15594c750d4beb85c7d90609433e23e6805e2af35770af411c92d888",
+          "run_id": "a7b56ac9f69a33fd701d918e",
+          "source": "A1"
+        }
+      }
+    },
+    "qaoa-16-s101600-compact-unlimited": {
+      "case": {
+        "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "condition_id": "9831dea00d6ef47afe0b2a287e7e2c13ea12b7c3dba631ea35dc98e47a3b1882",
+        "cooldown": null,
+        "family": "qaoa",
+        "gates": {
+          "cx": 252,
+          "h": 80,
+          "rz": 222,
+          "sdg": 128
+        },
+        "geometry_key": "16-compact-O",
+        "identity": {
+          "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+          "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+          "layout_details": {
+            "area": 121,
+            "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+            "height": 11,
+            "initial_supply": null,
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                5.5,
+                1.05
+              ],
+              [
+                9.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  6
+                ]
+              ],
+              [
+                [
+                  4,
+                  8
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                [
+                  6,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  4
+                ]
+              ],
+              [
+                [
+                  8,
+                  6
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ]
+            ],
+            "width": 11
+          },
+          "layout_sha256": "dddadcdb58952a34f7ac4cf8f456917dbb10d215f9fbea5b81d7af548e7f631d",
+          "operations": 222,
+          "supply": {
+            "cooldown": null,
+            "initial": "upstream unlimited"
+          }
+        },
+        "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+        "instance": "qaoa-16-s101600",
+        "layout": "compact",
+        "mode": "U",
+        "orientation": "O",
+        "original_pair_id": "qaoa-16-s101600-compact-unlimited",
+        "pair_id": "qaoa-16-s101600-compact-unlimited",
+        "ports": 3,
+        "removed": 0,
+        "seed": 101600,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 151,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/a1025df2b670e62bee7dd3fe/attempt-001/raw.json.gz",
+          "raw_sha256": "9d4634a8c164e0e88621cfe220557a79c96f2eda300d57e7f5f7e532e2aaba8f",
+          "run_id": "a1025df2b670e62bee7dd3fe",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 152,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/30d3b76b4917a520464b951d/attempt-001/raw.json.gz",
+          "raw_sha256": "49818cee1e2ea45ca94f0f725cdf20361c7d7e52121d00f1dc13790ec471e229",
+          "run_id": "30d3b76b4917a520464b951d",
+          "source": "A1"
+        }
+      }
+    },
+    "qaoa-16-s101600-spaced-F1-e7c0324ef8a3": {
+      "case": {
+        "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "condition_id": "b3b1502427c3298f6bd14b62b9e96348e662b98fd5530721c2530dc8b0946c48",
+        "cooldown": 1,
+        "family": "qaoa",
+        "gates": {
+          "cx": 252,
+          "h": 80,
+          "rz": 222,
+          "sdg": 128
+        },
+        "geometry_key": "16-spaced-O",
+        "identity": {
+          "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+          "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+          "layout_details": {
+            "area": 196,
+            "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+            "height": 14,
+            "initial_supply": {
+              "cooldown": 1,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT7:M_S:M",
+                "P:mT12:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                7.5,
+                1.05
+              ],
+              [
+                12.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  11
+                ]
+              ],
+              [
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                [
+                  5,
+                  5
+                ]
+              ],
+              [
+                [
+                  5,
+                  8
+                ]
+              ],
+              [
+                [
+                  5,
+                  11
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  5
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  11
+                ]
+              ],
+              [
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                [
+                  11,
+                  5
+                ]
+              ],
+              [
+                [
+                  11,
+                  8
+                ]
+              ],
+              [
+                [
+                  11,
+                  11
+                ]
+              ]
+            ],
+            "width": 14
+          },
+          "layout_sha256": "2ba6bd77a68c9db7a515d1b7a9646a6d684988eaf1509ac439adb626e9d7312e",
+          "operations": 222,
+          "supply": {
+            "cooldown": 1,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+        "instance": "qaoa-16-s101600",
+        "layout": "spaced",
+        "mode": "F1",
+        "orientation": "O",
+        "original_pair_id": "qaoa-16-s101600-spaced-F1-e7c0324ef8a3",
+        "pair_id": "qaoa-16-s101600-spaced-F1-e7c0324ef8a3",
+        "ports": 3,
+        "removed": 0,
+        "seed": 101600,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 93,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/27ccec4ce3ccfd9fa23d4655/attempt-001/raw.json.gz",
+          "raw_sha256": "a7845e365a0707d19aee5878982efd54236884c9229f2bdfa251b80dd8de7b3d",
+          "run_id": "27ccec4ce3ccfd9fa23d4655",
+          "source": "B"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 99,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/ffe30135d80678f286d8222c/attempt-001/raw.json.gz",
+          "raw_sha256": "7725c9bf35239705a7d43f5739d4b6370fee3d824806075e3ca1368b978df658",
+          "run_id": "ffe30135d80678f286d8222c",
+          "source": "B"
+        }
+      }
+    },
+    "qaoa-16-s101600-spaced-limited": {
+      "case": {
+        "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "condition_id": "befe47537f28e761807b7b7ac5bb3eae0182095bca200339d9b3af5451c5f0e3",
+        "cooldown": 5,
+        "family": "qaoa",
+        "gates": {
+          "cx": 252,
+          "h": 80,
+          "rz": 222,
+          "sdg": 128
+        },
+        "geometry_key": "16-spaced-O",
+        "identity": {
+          "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+          "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+          "layout_details": {
+            "area": 196,
+            "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+            "height": 14,
+            "initial_supply": {
+              "cooldown": 5,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT7:M_S:M",
+                "P:mT12:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                7.5,
+                1.05
+              ],
+              [
+                12.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  11
+                ]
+              ],
+              [
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                [
+                  5,
+                  5
+                ]
+              ],
+              [
+                [
+                  5,
+                  8
+                ]
+              ],
+              [
+                [
+                  5,
+                  11
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  5
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  11
+                ]
+              ],
+              [
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                [
+                  11,
+                  5
+                ]
+              ],
+              [
+                [
+                  11,
+                  8
+                ]
+              ],
+              [
+                [
+                  11,
+                  11
+                ]
+              ]
+            ],
+            "width": 14
+          },
+          "layout_sha256": "6d452af196e12b258026daef39d0c8b96da583bbea1f6c33ee68149a2ede49ab",
+          "operations": 222,
+          "supply": {
+            "cooldown": 5,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+        "instance": "qaoa-16-s101600",
+        "layout": "spaced",
+        "mode": "F5",
+        "orientation": "O",
+        "original_pair_id": "qaoa-16-s101600-spaced-limited",
+        "pair_id": "qaoa-16-s101600-spaced-limited",
+        "ports": 3,
+        "removed": 0,
+        "seed": 101600,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 368,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/d5937d075f0c6a6939b02f24/attempt-001/raw.json.gz",
+          "raw_sha256": "9203449896626827590b0e6db7be029771448d9ba69a492ad56d9619e33dc8b8",
+          "run_id": "d5937d075f0c6a6939b02f24",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 368,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/2dfc1872ff7bd4461c2790f4/attempt-001/raw.json.gz",
+          "raw_sha256": "3bc8d7274209b0005f02490d90f0032aae9838d593a75f0cbd86e90930cdf7f8",
+          "run_id": "2dfc1872ff7bd4461c2790f4",
+          "source": "A1"
+        }
+      }
+    },
+    "qaoa-16-s101600-spaced-unlimited": {
+      "case": {
+        "a0_dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+        "condition_id": "8d665f24ed9b0d5ce92e47afd931405b367597b1f0cf3b22092699fd9a22abbd",
+        "cooldown": null,
+        "family": "qaoa",
+        "gates": {
+          "cx": 252,
+          "h": 80,
+          "rz": 222,
+          "sdg": 128
+        },
+        "geometry_key": "16-spaced-O",
+        "identity": {
+          "dag_sha256": "06826d4a6bf4f7bbf1b37a0005b86861fc9ef3d36b194a26095a41b616fa7730",
+          "input_sha256": "d5f78ae69e4dd9063f740f3b83a5f5d04a247818292cbd9e27766546d89f02d8",
+          "layout_details": {
+            "area": 196,
+            "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+            "height": 14,
+            "initial_supply": null,
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                7.5,
+                1.05
+              ],
+              [
+                12.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  11
+                ]
+              ],
+              [
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                [
+                  5,
+                  5
+                ]
+              ],
+              [
+                [
+                  5,
+                  8
+                ]
+              ],
+              [
+                [
+                  5,
+                  11
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  5
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  11
+                ]
+              ],
+              [
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                [
+                  11,
+                  5
+                ]
+              ],
+              [
+                [
+                  11,
+                  8
+                ]
+              ],
+              [
+                [
+                  11,
+                  11
+                ]
+              ]
+            ],
+            "width": 14
+          },
+          "layout_sha256": "86155e18acefec536a34a64099f2cb668c23aa1709323abf10659ae66f74b54d",
+          "operations": 222,
+          "supply": {
+            "cooldown": null,
+            "initial": "upstream unlimited"
+          }
+        },
+        "input": "results/expanded/main/inputs/qaoa-16-s101600.qpy",
+        "instance": "qaoa-16-s101600",
+        "layout": "spaced",
+        "mode": "U",
+        "orientation": "O",
+        "original_pair_id": "qaoa-16-s101600-spaced-unlimited",
+        "pair_id": "qaoa-16-s101600-spaced-unlimited",
+        "ports": 3,
+        "removed": 0,
+        "seed": 101600,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "7a213b90f91af917054a82e77260bb9c70d68ce4bc6845015e710b52df8f6017",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 153,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/3b8ea8d5780fd149cbe11808/attempt-001/raw.json.gz",
+          "raw_sha256": "e16a015a0470cb64b76b60e3bf49cc45655d331d4fe6cec2dd4a1173b925e432",
+          "run_id": "3b8ea8d5780fd149cbe11808",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "ac0df5d30bc92794f0dfc68aec02eea9bb3d0c59e8c6433e22b6c4b76044eb7d",
+          "makespan": 149,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/81bfe0c8c7f8fa299420b3d0/attempt-001/raw.json.gz",
+          "raw_sha256": "9c9be49e256aa6563bebec894bf26608445b20d5ffddbfa6288be197527bd40f",
+          "run_id": "81bfe0c8c7f8fa299420b3d0",
+          "source": "A1"
+        }
+      }
+    },
+    "qft-16-compact-F1-1f1026d64c17": {
+      "case": {
+        "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "condition_id": "7ef3b316e5e139099be5e5660a2bf0efa94a5240a0d43a803253d132c6bbb9dc",
+        "cooldown": 1,
+        "family": "qft",
+        "gates": {
+          "cx": 264,
+          "h": 16,
+          "rz": 360
+        },
+        "geometry_key": "16-compact-O",
+        "identity": {
+          "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+          "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+          "layout_details": {
+            "area": 121,
+            "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+            "height": 11,
+            "initial_supply": {
+              "cooldown": 1,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT5:M_S:M",
+                "P:mT9:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                5.5,
+                1.05
+              ],
+              [
+                9.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  6
+                ]
+              ],
+              [
+                [
+                  4,
+                  8
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                [
+                  6,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  4
+                ]
+              ],
+              [
+                [
+                  8,
+                  6
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ]
+            ],
+            "width": 11
+          },
+          "layout_sha256": "fe2348bca8ce7ff781bc565e6f44e2a5b351f59223e6106600d65314760825ed",
+          "operations": 360,
+          "supply": {
+            "cooldown": 1,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qft-16.qpy",
+        "instance": "qft-16",
+        "layout": "compact",
+        "mode": "F1",
+        "orientation": "O",
+        "original_pair_id": "qft-16-compact-F1-1f1026d64c17",
+        "pair_id": "qft-16-compact-F1-1f1026d64c17",
+        "ports": 3,
+        "removed": 0,
+        "seed": null,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 155,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/bdcf8d19cc5d49a4e1a6f8dc/attempt-001/raw.json.gz",
+          "raw_sha256": "22e53b7953c9552039690a3b76a683dd72ac714a0bd51b13fc61589f6499c2e4",
+          "run_id": "bdcf8d19cc5d49a4e1a6f8dc",
+          "source": "B"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 163,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/d38102d4132cd582ea679961/attempt-001/raw.json.gz",
+          "raw_sha256": "16bc275816bb168baa0ca52a23175ff328d3e3317c7041128a2479811167e7c6",
+          "run_id": "d38102d4132cd582ea679961",
+          "source": "B"
+        }
+      }
+    },
+    "qft-16-compact-limited": {
+      "case": {
+        "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "condition_id": "0148b61a7471ddbb99651ec510e2729393771beae2f89fe24099ea85a209e2e8",
+        "cooldown": 5,
+        "family": "qft",
+        "gates": {
+          "cx": 264,
+          "h": 16,
+          "rz": 360
+        },
+        "geometry_key": "16-compact-O",
+        "identity": {
+          "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+          "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+          "layout_details": {
+            "area": 121,
+            "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+            "height": 11,
+            "initial_supply": {
+              "cooldown": 5,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT5:M_S:M",
+                "P:mT9:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                5.5,
+                1.05
+              ],
+              [
+                9.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  6
+                ]
+              ],
+              [
+                [
+                  4,
+                  8
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                [
+                  6,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  4
+                ]
+              ],
+              [
+                [
+                  8,
+                  6
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ]
+            ],
+            "width": 11
+          },
+          "layout_sha256": "083b69c692558ad3c4e7163abfbc74131c7c6258740cea0ee80a7be3f3a97e0e",
+          "operations": 360,
+          "supply": {
+            "cooldown": 5,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qft-16.qpy",
+        "instance": "qft-16",
+        "layout": "compact",
+        "mode": "F5",
+        "orientation": "O",
+        "original_pair_id": "qft-16-compact-limited",
+        "pair_id": "qft-16-compact-limited",
+        "ports": 3,
+        "removed": 0,
+        "seed": null,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 598,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/0f6fcf4972a5f28defa42986/attempt-001/raw.json.gz",
+          "raw_sha256": "92a09789228309a6438f5f4dc8bc113c8b765d6b08add2f113a48acdf2ef0ffc",
+          "run_id": "0f6fcf4972a5f28defa42986",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 598,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/c5ef9e8a10055feecaf87f66/attempt-001/raw.json.gz",
+          "raw_sha256": "8e90881ca36852056f0d7ec944cdb60bf20a6364ca3be244cb5647e46f857ca4",
+          "run_id": "c5ef9e8a10055feecaf87f66",
+          "source": "A1"
+        }
+      }
+    },
+    "qft-16-compact-unlimited": {
+      "case": {
+        "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "condition_id": "44c4b02767d193ef1d4bcd42dc0d027e3c6ba7bf8f8c0621c431e296df7bcf45",
+        "cooldown": null,
+        "family": "qft",
+        "gates": {
+          "cx": 264,
+          "h": 16,
+          "rz": 360
+        },
+        "geometry_key": "16-compact-O",
+        "identity": {
+          "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+          "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+          "layout_details": {
+            "area": 121,
+            "graph_sha256": "4186e353bb17fcf27bf9f0b2902f4a5895e2655c5bf9a4806fdabdfe9031569d",
+            "height": 11,
+            "initial_supply": null,
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                5.5,
+                1.05
+              ],
+              [
+                9.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT5:M_S:M",
+              "P:mT9:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  6
+                ]
+              ],
+              [
+                [
+                  4,
+                  8
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  4
+                ]
+              ],
+              [
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                [
+                  6,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  4
+                ]
+              ],
+              [
+                [
+                  8,
+                  6
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ]
+            ],
+            "width": 11
+          },
+          "layout_sha256": "dddadcdb58952a34f7ac4cf8f456917dbb10d215f9fbea5b81d7af548e7f631d",
+          "operations": 360,
+          "supply": {
+            "cooldown": null,
+            "initial": "upstream unlimited"
+          }
+        },
+        "input": "results/expanded/main/inputs/qft-16.qpy",
+        "instance": "qft-16",
+        "layout": "compact",
+        "mode": "U",
+        "orientation": "O",
+        "original_pair_id": "qft-16-compact-unlimited",
+        "pair_id": "qft-16-compact-unlimited",
+        "ports": 3,
+        "removed": 0,
+        "seed": null,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 262,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/2509c587b704a97fdbeeda8f/attempt-001/raw.json.gz",
+          "raw_sha256": "6d991ae7bbdda11e2e2cbe52d988343fe99d4eee2ad231434db562896ebcd543",
+          "run_id": "2509c587b704a97fdbeeda8f",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 250,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/0722dc0ba914782cb17386a1/attempt-001/raw.json.gz",
+          "raw_sha256": "795b26c825736ff7306748ca9a8da1a5e60cc22699db5658334e0fbea575bc64",
+          "run_id": "0722dc0ba914782cb17386a1",
+          "source": "A1"
+        }
+      }
+    },
+    "qft-16-spaced-F1-a3666f7188c3": {
+      "case": {
+        "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "condition_id": "479898ccca1b5cec9de903ad75c6a3836091404a32e6b355fa1389213af4f8e2",
+        "cooldown": 1,
+        "family": "qft",
+        "gates": {
+          "cx": 264,
+          "h": 16,
+          "rz": 360
+        },
+        "geometry_key": "16-spaced-O",
+        "identity": {
+          "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+          "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+          "layout_details": {
+            "area": 196,
+            "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+            "height": 14,
+            "initial_supply": {
+              "cooldown": 1,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT7:M_S:M",
+                "P:mT12:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                7.5,
+                1.05
+              ],
+              [
+                12.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  11
+                ]
+              ],
+              [
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                [
+                  5,
+                  5
+                ]
+              ],
+              [
+                [
+                  5,
+                  8
+                ]
+              ],
+              [
+                [
+                  5,
+                  11
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  5
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  11
+                ]
+              ],
+              [
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                [
+                  11,
+                  5
+                ]
+              ],
+              [
+                [
+                  11,
+                  8
+                ]
+              ],
+              [
+                [
+                  11,
+                  11
+                ]
+              ]
+            ],
+            "width": 14
+          },
+          "layout_sha256": "2ba6bd77a68c9db7a515d1b7a9646a6d684988eaf1509ac439adb626e9d7312e",
+          "operations": 360,
+          "supply": {
+            "cooldown": 1,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qft-16.qpy",
+        "instance": "qft-16",
+        "layout": "spaced",
+        "mode": "F1",
+        "orientation": "O",
+        "original_pair_id": "qft-16-spaced-F1-a3666f7188c3",
+        "pair_id": "qft-16-spaced-F1-a3666f7188c3",
+        "ports": 3,
+        "removed": 0,
+        "seed": null,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 157,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/cf9fcad12fcb47d8b922ac4f/attempt-001/raw.json.gz",
+          "raw_sha256": "5824bc0b9e9de3dbdc8b71ee12c31998e9b9b4a8911ff012ff5671a98a74ecb0",
+          "run_id": "cf9fcad12fcb47d8b922ac4f",
+          "source": "B"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 157,
+          "manifest_id": "d660eefc50eaf09426ff56534f2da41a45169f0942e72864deaa48df447df8e8",
+          "raw_file": "results/followup/B/runs/0df1be90f57ff416a1c36cd4/attempt-001/raw.json.gz",
+          "raw_sha256": "3162a22ebee82fdc9692fef0910bd1e313b0b88e9606484f41a8a350cac16b19",
+          "run_id": "0df1be90f57ff416a1c36cd4",
+          "source": "B"
+        }
+      }
+    },
+    "qft-16-spaced-limited": {
+      "case": {
+        "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "condition_id": "2cd3424aa2eb103f98dc68aaa39cd5c630651d100668bbd90848f2bd104ca0ce",
+        "cooldown": 5,
+        "family": "qft",
+        "gates": {
+          "cx": 264,
+          "h": 16,
+          "rz": 360
+        },
+        "geometry_key": "16-spaced-O",
+        "identity": {
+          "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+          "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+          "layout_details": {
+            "area": 196,
+            "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+            "height": 14,
+            "initial_supply": {
+              "cooldown": 5,
+              "ready_terminals": [
+                "P:mT1:M_S:M",
+                "P:mT7:M_S:M",
+                "P:mT12:M_S:M"
+              ]
+            },
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                7.5,
+                1.05
+              ],
+              [
+                12.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  11
+                ]
+              ],
+              [
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                [
+                  5,
+                  5
+                ]
+              ],
+              [
+                [
+                  5,
+                  8
+                ]
+              ],
+              [
+                [
+                  5,
+                  11
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  5
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  11
+                ]
+              ],
+              [
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                [
+                  11,
+                  5
+                ]
+              ],
+              [
+                [
+                  11,
+                  8
+                ]
+              ],
+              [
+                [
+                  11,
+                  11
+                ]
+              ]
+            ],
+            "width": 14
+          },
+          "layout_sha256": "6d452af196e12b258026daef39d0c8b96da583bbea1f6c33ee68149a2ede49ab",
+          "operations": 360,
+          "supply": {
+            "cooldown": 5,
+            "initial": "one ready state per terminal"
+          }
+        },
+        "input": "results/expanded/main/inputs/qft-16.qpy",
+        "instance": "qft-16",
+        "layout": "spaced",
+        "mode": "F5",
+        "orientation": "O",
+        "original_pair_id": "qft-16-spaced-limited",
+        "pair_id": "qft-16-spaced-limited",
+        "ports": 3,
+        "removed": 0,
+        "seed": null,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 598,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/b4270c05ccc3f55cb8af1176/attempt-001/raw.json.gz",
+          "raw_sha256": "1ff2a7aac27a0dd61416a59281d3bacfc5bc385b8e48578cc98b308a047730ab",
+          "run_id": "b4270c05ccc3f55cb8af1176",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 598,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/b6f4c55456aa878c1a135f73/attempt-001/raw.json.gz",
+          "raw_sha256": "0f306fcb0a75a4c34f5278fb2e79d8ce471b48b1d9a6426986824cb58f2b1291",
+          "run_id": "b6f4c55456aa878c1a135f73",
+          "source": "A1"
+        }
+      }
+    },
+    "qft-16-spaced-unlimited": {
+      "case": {
+        "a0_dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+        "condition_id": "1efb40338297cb1dd6c9b3e9852ad803cabc3a5f83d2a63a9187a90f32b18f50",
+        "cooldown": null,
+        "family": "qft",
+        "gates": {
+          "cx": 264,
+          "h": 16,
+          "rz": 360
+        },
+        "geometry_key": "16-spaced-O",
+        "identity": {
+          "dag_sha256": "4306e0755e8eacf7eeb8d482a8beca28d2823617e02e2090eff8ab456c3bdcd2",
+          "input_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c",
+          "layout_details": {
+            "area": 196,
+            "graph_sha256": "12a65fffc6c9c0c11bc155966c9cb99c816d51bb4c1536b83bcd6290e99a25c8",
+            "height": 14,
+            "initial_supply": null,
+            "magic_port_positions": [
+              [
+                1.5,
+                1.05
+              ],
+              [
+                7.5,
+                1.05
+              ],
+              [
+                12.5,
+                1.05
+              ]
+            ],
+            "magic_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT7:M_S:M",
+              "P:mT12:M_S:M"
+            ],
+            "mapping": [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  5
+                ]
+              ],
+              [
+                [
+                  2,
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  11
+                ]
+              ],
+              [
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                [
+                  5,
+                  5
+                ]
+              ],
+              [
+                [
+                  5,
+                  8
+                ]
+              ],
+              [
+                [
+                  5,
+                  11
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  5
+                ]
+              ],
+              [
+                [
+                  8,
+                  8
+                ]
+              ],
+              [
+                [
+                  8,
+                  11
+                ]
+              ],
+              [
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                [
+                  11,
+                  5
+                ]
+              ],
+              [
+                [
+                  11,
+                  8
+                ]
+              ],
+              [
+                [
+                  11,
+                  11
+                ]
+              ]
+            ],
+            "width": 14
+          },
+          "layout_sha256": "86155e18acefec536a34a64099f2cb668c23aa1709323abf10659ae66f74b54d",
+          "operations": 360,
+          "supply": {
+            "cooldown": null,
+            "initial": "upstream unlimited"
+          }
+        },
+        "input": "results/expanded/main/inputs/qft-16.qpy",
+        "instance": "qft-16",
+        "layout": "spaced",
+        "mode": "U",
+        "orientation": "O",
+        "original_pair_id": "qft-16-spaced-unlimited",
+        "pair_id": "qft-16-spaced-unlimited",
+        "ports": 3,
+        "removed": 0,
+        "seed": null,
+        "shape": [
+          4,
+          4
+        ],
+        "side": "top",
+        "size": "16",
+        "structural_sha256": "52d4e53e534886229a4b851bb6ec6211d34009cdd9faa14aeb98efd0dc662839",
+        "width": 16
+      },
+      "runs": {
+        "congestion": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 267,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/0355b00a8f890712a5eceecc/attempt-001/raw.json.gz",
+          "raw_sha256": "1ffe9f129d12af4d075504f86c975e88a4e4bcba9ef541caf6570cc904e78a67",
+          "run_id": "0355b00a8f890712a5eceecc",
+          "source": "A1"
+        },
+        "criticality": {
+          "attempt": 1,
+          "levels_sha256": "d2117fe698717c363c3c97e3bd8d38438d3487a39bb5d7430a36d680cbca4c67",
+          "makespan": 248,
+          "manifest_id": "7489afab4b38ed46567b461ac61a3a810732945eb908b0951b40db2dafa2bb7c",
+          "raw_file": "results/followup/A/runs/27c475ac3b21a41306885a76/attempt-001/raw.json.gz",
+          "raw_sha256": "b7af6cb568783415b94ca3ed143e1953bba8b9588e70a36e2b075ab143f81aa8",
+          "run_id": "27c475ac3b21a41306885a76",
+          "source": "A1"
+        }
+      }
+    }
+  },
+  "remaining_before_stage_seconds": 26692.241,
+  "schema_version": 2,
+  "seeds": {
+    "harvest_random": "200000+100*width+index, gate and wire sampling, depth=width",
+    "hash": 0,
+    "mqt_parameters": 10,
+    "other_families": "one circuit per width",
+    "per_seeded_family_width": 20,
+    "qaoa": "100000+100*width+index, Max-Cut graph, two repetitions",
+    "router": null,
+    "transpiler": 17
+  },
+  "shared_abc_budget_seconds": 28800,
+  "sources": {
+    "plans/C_layout_orientation_v2.md": "445454adf68c0e9e5220888d9aa949f31b31eb6b6388345f58212ac03366085c",
+    "results/followup/A/manifest.json": "cbec0270f854b3548e35e53909ae626bfb4b042e66bb28241746665bd92f68b2",
+    "results/followup/A/preservation_check.json": "4a219e5d2f2ba5c8e72fb9339836de67dd769c5598bfca74a08ed7ca2d75adf8",
+    "results/followup/B/manifest.json": "88857c09b6b981f63817ca153cd99c9953d905d810d5203962154251a5bc44d3",
+    "results/followup/B/preservation_check.json": "a67c5d9bb7a45aa7fa1b07a638de9e4e8437bda6e069000158223acd91e912e9",
+    "results/followup/B/runs.csv": "2607f9e7af10f682dc8861308d8062f26384fbc1e90a97774af928a99dea350f",
+    "results/followup/C/geometry_check.json": "37b4f663be0daf3e7d37810c428c8a1ee71f7969cd83c76c4534481997d5062f",
+    "results/followup/C/layout_map.json": "e4b58567b4f3ec05f28f9f61b0c285f6796b47173ad229c31a700ca4d43baab3",
+    "results/followup/C/layout_resources.csv": "97f14c3633474e9d287ae31bda81076e42dd8aff343bc46d500d823e1083b820",
+    "results/followup/C/preserved_sha256.json": "769147a0c133f23415470c0c6533bace2389f8b31d4205dc9d6b1a8a9f842a64",
+    "study/identity_batch.py": "fa3dd099161dcd13d68b7cd7b7cc35334fe3bc68e46b91c2b64d35d8bdf06953",
+    "study/orientation_batch.py": "8adb251adbdf62512104fcff76bc340c8e237e88f724497342e8b6ac3646efd8",
+    "study/orientation_geometry.py": "064c41178881df422b810d1f2a0a9758db78abf466e662c3bcb976c97edcf42a",
+    "study/supply_batch.py": "15ecec7d422f3543e796de7ce69c53493d8ed3ec2927ae2058a54819cbd2ea0e"
+  },
+  "stage": "orientation-square",
+  "statistics": "equal weight per paired condition; also equal weight per family-width cell",
+  "stop": "stop on invalid schedule; unstarted jobs remain missing at budget exhaustion",
+  "timeout_seconds": 600,
+  "timing_repetitions": 0,
+  "workers": 1
+}

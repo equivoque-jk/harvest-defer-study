@@ -1,0 +1,40 @@
+{
+  "budget_seconds_used": 93.074,
+  "exact_reference_matches": 40,
+  "exploratory_values_reproduced": true,
+  "manifest_id": "ddb632a58621637375dee1e3f8561506c5ec1f8304d042648a7fe9aba75809d4",
+  "max_rss_bytes": 274857984,
+  "max_worker_seconds": 15.612626374932006,
+  "passed": true,
+  "qft16_compact": {
+    "F1": [
+      155,
+      163
+    ],
+    "F2": [
+      257,
+      255
+    ],
+    "F3": [
+      360,
+      360
+    ],
+    "F5": [
+      598,
+      598
+    ],
+    "U": [
+      262,
+      250
+    ]
+  },
+  "source_sha256": {
+    "results/followup/B/pilot/runs.csv": "d96253168a4752d3e715d0c65b46b0f8bf3ba5b1957cbbffd3e12a1fbd0ed463",
+    "results/followup/B/pilot/summary.csv": "62f5c888b99dc8b87155e79fa8bf1e58379ee42b6504375ad955b4bd8de7480a",
+    "study/supply_metrics.py": "e86851129305de03ab103222b3f9e7792259acb39f765aacafe51b0551c891dd",
+    "study/supply_pilot.py": "872d6c1d893a8f54295f17e1fcbe8b8f0176e499bbc60d07f38361beab62b477"
+  },
+  "valid_pairs": 50,
+  "verified_new_runs": 100,
+  "verified_units": 10
+}

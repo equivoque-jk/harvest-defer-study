@@ -1,0 +1,1071 @@
+{
+ "affected_operations": [
+  {
+   "dependencies": [],
+   "direct_member": true,
+   "operation": 0,
+   "steps": {
+    "KCL": 3,
+    "KCL-P3": 0,
+    "KCL-P3-1": 0
+   }
+  },
+  {
+   "dependencies": [
+    0
+   ],
+   "direct_member": false,
+   "operation": 1,
+   "steps": {
+    "KCL": 4,
+    "KCL-P3": 1,
+    "KCL-P3-1": 1
+   }
+  },
+  {
+   "dependencies": [],
+   "direct_member": true,
+   "operation": 8,
+   "steps": {
+    "KCL": 1,
+    "KCL-P3": 2,
+    "KCL-P3-1": 2
+   }
+  },
+  {
+   "dependencies": [
+    8
+   ],
+   "direct_member": false,
+   "operation": 9,
+   "steps": {
+    "KCL": 2,
+    "KCL-P3": 3,
+    "KCL-P3-1": 3
+   }
+  },
+  {
+   "dependencies": [],
+   "direct_member": true,
+   "operation": 18,
+   "steps": {
+    "KCL": 0,
+    "KCL-P3": 0,
+    "KCL-P3-1": 0
+   }
+  },
+  {
+   "dependencies": [
+    18
+   ],
+   "direct_member": false,
+   "operation": 19,
+   "steps": {
+    "KCL": 12,
+    "KCL-P3": 13,
+    "KCL-P3-1": 13
+   }
+  }
+ ],
+ "correction_state_ids": [
+  "e98aa247f55dd4b4882f60e36405ffa401e0050a1e5d407a7dd5142942c1f25d"
+ ],
+ "corrections": [
+  0
+ ],
+ "first_choice": {
+  "active_routes": [
+   {
+    "operation": 0,
+    "route_cells": [
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "terminals": [
+     "P:mT5:M_S:M",
+     "P:q_9:W:Z",
+     "P:q_11:W:Z"
+    ]
+   },
+   {
+    "operation": 8,
+    "route_cells": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "terminals": [
+     "P:mT1:M_S:M",
+     "P:q_0:W:Z",
+     "P:q_14:W:Z"
+    ]
+   },
+   {
+    "operation": 18,
+    "route_cells": [
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ]
+    ],
+    "terminals": [
+     "P:mT9:M_S:M",
+     "P:q_10:E:Z",
+     "P:q_15:E:Z"
+    ]
+   }
+  ],
+  "candidates": [
+   {
+    "conflict_count": 1,
+    "congestion_key": [
+     1,
+     8
+    ],
+    "criticality": 8,
+    "criticality_key": [
+     -8,
+     1,
+     8
+    ],
+    "operation": 0,
+    "route_cells": [
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "route_size": 8,
+    "terminals": [
+     "P:mT5:M_S:M",
+     "P:q_9:W:Z",
+     "P:q_11:W:Z"
+    ]
+   },
+   {
+    "conflict_count": 2,
+    "congestion_key": [
+     2,
+     13
+    ],
+    "criticality": 10,
+    "criticality_key": [
+     -10,
+     2,
+     13
+    ],
+    "operation": 8,
+    "route_cells": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "route_size": 13,
+    "terminals": [
+     "P:mT1:M_S:M",
+     "P:q_0:W:Z",
+     "P:q_14:W:Z"
+    ]
+   },
+   {
+    "conflict_count": 1,
+    "congestion_key": [
+     1,
+     11
+    ],
+    "criticality": 14,
+    "criticality_key": [
+     -14,
+     1,
+     11
+    ],
+    "operation": 18,
+    "route_cells": [
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ]
+    ],
+    "route_size": 11,
+    "terminals": [
+     "P:mT9:M_S:M",
+     "P:q_10:E:Z",
+     "P:q_15:E:Z"
+    ]
+   }
+  ],
+  "chosen": 8,
+  "common_state_id": "e98aa247f55dd4b4882f60e36405ffa401e0050a1e5d407a7dd5142942c1f25d",
+  "congestion": 8,
+  "criticality": 0,
+  "drop_index": 0,
+  "overfull": [
+   [
+    [
+     5,
+     1
+    ],
+    2
+   ],
+   [
+    [
+     7,
+     6
+    ],
+    2
+   ]
+  ],
+  "shadow": {
+   "center": 8,
+   "corrections": 1,
+   "eligible": true,
+   "fired": true,
+   "first": 0,
+   "leaves": [
+    0,
+    18
+   ],
+   "p3": true,
+   "reason": "applied",
+   "residual": [
+    [
+     8,
+     10,
+     1,
+     13
+    ],
+    [
+     18,
+     14,
+     1,
+     11
+    ]
+   ],
+   "second": 8,
+   "used_after": true,
+   "used_before": false
+  },
+  "step": 0
+ },
+ "first_label": "The correction state is common. Later rows are aligned by physical step only.",
+ "local_window": {
+  "KCL": [
+   {
+    "admitted": [
+     0,
+     8,
+     18
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     18
+    ],
+    "consumed_by_op": {
+     "18": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 1,
+    "deferred": [
+     0,
+     8
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 0,
+     "P:mT5:M_S:M": 0,
+     "P:mT9:M_S:M": 2
+    },
+    "offset": 0,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "ready": [
+     0,
+     8,
+     18
+    ],
+    "reserved_by_op": {
+     "0": "P:mT5:M_S:M",
+     "8": "P:mT1:M_S:M",
+     "18": "P:mT9:M_S:M"
+    },
+    "run_id": "e12ab857f7d21ab77f703198",
+    "step": 0
+   },
+   {
+    "admitted": [
+     0,
+     8
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     8
+    ],
+    "consumed_by_op": {
+     "8": "P:mT1:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 2,
+    "deferred": [
+     0
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 0,
+     "P:mT9:M_S:M": 2
+    },
+    "offset": 1,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M"
+    ],
+    "ready": [
+     0,
+     8,
+     19
+    ],
+    "reserved_by_op": {
+     "0": "P:mT5:M_S:M",
+     "8": "P:mT1:M_S:M"
+    },
+    "run_id": "e12ab857f7d21ab77f703198",
+    "step": 1
+   },
+   {
+    "admitted": [
+     0,
+     9
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     9
+    ],
+    "consumed_by_op": {
+     "9": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 3,
+    "deferred": [
+     0
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 0,
+     "P:mT9:M_S:M": 4
+    },
+    "offset": 2,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL",
+    "ports": [
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "ready": [
+     0,
+     9,
+     19
+    ],
+    "reserved_by_op": {
+     "0": "P:mT5:M_S:M",
+     "9": "P:mT9:M_S:M"
+    },
+    "run_id": "e12ab857f7d21ab77f703198",
+    "step": 2
+   },
+   {
+    "admitted": [
+     0,
+     10
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     0
+    ],
+    "consumed_by_op": {
+     "0": "P:mT5:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 4,
+    "deferred": [
+     10
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 5,
+     "P:mT9:M_S:M": 4
+    },
+    "offset": 3,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M"
+    ],
+    "ready": [
+     0,
+     10,
+     19
+    ],
+    "reserved_by_op": {
+     "0": "P:mT5:M_S:M",
+     "10": "P:mT1:M_S:M"
+    },
+    "run_id": "e12ab857f7d21ab77f703198",
+    "step": 3
+   }
+  ],
+  "KCL-P3": [
+   {
+    "admitted": [
+     0,
+     8,
+     18
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     0,
+     18
+    ],
+    "consumed_by_op": {
+     "0": "P:mT5:M_S:M",
+     "18": "P:mT9:M_S:M"
+    },
+    "corrected": 1,
+    "count": 2,
+    "cumulative": 2,
+    "deferred": [
+     8
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 0,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 2
+    },
+    "offset": 0,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "ready": [
+     0,
+     8,
+     18
+    ],
+    "reserved_by_op": {
+     "0": "P:mT5:M_S:M",
+     "8": "P:mT1:M_S:M",
+     "18": "P:mT9:M_S:M"
+    },
+    "run_id": "00bb5c64616fd48b69cee266",
+    "step": 0
+   },
+   {
+    "admitted": [
+     1
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     1
+    ],
+    "consumed_by_op": {
+     "1": "P:mT1:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 3,
+    "deferred": [],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 2
+    },
+    "offset": 1,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M"
+    ],
+    "ready": [
+     1,
+     8,
+     19
+    ],
+    "reserved_by_op": {
+     "1": "P:mT1:M_S:M"
+    },
+    "run_id": "00bb5c64616fd48b69cee266",
+    "step": 1
+   },
+   {
+    "admitted": [
+     2,
+     8
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     8
+    ],
+    "consumed_by_op": {
+     "8": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 4,
+    "deferred": [
+     2
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 4
+    },
+    "offset": 2,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "ready": [
+     2,
+     8,
+     19
+    ],
+    "reserved_by_op": {
+     "2": "P:mT5:M_S:M",
+     "8": "P:mT9:M_S:M"
+    },
+    "run_id": "00bb5c64616fd48b69cee266",
+    "step": 2
+   },
+   {
+    "admitted": [
+     2,
+     9
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     9
+    ],
+    "consumed_by_op": {
+     "9": "P:mT1:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 5,
+    "deferred": [
+     2
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 5,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 4
+    },
+    "offset": 3,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M"
+    ],
+    "ready": [
+     2,
+     9,
+     19
+    ],
+    "reserved_by_op": {
+     "2": "P:mT5:M_S:M",
+     "9": "P:mT1:M_S:M"
+    },
+    "run_id": "00bb5c64616fd48b69cee266",
+    "step": 3
+   }
+  ],
+  "KCL-P3-1": [
+   {
+    "admitted": [
+     0,
+     8,
+     18
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     0,
+     18
+    ],
+    "consumed_by_op": {
+     "0": "P:mT5:M_S:M",
+     "18": "P:mT9:M_S:M"
+    },
+    "corrected": 1,
+    "count": 2,
+    "cumulative": 2,
+    "deferred": [
+     8
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 0,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 2
+    },
+    "offset": 0,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "ready": [
+     0,
+     8,
+     18
+    ],
+    "reserved_by_op": {
+     "0": "P:mT5:M_S:M",
+     "8": "P:mT1:M_S:M",
+     "18": "P:mT9:M_S:M"
+    },
+    "run_id": "3b707a8a86a45e33bd87f188",
+    "step": 0
+   },
+   {
+    "admitted": [
+     1
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     1
+    ],
+    "consumed_by_op": {
+     "1": "P:mT1:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 3,
+    "deferred": [],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 2
+    },
+    "offset": 1,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M"
+    ],
+    "ready": [
+     1,
+     8,
+     19
+    ],
+    "reserved_by_op": {
+     "1": "P:mT1:M_S:M"
+    },
+    "run_id": "3b707a8a86a45e33bd87f188",
+    "step": 1
+   },
+   {
+    "admitted": [
+     2,
+     8
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     8
+    ],
+    "consumed_by_op": {
+     "8": "P:mT9:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 4,
+    "deferred": [
+     2
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 4
+    },
+    "offset": 2,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "ready": [
+     2,
+     8,
+     19
+    ],
+    "reserved_by_op": {
+     "2": "P:mT5:M_S:M",
+     "8": "P:mT9:M_S:M"
+    },
+    "run_id": "3b707a8a86a45e33bd87f188",
+    "step": 2
+   },
+   {
+    "admitted": [
+     2,
+     9
+    ],
+    "case": "fixed_E3_F2",
+    "commits": [
+     9
+    ],
+    "consumed_by_op": {
+     "9": "P:mT1:M_S:M"
+    },
+    "corrected": 0,
+    "count": 1,
+    "cumulative": 5,
+    "deferred": [
+     2
+    ],
+    "next_available_step": {
+     "P:mT1:M_S:M": 5,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 4
+    },
+    "offset": 3,
+    "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+    "policy": "KCL-P3-1",
+    "ports": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M"
+    ],
+    "ready": [
+     2,
+     9,
+     19
+    ],
+    "reserved_by_op": {
+     "2": "P:mT5:M_S:M",
+     "9": "P:mT1:M_S:M"
+    },
+    "run_id": "3b707a8a86a45e33bd87f188",
+    "step": 3
+   }
+  ]
+ },
+ "next_correction": null,
+ "sources": {
+  "CKL": {
+   "raw_file": "results/followup/E/runs/a26ccf4502205f6c0f607b3d/attempt-001/raw.json.gz",
+   "raw_sha256": "9a3654fed991076213283d479908b5720215aace5919bc68e051453eb26daf02",
+   "run_id": "a26ccf4502205f6c0f607b3d",
+   "source": "E"
+  },
+  "KCL": {
+   "raw_file": "results/followup/E/runs/e12ab857f7d21ab77f703198/attempt-001/raw.json.gz",
+   "raw_sha256": "1d3f6477027ccddf5ff3b136464ea64ff5134ca0951e38185e5377ac44f20481",
+   "run_id": "e12ab857f7d21ab77f703198",
+   "source": "E"
+  },
+  "KCL-P3": {
+   "raw_file": "results/followup/F/prior/runs/00bb5c64616fd48b69cee266/attempt-001/raw.json.gz",
+   "raw_sha256": "6ea720c159e9a19e64550ffc8a6c1674ad2956fd984311f0cfe666d8f42fa98d",
+   "run_id": "00bb5c64616fd48b69cee266",
+   "source": "prior"
+  },
+  "KCL-P3-1": {
+   "raw_file": "results/followup/F/prior/runs/3b707a8a86a45e33bd87f188/attempt-001/raw.json.gz",
+   "raw_sha256": "100c95b2025bdf60c55b979428b898c9ed641c1194c0a7b59f6dd024bc082338",
+   "run_id": "3b707a8a86a45e33bd87f188",
+   "source": "prior"
+  }
+ },
+ "summary": {
+  "CK": null,
+  "CKL": 27,
+  "CL": null,
+  "G1": -1,
+  "GR": -1,
+  "G_plus": 0,
+  "T0": 26,
+  "T1": 27,
+  "TR": 27,
+  "a": "",
+  "block": "E3",
+  "case": "fixed_E3_F2",
+  "center": 8,
+  "condition_id": "8230d1e6c6ac0eaead538651c4f93c1eebd78bd167ccdb5f989762f95a5a3b19",
+  "cooldown": "2",
+  "corrections": 1,
+  "extra_leaf": 0,
+  "family": "synthetic",
+  "first_catch_up": 4,
+  "first_state": "e98aa247f55dd4b4882f60e36405ffa401e0050a1e5d407a7dd5142942c1f25d",
+  "first_trailing": 6,
+  "gap": "-4",
+  "instance": "E3-c3_0004-bd5e8b4d71949e",
+  "layout": "compact",
+  "leaf": "2",
+  "m": "",
+  "mode": "cross",
+  "next_repeat": null,
+  "observed": 1,
+  "original_leaf": 18,
+  "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+  "proposal": "",
+  "repeat": "8",
+  "seed": "",
+  "supply": "F2",
+  "t_first": 0,
+  "template": "c3_0004",
+  "tier": "",
+  "width": "16"
+ }
+}

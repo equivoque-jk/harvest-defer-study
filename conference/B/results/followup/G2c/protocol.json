@@ -1,0 +1,140 @@
+{
+  "access": {
+    "pilot": [
+      "learning/D.csv",
+      "learning/D_labels.csv"
+    ],
+    "predict": [
+      "learning/NEW.csv",
+      "prediction_lock.json",
+      "predictions.csv"
+    ],
+    "score": [
+      "learning/NEW_labels.csv",
+      "policy_value.csv",
+      "audit.json",
+      "models/D_predictions.csv",
+      "learning/D_labels.csv"
+    ],
+    "train": [
+      "learning/D.csv",
+      "learning/D_labels.csv"
+    ]
+  },
+  "artifacts": {
+    "results/followup/G2c/unit_checks.json": "f9fd120c8b1449c1ecbfc87cb221089444b8355018b033091573cf2cc1225971"
+  },
+  "bootstrap_seed": 161216,
+  "code": {
+    "env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "numpy": "2.5.5",
+    "python": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "sha256": {
+      "experiment_g2c/audit.py": "f5907a317a5277fe692c334949397f138f458aa0160f47f4ff6e42cc4ab26771",
+      "experiment_g2c/env.sh": "209c6c17f30e17b0426874ecfb4d71e4c6b4b7a09e49bf02a1b6bb8f1720b5c9",
+      "experiment_g2c/figures.py": "3300313eaacd96ccae1ee4fe66a39df6f5a33b895ce8927ef9f9d19a19a55f62",
+      "experiment_g2c/measures.py": "af37984d52fe57a7e4d3300c63114dad1d2f629b55182aec6ae1e4811891affe",
+      "experiment_g2c/model.py": "60c1a073dde99f5fe4e8ab221fc20bee88aff70b0bc9d42a71e0b6b31017fd3d",
+      "experiment_g2c/run_c.py": "c54099424aa82f5f460f25f20789b9960e1f5adafd60ed8157f242f15e06ee18",
+      "experiment_g2c/test_measures.py": "257080c7e760cfb45b7047512bf02b77f0ba6401f4d0f3d650b7219fc22ec021",
+      "experiment_g2c/test_model.py": "f6ef45223129faa535e81f277cd04e141561c21e9bbf5f9b25a55933716b193a",
+      "plans/G2c_center_protection_threshold_v2.md": "5c2806dfd62e04855bd98a686c5ceb8c7915488dd0d99e9f877d1c07f895376e"
+    }
+  },
+  "completed": "2026-12-17T08:30:19.631109+00:00",
+  "eps": 1e-12,
+  "features": [
+    "g",
+    "kA",
+    "dk",
+    "cA",
+    "dc",
+    "lenA",
+    "lenBC",
+    "ready",
+    "n_A",
+    "n_BC",
+    "s_pos",
+    "a_A",
+    "j_A",
+    "h_A",
+    "a_BC",
+    "j_BC",
+    "h_BC",
+    "e_A",
+    "o_A",
+    "f_A",
+    "q_A",
+    "e_BC",
+    "o_BC",
+    "f_BC",
+    "q_BC"
+  ],
+  "folds": [
+    354,
+    344,
+    393,
+    355,
+    373
+  ],
+  "inputs": {
+    "counts": {
+      "D": {
+        "circuits": 40,
+        "conditions": 80,
+        "n": 1819
+      },
+      "NEW": {
+        "circuits": 40,
+        "conditions": 80,
+        "n": 1916
+      }
+    },
+    "files_verified": 822,
+    "manifest": "ceb146ecb898fb661d9ab80ef0392af93f75039c09d4e71a11c4a12cbe0d17b9",
+    "passed": true
+  },
+  "lambda_ridge": 0.1,
+  "lock_id": "a87864071fdc64c1f7290cab52f03370e1a0cd9003ed3373fcf574faa28e466e",
+  "parent": null,
+  "passed": true,
+  "phase": "freeze",
+  "prior_reads": [],
+  "qs": [
+    0.0,
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    1.0
+  ],
+  "repetitions": 10000,
+  "selector": "positive >1e-12, max delta, min p, max tau with 1e-12 tie",
+  "sources": {
+    "audit.json": "87b0d1c8fbff10e36bc9bdf6038325422b7bae0de44fa25bdda24fe0ed69d86f",
+    "learning/D.csv": "928e669e90c52617cdcefd34d4b4fd3baad4c1ebcff38fa332f488570c6d6ce9",
+    "learning/D_labels.csv": "2a3b39dda529c9378925299c8376cfe0a99d4447f611548ccf82246fa8d78d36",
+    "learning/NEW.csv": "597a8538f39f6b91625992abdb36fbd284a16e528a80bfe98cc7f3c0ebfdc1b3",
+    "learning/NEW_labels.csv": "e30d4381a005651d2ac77b46b9aac8e568fe39e6499f09d86d5f5e87008346ac",
+    "models/D_predictions.csv": "dd357f029d35a64d866a9678cb2350963c095a830d602c0e5ba1a468ba424549",
+    "policy_value.csv": "95357926c196c800ee476d6633aafa3797f9c9d480dc71afcae64b333dbd131b",
+    "prediction_lock.json": "2f2529416d08b3bb4caaceb17518b1bd4673cb21f80473fb40104dee2874f29d",
+    "predictions.csv": "ebc6384e9aa65244b1e989863687c719d57c958091949cf4a2679e12572a0db0"
+  },
+  "started": "2026-12-17T08:30:18.779788+00:00",
+  "taus": [
+    "0",
+    "0.25",
+    "0.5",
+    "1",
+    "2",
+    "inf"
+  ]
+}

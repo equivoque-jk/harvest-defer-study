@@ -1,0 +1,1658 @@
+{
+  "batch_budget_seconds": 28800,
+  "cases": [
+    {
+      "cooldown": null,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "5198c530db59eac46ef2ca1702fc5e7a030f7bf08ab00fef0301cd7b17eb000d",
+        "input_sha256": "4ba0558fbde4a1a6fb40732af76ce664b7b994aa95709c2a4a4ca9138eeade48",
+        "layout_details": {
+          "area": 49,
+          "graph_sha256": "54b22c76edd1f1d0ce806ace0331fa11f2505bcf301425633ab049218edbac57",
+          "height": 7,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT5:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ]
+          ],
+          "width": 7
+        },
+        "layout_sha256": "da365c765419b0bcb3daeceb169b5e1fe940dd218673d3629a81abdcfd807ce1",
+        "operations": 18,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qft-4.qpy",
+      "layout": "compact",
+      "pair_id": "qft-4-compact-unlimited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": 5,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "5198c530db59eac46ef2ca1702fc5e7a030f7bf08ab00fef0301cd7b17eb000d",
+        "input_sha256": "4ba0558fbde4a1a6fb40732af76ce664b7b994aa95709c2a4a4ca9138eeade48",
+        "layout_details": {
+          "area": 49,
+          "graph_sha256": "54b22c76edd1f1d0ce806ace0331fa11f2505bcf301425633ab049218edbac57",
+          "height": 7,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT3:M_S:M",
+              "P:mT5:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT5:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ]
+          ],
+          "width": 7
+        },
+        "layout_sha256": "af6771408148789be19ea2858dfdfa3118ab937b52a5788f6b2a5c3851870a94",
+        "operations": 18,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qft-4.qpy",
+      "layout": "compact",
+      "pair_id": "qft-4-compact-limited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": null,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "5198c530db59eac46ef2ca1702fc5e7a030f7bf08ab00fef0301cd7b17eb000d",
+        "input_sha256": "4ba0558fbde4a1a6fb40732af76ce664b7b994aa95709c2a4a4ca9138eeade48",
+        "layout_details": {
+          "area": 64,
+          "graph_sha256": "4b360b90e75c70454a3343574ae1b7df0be272f6d53c52b7d54e197cc026d70e",
+          "height": 8,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT6:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ]
+          ],
+          "width": 8
+        },
+        "layout_sha256": "0923c8db36385280c50fd3bf8bede7fd8deb320b5a614a7f827401f67d4bcc70",
+        "operations": 18,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qft-4.qpy",
+      "layout": "spaced",
+      "pair_id": "qft-4-spaced-unlimited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": 5,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "5198c530db59eac46ef2ca1702fc5e7a030f7bf08ab00fef0301cd7b17eb000d",
+        "input_sha256": "4ba0558fbde4a1a6fb40732af76ce664b7b994aa95709c2a4a4ca9138eeade48",
+        "layout_details": {
+          "area": 64,
+          "graph_sha256": "4b360b90e75c70454a3343574ae1b7df0be272f6d53c52b7d54e197cc026d70e",
+          "height": 8,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT3:M_S:M",
+              "P:mT6:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT6:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ]
+          ],
+          "width": 8
+        },
+        "layout_sha256": "29bf0597c5583e07919492fb55b992416754d69200992a1ec5ef0c0c200f98ad",
+        "operations": 18,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qft-4.qpy",
+      "layout": "spaced",
+      "pair_id": "qft-4-spaced-limited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": null,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "98775d8b5dccecba182e01b31248aeca425bc65c3916a54672dfa3b983f3eb83",
+        "input_sha256": "2407cda87f0c398dc3d75f8ad7ad9b957d94520f0cd49dba01002d0625182215",
+        "layout_details": {
+          "area": 91,
+          "graph_sha256": "8d753f53529a95834c38c1a2a149f2d6d484d8f697c4ac2409d9934859198f9d",
+          "height": 7,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ],
+            [
+              11.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT6:M_S:M",
+            "P:mT11:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                4
+              ]
+            ]
+          ],
+          "width": 13
+        },
+        "layout_sha256": "4ea66be23179f6e16f9f754e3f641b4c7ff0cc104559c352c161f70c4aa34ae9",
+        "operations": 135,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qft-10.qpy",
+      "layout": "compact",
+      "pair_id": "qft-10-compact-unlimited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": 5,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "98775d8b5dccecba182e01b31248aeca425bc65c3916a54672dfa3b983f3eb83",
+        "input_sha256": "2407cda87f0c398dc3d75f8ad7ad9b957d94520f0cd49dba01002d0625182215",
+        "layout_details": {
+          "area": 91,
+          "graph_sha256": "8d753f53529a95834c38c1a2a149f2d6d484d8f697c4ac2409d9934859198f9d",
+          "height": 7,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT6:M_S:M",
+              "P:mT11:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ],
+            [
+              11.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT6:M_S:M",
+            "P:mT11:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                4
+              ]
+            ]
+          ],
+          "width": 13
+        },
+        "layout_sha256": "472c02ece1962c66e8d040c891240c4d5de903784120a99a9ffd5186cc909f24",
+        "operations": 135,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qft-10.qpy",
+      "layout": "compact",
+      "pair_id": "qft-10-compact-limited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": null,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "98775d8b5dccecba182e01b31248aeca425bc65c3916a54672dfa3b983f3eb83",
+        "input_sha256": "2407cda87f0c398dc3d75f8ad7ad9b957d94520f0cd49dba01002d0625182215",
+        "layout_details": {
+          "area": 136,
+          "graph_sha256": "e90f3132597de515c177affb823a4e7dfce5711d5800967417536535c91cc563",
+          "height": 8,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              8.5,
+              1.05
+            ],
+            [
+              15.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT8:M_S:M",
+            "P:mT15:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                5
+              ]
+            ]
+          ],
+          "width": 17
+        },
+        "layout_sha256": "1ef16defc1bd9b1e44af3b91e81d61dbec79983a91879335d2ff303cc75c3be9",
+        "operations": 135,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qft-10.qpy",
+      "layout": "spaced",
+      "pair_id": "qft-10-spaced-unlimited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": 5,
+      "family": "qft",
+      "identity": {
+        "dag_sha256": "98775d8b5dccecba182e01b31248aeca425bc65c3916a54672dfa3b983f3eb83",
+        "input_sha256": "2407cda87f0c398dc3d75f8ad7ad9b957d94520f0cd49dba01002d0625182215",
+        "layout_details": {
+          "area": 136,
+          "graph_sha256": "e90f3132597de515c177affb823a4e7dfce5711d5800967417536535c91cc563",
+          "height": 8,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT8:M_S:M",
+              "P:mT15:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              8.5,
+              1.05
+            ],
+            [
+              15.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT8:M_S:M",
+            "P:mT15:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                5
+              ]
+            ]
+          ],
+          "width": 17
+        },
+        "layout_sha256": "841327583e759c12572d73e5a74ea6e11ba84876dbae3ff7656c14c57033ae8c",
+        "operations": 135,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qft-10.qpy",
+      "layout": "spaced",
+      "pair_id": "qft-10-spaced-limited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": null,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "26e1734b9b0cfbbe570ea1415fca7fe52a711298d79619211e88c11839026e7f",
+        "input_sha256": "7d18a5e578ccc9bc6d2a1ee107d96d2702163a004e3b9adb820ddb9c50a2a3c2",
+        "layout_details": {
+          "area": 49,
+          "graph_sha256": "54b22c76edd1f1d0ce806ace0331fa11f2505bcf301425633ab049218edbac57",
+          "height": 7,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT5:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ]
+          ],
+          "width": 7
+        },
+        "layout_sha256": "da365c765419b0bcb3daeceb169b5e1fe940dd218673d3629a81abdcfd807ce1",
+        "operations": 28,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qaoa-4.qpy",
+      "layout": "compact",
+      "pair_id": "qaoa-4-compact-unlimited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": 5,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "26e1734b9b0cfbbe570ea1415fca7fe52a711298d79619211e88c11839026e7f",
+        "input_sha256": "7d18a5e578ccc9bc6d2a1ee107d96d2702163a004e3b9adb820ddb9c50a2a3c2",
+        "layout_details": {
+          "area": 49,
+          "graph_sha256": "54b22c76edd1f1d0ce806ace0331fa11f2505bcf301425633ab049218edbac57",
+          "height": 7,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT3:M_S:M",
+              "P:mT5:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              5.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT5:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ]
+          ],
+          "width": 7
+        },
+        "layout_sha256": "af6771408148789be19ea2858dfdfa3118ab937b52a5788f6b2a5c3851870a94",
+        "operations": 28,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qaoa-4.qpy",
+      "layout": "compact",
+      "pair_id": "qaoa-4-compact-limited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": null,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "26e1734b9b0cfbbe570ea1415fca7fe52a711298d79619211e88c11839026e7f",
+        "input_sha256": "7d18a5e578ccc9bc6d2a1ee107d96d2702163a004e3b9adb820ddb9c50a2a3c2",
+        "layout_details": {
+          "area": 64,
+          "graph_sha256": "4b360b90e75c70454a3343574ae1b7df0be272f6d53c52b7d54e197cc026d70e",
+          "height": 8,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT6:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ]
+          ],
+          "width": 8
+        },
+        "layout_sha256": "0923c8db36385280c50fd3bf8bede7fd8deb320b5a614a7f827401f67d4bcc70",
+        "operations": 28,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qaoa-4.qpy",
+      "layout": "spaced",
+      "pair_id": "qaoa-4-spaced-unlimited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": 5,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "26e1734b9b0cfbbe570ea1415fca7fe52a711298d79619211e88c11839026e7f",
+        "input_sha256": "7d18a5e578ccc9bc6d2a1ee107d96d2702163a004e3b9adb820ddb9c50a2a3c2",
+        "layout_details": {
+          "area": 64,
+          "graph_sha256": "4b360b90e75c70454a3343574ae1b7df0be272f6d53c52b7d54e197cc026d70e",
+          "height": 8,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT3:M_S:M",
+              "P:mT6:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              3.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT3:M_S:M",
+            "P:mT6:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ]
+          ],
+          "width": 8
+        },
+        "layout_sha256": "29bf0597c5583e07919492fb55b992416754d69200992a1ec5ef0c0c200f98ad",
+        "operations": 28,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qaoa-4.qpy",
+      "layout": "spaced",
+      "pair_id": "qaoa-4-spaced-limited",
+      "ports": 3,
+      "shape": [
+        2,
+        2
+      ],
+      "side": "top",
+      "size": "small"
+    },
+    {
+      "cooldown": null,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "21c8cae8d029a6a71b9e8d5b688499b8345142c995e5aafef9c89b9d936a9138",
+        "input_sha256": "28a0de3678f27020f3bdab490339aa46d260d55e75b9dc9aa127808fdccd57aa",
+        "layout_details": {
+          "area": 91,
+          "graph_sha256": "8d753f53529a95834c38c1a2a149f2d6d484d8f697c4ac2409d9934859198f9d",
+          "height": 7,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ],
+            [
+              11.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT6:M_S:M",
+            "P:mT11:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                4
+              ]
+            ]
+          ],
+          "width": 13
+        },
+        "layout_sha256": "4ea66be23179f6e16f9f754e3f641b4c7ff0cc104559c352c161f70c4aa34ae9",
+        "operations": 112,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qaoa-10.qpy",
+      "layout": "compact",
+      "pair_id": "qaoa-10-compact-unlimited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": 5,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "21c8cae8d029a6a71b9e8d5b688499b8345142c995e5aafef9c89b9d936a9138",
+        "input_sha256": "28a0de3678f27020f3bdab490339aa46d260d55e75b9dc9aa127808fdccd57aa",
+        "layout_details": {
+          "area": 91,
+          "graph_sha256": "8d753f53529a95834c38c1a2a149f2d6d484d8f697c4ac2409d9934859198f9d",
+          "height": 7,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT6:M_S:M",
+              "P:mT11:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              6.5,
+              1.05
+            ],
+            [
+              11.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT6:M_S:M",
+            "P:mT11:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                4
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                4
+              ]
+            ]
+          ],
+          "width": 13
+        },
+        "layout_sha256": "472c02ece1962c66e8d040c891240c4d5de903784120a99a9ffd5186cc909f24",
+        "operations": 112,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qaoa-10.qpy",
+      "layout": "compact",
+      "pair_id": "qaoa-10-compact-limited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": null,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "21c8cae8d029a6a71b9e8d5b688499b8345142c995e5aafef9c89b9d936a9138",
+        "input_sha256": "28a0de3678f27020f3bdab490339aa46d260d55e75b9dc9aa127808fdccd57aa",
+        "layout_details": {
+          "area": 136,
+          "graph_sha256": "e90f3132597de515c177affb823a4e7dfce5711d5800967417536535c91cc563",
+          "height": 8,
+          "initial_supply": null,
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              8.5,
+              1.05
+            ],
+            [
+              15.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT8:M_S:M",
+            "P:mT15:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                5
+              ]
+            ]
+          ],
+          "width": 17
+        },
+        "layout_sha256": "1ef16defc1bd9b1e44af3b91e81d61dbec79983a91879335d2ff303cc75c3be9",
+        "operations": 112,
+        "supply": {
+          "cooldown": null,
+          "initial": "upstream unlimited"
+        }
+      },
+      "input": "inputs/qaoa-10.qpy",
+      "layout": "spaced",
+      "pair_id": "qaoa-10-spaced-unlimited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    },
+    {
+      "cooldown": 5,
+      "family": "qaoa",
+      "identity": {
+        "dag_sha256": "21c8cae8d029a6a71b9e8d5b688499b8345142c995e5aafef9c89b9d936a9138",
+        "input_sha256": "28a0de3678f27020f3bdab490339aa46d260d55e75b9dc9aa127808fdccd57aa",
+        "layout_details": {
+          "area": 136,
+          "graph_sha256": "e90f3132597de515c177affb823a4e7dfce5711d5800967417536535c91cc563",
+          "height": 8,
+          "initial_supply": {
+            "cooldown": 5,
+            "ready_terminals": [
+              "P:mT1:M_S:M",
+              "P:mT8:M_S:M",
+              "P:mT15:M_S:M"
+            ]
+          },
+          "magic_port_positions": [
+            [
+              1.5,
+              1.05
+            ],
+            [
+              8.5,
+              1.05
+            ],
+            [
+              15.5,
+              1.05
+            ]
+          ],
+          "magic_terminals": [
+            "P:mT1:M_S:M",
+            "P:mT8:M_S:M",
+            "P:mT15:M_S:M"
+          ],
+          "mapping": [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                5
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                5
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                5
+              ]
+            ]
+          ],
+          "width": 17
+        },
+        "layout_sha256": "841327583e759c12572d73e5a74ea6e11ba84876dbae3ff7656c14c57033ae8c",
+        "operations": 112,
+        "supply": {
+          "cooldown": 5,
+          "initial": "one ready state per terminal"
+        }
+      },
+      "input": "inputs/qaoa-10.qpy",
+      "layout": "spaced",
+      "pair_id": "qaoa-10-spaced-limited",
+      "ports": 3,
+      "shape": [
+        5,
+        2
+      ],
+      "side": "top",
+      "size": "medium"
+    }
+  ],
+  "environment": {
+    "code_sha256": "51f5fb2cc5c13b6569daed238464476ecaab444b89206d454a7f0a22f948196a",
+    "harvest_commit": "05b260e08f0199a8159219f9678ebd8fb0d55a39",
+    "lock_sha256": "dfae33c33aa97d78526c93acb146d6c6d1862698a92d107fbcba0b327df136df",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "packages": {
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "Pygments": "2.21.0",
+      "antlr4-python3-runtime": "4.13.2",
+      "bqskit": "1.2.1",
+      "bqskit-ft": "0.2.0",
+      "bqskitrs": "0.4.1",
+      "cffi": "2.1.1",
+      "clarabel": "0.11.1",
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cvxpy": "1.9.4",
+      "cycler": "0.12.1",
+      "dill": "0.4.1",
+      "fonttools": "4.69.1",
+      "highspy": "1.16.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "lark": "1.3.1",
+      "llvmlite": "0.50.0",
+      "matplotlib": "3.11.2",
+      "mpmath": "1.4.1",
+      "mqt-bench": "2.3.0",
+      "mqt-core": "4.2.1",
+      "nanobind-backend": "1.0.0",
+      "narwhals": "2.31.0",
+      "networkx": "3.7",
+      "numba": "0.68.1",
+      "numpy": "2.5.5",
+      "openqasm3": "1.0.2",
+      "osqp": "1.1.3",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "pluggy": "1.7.0",
+      "pycparser": "3.12",
+      "pygridsynth": "2.0.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "qdldl": "0.1.9.post1",
+      "qiskit": "2.3.1",
+      "qiskit-qasm3-import": "0.6.0",
+      "rustworkx": "0.18.1",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "scs": "3.3.2",
+      "seaborn": "0.13.2",
+      "setuptools": "84.2.1",
+      "sparsediffpy": "0.10.0",
+      "stevedore": "5.10.0",
+      "threadpoolctl": "3.8.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "python": "3.12.13",
+    "pythonhashseed": "0"
+  },
+  "frozen_utc": "2026-12-11T10:50:40+00:00",
+  "manifest_id": "69937c43cffff1ccdfe9c1d933e0c0333b202dfe422a22dc9000e24c68cc2366",
+  "packer": {
+    "alpha": 2.0,
+    "beta": 1.5,
+    "capacity": 1,
+    "greedy_order": "min_size",
+    "max_iters": 4,
+    "prune_cycles": true,
+    "seed": null,
+    "stagnation_limit": 2
+  },
+  "pcb": {
+    "fix_clifford": false
+  },
+  "schema_version": 1,
+  "seeds": {
+    "benchmark_parameters": "MQT Bench parameter RNG seed 10; replay uses serialized QPY",
+    "hash": 0,
+    "qaoa_graph": 10,
+    "router": null,
+    "transpiler": 17
+  },
+  "stage": "E3",
+  "timeout_seconds": 20,
+  "timing_repetitions": 3,
+  "timing_scope": "QPY load, PCB conversion, DAG/layout/factory preparation and Harvest scheduling",
+  "workers": 1
+}

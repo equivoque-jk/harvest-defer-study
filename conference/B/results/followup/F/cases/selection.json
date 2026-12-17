@@ -1,0 +1,1050 @@
+{
+ "analysis_sha256": "ee041edba5930f75d9eda87a2a4b6724d1f0db0802ebc691e57b6d42bc66b78a",
+ "fixed": {
+  "fixed_D": "harvest_random-32-s203213-spaced-F1-2f8a55cce2c3",
+  "fixed_E3_F2": "E3-c3_0004-bd5e8b4d71949e",
+  "observer": "qaoa-32-s103200-compact-F1-080727c24e91"
+ },
+ "index_source_sha256": "da9ebb7f1eb87204a55c6faa2640835498a01af8dc2afe2b1205e92d8cec240f",
+ "new_F1": [
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203220-compact-F1-742f153b4486",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203220-spaced-F1-7b916142a94e",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203221-compact-F1-0678e7d9c9ac",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203221-spaced-F1-8d221ab21d93",
+   "repeat_fired": 3
+  },
+  {
+   "G_R": 2,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203222-compact-F1-77c31fe31985",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203222-spaced-F1-f7967b72a241",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203223-compact-F1-1b8cee359311",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203223-spaced-F1-16eb0d5db0c5",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203224-compact-F1-d8fdd1db9f4a",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203224-spaced-F1-b25694a89871",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203225-compact-F1-fbe1b4e7b5d8",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203225-spaced-F1-e59a429f453a",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203226-compact-F1-a32e68c97fd0",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203226-spaced-F1-a676d3f95e81",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203227-compact-F1-e655b0c33d81",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203227-spaced-F1-8c65523a678e",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203228-compact-F1-8eaeafc43536",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203228-spaced-F1-fca7c5abf824",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 3,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203229-compact-F1-15cddb31b50b",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203229-spaced-F1-0174994bd776",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203230-compact-F1-8b6994be6c37",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203230-spaced-F1-439ff3511869",
+   "repeat_fired": 3
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203231-compact-F1-b8787d0fad7c",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203231-spaced-F1-a3ad1d44c7f7",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203232-compact-F1-de6d94495a64",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203232-spaced-F1-d298e46cc362",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203233-compact-F1-38a54806f89f",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203233-spaced-F1-7f704e57c16e",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203234-compact-F1-ac1894b88309",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203234-spaced-F1-e9bf3fc1abc3",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203235-compact-F1-095aa751e710",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203235-spaced-F1-9cc6aea82aad",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 3,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203236-compact-F1-9e1e27904e8c",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203236-spaced-F1-8817a677a1d7",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203237-compact-F1-0f1562f5df83",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203237-spaced-F1-525357eb43a5",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203238-compact-F1-4ec05206879d",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203238-spaced-F1-4b3c2ac4625a",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203239-compact-F1-ee25452a8bf9",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203239-spaced-F1-1988297a91f1",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204020-compact-F1-3c2878e09e3b",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204020-spaced-F1-8613b3427db9",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204021-compact-F1-47db658803df",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 2,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204021-spaced-F1-61f39da14d72",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 2,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204022-compact-F1-a269a19156c1",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204022-spaced-F1-1286003da1a0",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 2,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204023-compact-F1-acfc0feeb298",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204023-spaced-F1-fda1fd48af58",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 2,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204024-compact-F1-bf3252e82516",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204024-spaced-F1-7fb5705d2847",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204025-compact-F1-f25d9702a698",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 5,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204025-spaced-F1-89a9eb92167b",
+   "repeat_fired": 4
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204026-compact-F1-f5b18a332803",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204026-spaced-F1-6b310cd6f812",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204027-compact-F1-bfbad3ca021c",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204027-spaced-F1-0f7dc5926df8",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204028-compact-F1-a53e2d5898da",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204028-spaced-F1-71faf7fce5ff",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 2,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204029-compact-F1-43df59bf9c66",
+   "repeat_fired": 3
+  },
+  {
+   "G_R": 3,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204029-spaced-F1-2012793ddd82",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204030-compact-F1-22321e6f47c5",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204030-spaced-F1-eab5293561c5",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204031-compact-F1-07804886b99a",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": -1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204031-spaced-F1-fb4fbbbfbca3",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204032-compact-F1-015cc5da800b",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204032-spaced-F1-220850e93a04",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204033-compact-F1-c99a13313924",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204033-spaced-F1-0dd21d4dde07",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 6,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204034-compact-F1-4aea5a769557",
+   "repeat_fired": 3
+  },
+  {
+   "G_R": 6,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204034-spaced-F1-73c44bdee24d",
+   "repeat_fired": 3
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204035-compact-F1-56ae5fa5764b",
+   "repeat_fired": 3
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204035-spaced-F1-6c61df0d6ff2",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204036-compact-F1-456c34b103bd",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204036-spaced-F1-6e9e7713c784",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 5,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204037-compact-F1-311fcf28be8e",
+   "repeat_fired": 4
+  },
+  {
+   "G_R": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204037-spaced-F1-bbd325fbd7d7",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204038-compact-F1-fbab7ef556fa",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204038-spaced-F1-3e3a1f60b934",
+   "repeat_fired": 0
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204039-compact-F1-2aab7fb8bc75",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 0,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204039-spaced-F1-bde6afacee59",
+   "repeat_fired": 1
+  },
+  {
+   "G_R": 4,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103220-compact-F1-19071ddd0a64",
+   "repeat_fired": 9
+  },
+  {
+   "G_R": 7,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103220-spaced-F1-271b4eff5a61",
+   "repeat_fired": 8
+  },
+  {
+   "G_R": 2,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103221-compact-F1-e0bada6774a8",
+   "repeat_fired": 7
+  },
+  {
+   "G_R": 8,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103221-spaced-F1-dcd364a8ed51",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 5,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103222-compact-F1-594fb780c436",
+   "repeat_fired": 16
+  },
+  {
+   "G_R": 3,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103222-spaced-F1-19e5a4163ced",
+   "repeat_fired": 6
+  },
+  {
+   "G_R": 4,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103223-compact-F1-c6bb574fd356",
+   "repeat_fired": 7
+  },
+  {
+   "G_R": 16,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103223-spaced-F1-4d26eecf0741",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 18,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103224-compact-F1-fdd23d93fa8a",
+   "repeat_fired": 11
+  },
+  {
+   "G_R": 8,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103224-spaced-F1-ba8723b7c4d1",
+   "repeat_fired": 7
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103225-compact-F1-84c1781b9a22",
+   "repeat_fired": 15
+  },
+  {
+   "G_R": 5,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103225-spaced-F1-7d96238eda11",
+   "repeat_fired": 19
+  },
+  {
+   "G_R": 4,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103226-compact-F1-44587700d0c5",
+   "repeat_fired": 10
+  },
+  {
+   "G_R": 8,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103226-spaced-F1-5753624f0d6b",
+   "repeat_fired": 6
+  },
+  {
+   "G_R": 10,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103227-compact-F1-ded53030430e",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103227-spaced-F1-3f897e490309",
+   "repeat_fired": 17
+  },
+  {
+   "G_R": -1,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103228-compact-F1-b3c18cfb817a",
+   "repeat_fired": 6
+  },
+  {
+   "G_R": 19,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103228-spaced-F1-af8532db42f8",
+   "repeat_fired": 9
+  },
+  {
+   "G_R": 9,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103229-compact-F1-58f3a6f6649b",
+   "repeat_fired": 11
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103229-spaced-F1-bf7857bad12d",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 13,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103230-compact-F1-79a0b144feec",
+   "repeat_fired": 8
+  },
+  {
+   "G_R": 1,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103230-spaced-F1-b70ae615d740",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 9,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103231-compact-F1-45ef0b6d2f8b",
+   "repeat_fired": 10
+  },
+  {
+   "G_R": 11,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103231-spaced-F1-6a254cee5b14",
+   "repeat_fired": 9
+  },
+  {
+   "G_R": 15,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103232-compact-F1-bd7e69b57d6a",
+   "repeat_fired": 8
+  },
+  {
+   "G_R": 9,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103232-spaced-F1-8286d480765c",
+   "repeat_fired": 11
+  },
+  {
+   "G_R": 2,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103233-compact-F1-793b1f829f4d",
+   "repeat_fired": 6
+  },
+  {
+   "G_R": 6,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103233-spaced-F1-b7a3a33e84d5",
+   "repeat_fired": 9
+  },
+  {
+   "G_R": 16,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103234-compact-F1-cf6806defff5",
+   "repeat_fired": 16
+  },
+  {
+   "G_R": 6,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103234-spaced-F1-2ceca4c35a12",
+   "repeat_fired": 10
+  },
+  {
+   "G_R": 3,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103235-compact-F1-eb6b21acc49a",
+   "repeat_fired": 8
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103235-spaced-F1-d17e55ba51d1",
+   "repeat_fired": 10
+  },
+  {
+   "G_R": 4,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103236-compact-F1-c1b881fd0616",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 11,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103236-spaced-F1-1a8997723aae",
+   "repeat_fired": 11
+  },
+  {
+   "G_R": 7,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103237-compact-F1-134b2d9f6324",
+   "repeat_fired": 8
+  },
+  {
+   "G_R": 17,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103237-spaced-F1-4b415b06fcc1",
+   "repeat_fired": 15
+  },
+  {
+   "G_R": 8,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103238-compact-F1-bcdc9a127a2f",
+   "repeat_fired": 8
+  },
+  {
+   "G_R": -3,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103238-spaced-F1-2d73e7653063",
+   "repeat_fired": 2
+  },
+  {
+   "G_R": 10,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103239-compact-F1-70848a214d51",
+   "repeat_fired": 14
+  },
+  {
+   "G_R": 5,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-32-s103239-spaced-F1-22d4e5f2eb36",
+   "repeat_fired": 14
+  },
+  {
+   "G_R": -4,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104020-compact-F1-fc5b6bfd83bc",
+   "repeat_fired": 20
+  },
+  {
+   "G_R": 12,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104020-spaced-F1-2adc27e7631a",
+   "repeat_fired": 29
+  },
+  {
+   "G_R": 12,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104021-compact-F1-dcbfee448a85",
+   "repeat_fired": 19
+  },
+  {
+   "G_R": 15,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104021-spaced-F1-d6494067d316",
+   "repeat_fired": 10
+  },
+  {
+   "G_R": 17,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104022-compact-F1-6066b3579e5b",
+   "repeat_fired": 9
+  },
+  {
+   "G_R": 16,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104022-spaced-F1-9f080e40e55a",
+   "repeat_fired": 15
+  },
+  {
+   "G_R": 4,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104023-compact-F1-7cd08c0d3e07",
+   "repeat_fired": 19
+  },
+  {
+   "G_R": 24,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104023-spaced-F1-9c018983456e",
+   "repeat_fired": 30
+  },
+  {
+   "G_R": 20,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104024-compact-F1-4e0480cd24d4",
+   "repeat_fired": 21
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104024-spaced-F1-76044f323bd4",
+   "repeat_fired": 13
+  },
+  {
+   "G_R": 24,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104025-compact-F1-58d39dff175c",
+   "repeat_fired": 15
+  },
+  {
+   "G_R": 26,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104025-spaced-F1-1736ecf7d5e7",
+   "repeat_fired": 22
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104026-compact-F1-202a8d95db4f",
+   "repeat_fired": 17
+  },
+  {
+   "G_R": 12,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104026-spaced-F1-5cf9a31bc161",
+   "repeat_fired": 21
+  },
+  {
+   "G_R": 15,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104027-compact-F1-b674823cc335",
+   "repeat_fired": 17
+  },
+  {
+   "G_R": 3,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104027-spaced-F1-d931ffaeb386",
+   "repeat_fired": 11
+  },
+  {
+   "G_R": 11,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104028-compact-F1-b5003a21864e",
+   "repeat_fired": 18
+  },
+  {
+   "G_R": 9,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104028-spaced-F1-2649277edd85",
+   "repeat_fired": 21
+  },
+  {
+   "G_R": 22,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104029-compact-F1-6563ac9a1e36",
+   "repeat_fired": 15
+  },
+  {
+   "G_R": 6,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104029-spaced-F1-860ab2cf648e",
+   "repeat_fired": 12
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104030-compact-F1-4f50c2e9a929",
+   "repeat_fired": 11
+  },
+  {
+   "G_R": 17,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104030-spaced-F1-e21bb628ae89",
+   "repeat_fired": 14
+  },
+  {
+   "G_R": 11,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104031-compact-F1-59b413d57a89",
+   "repeat_fired": 29
+  },
+  {
+   "G_R": 20,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104031-spaced-F1-1ee8f40046ad",
+   "repeat_fired": 20
+  },
+  {
+   "G_R": 16,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104032-compact-F1-23022a6c7746",
+   "repeat_fired": 13
+  },
+  {
+   "G_R": 13,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104032-spaced-F1-005b791dce72",
+   "repeat_fired": 20
+  },
+  {
+   "G_R": 29,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+   "repeat_fired": 24
+  },
+  {
+   "G_R": 0,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104033-spaced-F1-29d2ab854c22",
+   "repeat_fired": 20
+  },
+  {
+   "G_R": 16,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104034-compact-F1-af71157568bd",
+   "repeat_fired": 24
+  },
+  {
+   "G_R": 12,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104034-spaced-F1-3368382dda7c",
+   "repeat_fired": 24
+  },
+  {
+   "G_R": 3,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104035-compact-F1-09ada9fcca2c",
+   "repeat_fired": 13
+  },
+  {
+   "G_R": 11,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104035-spaced-F1-5312073768e3",
+   "repeat_fired": 18
+  },
+  {
+   "G_R": 14,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104036-compact-F1-c0fbab4d4d5b",
+   "repeat_fired": 14
+  },
+  {
+   "G_R": 15,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104036-spaced-F1-a1d3534daf91",
+   "repeat_fired": 22
+  },
+  {
+   "G_R": 15,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104037-compact-F1-a4151763921d",
+   "repeat_fired": 10
+  },
+  {
+   "G_R": 28,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104037-spaced-F1-7d01ca722341",
+   "repeat_fired": 24
+  },
+  {
+   "G_R": 8,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104038-compact-F1-bc65553fcb38",
+   "repeat_fired": 24
+  },
+  {
+   "G_R": 6,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104038-spaced-F1-fc4ab1fac408",
+   "repeat_fired": 21
+  },
+  {
+   "G_R": 6,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104039-compact-F1-fb744516ed7b",
+   "repeat_fired": 21
+  },
+  {
+   "G_R": 16,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104039-spaced-F1-c0be63b56611",
+   "repeat_fired": 16
+  }
+ ],
+ "observed_examples": 9,
+ "plan_sha256": "721b40aa8588bcc2a87957b2553483d5c1e401329aecbc6c3ad370ae4857ea3d",
+ "planned_examples": 9,
+ "rules": [
+  "Use strictly positive or negative G_R. Tied time requires a real repeat-policy activation.",
+  "Rank by descending absolute G_R within type, then ascending pair_id.",
+  "All event steps are zero based. The cumulative lead is an operation count, not a time saving."
+ ],
+ "selection": [
+  {
+   "case": "fixed_D",
+   "pair_id": "harvest_random-32-s203213-spaced-F1-2f8a55cce2c3",
+   "selector": "fixed"
+  },
+  {
+   "case": "fixed_E3_F2",
+   "pair_id": "E3-c3_0004-bd5e8b4d71949e",
+   "selector": "fixed"
+  },
+  {
+   "case": "observer",
+   "pair_id": "qaoa-32-s103200-compact-F1-080727c24e91",
+   "selector": "fixed"
+  },
+  {
+   "case": "qaoa_gain",
+   "eligible": 76,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104033-compact-F1-fcc2f592e90a",
+   "selected_gap": 29,
+   "selector": "gain",
+   "tied_at_selected_gap": 1
+  },
+  {
+   "case": "qaoa_loss",
+   "eligible": 3,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104020-compact-F1-fc5b6bfd83bc",
+   "selected_gap": -4,
+   "selector": "loss",
+   "tied_at_selected_gap": 1
+  },
+  {
+   "case": "qaoa_tie",
+   "eligible": 1,
+   "family": "qaoa",
+   "pair_id": "F-new-qaoa-40-s104033-spaced-F1-29d2ab854c22",
+   "selected_gap": 0,
+   "selector": "tie",
+   "tied_at_selected_gap": 1
+  },
+  {
+   "case": "harvest_random_gain",
+   "eligible": 34,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204034-compact-F1-4aea5a769557",
+   "selected_gap": 6,
+   "selector": "gain",
+   "tied_at_selected_gap": 2
+  },
+  {
+   "case": "harvest_random_loss",
+   "eligible": 1,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-40-s204031-spaced-F1-fb4fbbbfbca3",
+   "selected_gap": -1,
+   "selector": "loss",
+   "tied_at_selected_gap": 1
+  },
+  {
+   "case": "harvest_random_tie",
+   "eligible": 12,
+   "family": "harvest_random",
+   "pair_id": "F-new-harvest_random-32-s203224-spaced-F1-b25694a89871",
+   "selected_gap": 0,
+   "selector": "tie",
+   "tied_at_selected_gap": 12
+  }
+ ]
+}

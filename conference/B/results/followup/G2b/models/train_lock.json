@@ -1,0 +1,16 @@
+{
+ "feature_sha256": "928e669e90c52617cdcefd34d4b4fd3baad4c1ebcff38fa332f488570c6d6ce9",
+ "labels_sha256": "2a3b39dda529c9378925299c8376cfe0a99d4447f611548ccf82246fa8d78d36",
+ "lock_id": "bffdc803bbfad47726710225dd5fbd8d6e4b171e25d56492e58b8414deaa26b4",
+ "model_sha256": "010e799405f06ec755c455eaed2fd010242e287545692b093967a8fdec37db92",
+ "predictions_sha256": "dd357f029d35a64d866a9678cb2350963c095a830d602c0e5ba1a468ba424549",
+ "reads": [
+  "results/followup/G2b/learning/D.csv",
+  "results/followup/G2b/learning/D_labels.csv",
+  "results/followup/G2b/models/D_predictions.csv",
+  "results/followup/G2b/models/fit.json",
+  "experiment_g2b/models_b.py"
+ ],
+ "source_sha256": "427f1734b8afa03f0ab24b1c675a5aa721c4aebfd9fa7561fc5b3c81505b98a5",
+ "utc": "2026-12-16T23:29:44.758385+00:00"
+}

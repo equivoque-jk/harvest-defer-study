@@ -1,0 +1,37 @@
+--- experiment_d/runtime/harvest/layout/engine.py
++++ experiment_e/runtime/harvest/layout/engine.py
+@@ -838,7 +838,7 @@
+                                                    #   | "max_iters"
+                 }
+         """
+-        from policy_d import normalize, score_for
++        from policy_e import normalize, score_for
+         defer_policy = normalize(defer_policy)
+         if operation_ids is not None and len(operation_ids) != len(terminal_sets):
+             raise ValueError("Each Harvest terminal set must have one operation ID")
+@@ -1046,7 +1046,13 @@
+ 
+                 congestion_key = (conflict_count, len(rnodes))
+                 level = criticalities[operation_ids[i]] if "K" in defer_policy else None
+-                score = score_for(defer_policy, level, conflict_count, len(rnodes))
++                if defer_policy == "N":
++                    peers = sum(1 for j, ts in indexed_sets
++                                if j != i and j not in dropped and routes[j] and routes[j].get("success", False)
++                                and not rnodes.isdisjoint(_routing_nodes_used(routes[j]["sol_nodes"], ts)))
++                    score = (peers,)
++                else:
++                    score = score_for(defer_policy, level, conflict_count, len(rnodes))
+                 if best_score is None or score > best_score:
+                     best_score = score
+                     best_i = i
+--- experiment_d/runtime/harvest/routing/scheduler.py
++++ experiment_e/runtime/harvest/routing/scheduler.py
+@@ -813,7 +813,7 @@
+     idle_streak = 0
+     all_op_nodes = list(dag.op_nodes())
+     factory = processor.magic_source
+-    from policy_d import normalize
++    from policy_e import normalize
+     defer_policy = normalize(defer_policy)
+     ids = criticalities = None
+     if "K" in defer_policy or observer is not None:

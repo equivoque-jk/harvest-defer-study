@@ -1,0 +1,97 @@
+pair_id,family,width,layout,supply,stage,depth,outcome,gap,first_drop_step,first_exec_step,first_resource_step,first_resource_same_step,first_candidate_count,first_removed_candidates,congestion_first_source_id,congestion_first_is_zero,congestion_first_level,criticality_first_source_id,criticality_first_is_zero,criticality_first_level,first_same_port,different_completion_times_kept,congestion_zero_commits,congestion_zero_only_steps,congestion_mixed_steps,congestion_zero_defers,congestion_total_defers,congestion_committed_at_first_drop,congestion_committed_at_first_exec_difference,congestion_most_deferred_source,congestion_most_deferred_count,congestion_most_deferred_agreement,congestion_most_deferred_level_tie,criticality_zero_commits,criticality_zero_only_steps,criticality_mixed_steps,criticality_zero_defers,criticality_total_defers,criticality_committed_at_first_drop,criticality_committed_at_first_exec_difference,criticality_most_deferred_source,criticality_most_deferred_count,criticality_most_deferred_agreement,criticality_most_deferred_level_tie
+vqe_su2-12-compact-unlimited,vqe_su2,12,compact,U,a0,122,improved,5,1,1,1,81,12,9,17,True,121,26,False,120,True,132,48,35,8,76,110,"[1, 13, 38]","[1, 13, 38]",21,17,4,3,48,28,14,33,176,"[1, 13, 41]","[1, 13, 41]",19,6,5,3
+vqe_su2-12-compact-unlimited,vqe_su2,12,compact,U,a1,93,equal,0,1,1,1,77,12,0,18,False,93,2,False,92,False,47,0,0,0,0,76,"[2, 27, 39]","[2, 27, 39]",34,15,5,5,0,0,0,0,121,"[6, 14, 42]","[6, 14, 42]",15,5,2,1
+vqe_su2-12-compact-limited,vqe_su2,12,compact,F5,a0,122,equal,0,,,,,,,,,,,,,,0,48,39,3,0,1,,,24,1,1,0,48,39,3,0,1,,,24,1,1,0
+vqe_su2-12-compact-limited,vqe_su2,12,compact,F5,a1,93,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+vqe_su2-12-spaced-unlimited,vqe_su2,12,spaced,U,a0,122,improved,2,1,1,1,94,12,9,17,True,121,26,False,120,True,131,48,34,8,84,114,"[1, 13, 38]","[1, 13, 38]",21,17,2,1,48,31,9,36,178,"[1, 13, 41]","[1, 13, 41]",22,6,6,5
+vqe_su2-12-spaced-unlimited,vqe_su2,12,spaced,U,a1,93,improved,1,1,1,1,,12,0,18,False,93,27,False,92,True,83,0,0,0,0,79,"[2, 27, 39]","[2, 27, 39]",22,15,5,5,0,0,0,0,120,"[6, 14, 42]","[6, 14, 42]",15,5,1,1
+vqe_su2-12-spaced-limited,vqe_su2,12,spaced,F5,a0,122,equal,0,40,40,40,65,2,1,29,True,121,24,False,118,False,11,48,37,7,1,1,"[24, 25]","[24, 25]",29,1,0,0,48,39,3,0,1,"[25, 29]","[25, 29]",24,1,0,0
+vqe_su2-12-spaced-limited,vqe_su2,12,spaced,F5,a1,93,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+qnn-12-compact-unlimited,qnn,12,compact,U,a0,41,equal,0,1,1,1,23,12,0,26,False,40,32,False,39,True,42,24,15,5,0,107,"[1, 32, 47]","[1, 32, 47]",21,25,5,5,24,13,9,44,191,"[1, 16, 51]","[1, 16, 51]",22,6,5,3
+qnn-12-compact-unlimited,qnn,12,compact,U,a1,28,equal,0,1,1,1,,12,0,26,False,28,1,False,27,False,44,0,0,0,0,84,"[1, 32, 47]","[1, 32, 47]",21,20,5,5,0,0,0,0,152,"[11, 16, 51]","[11, 16, 51]",30,7,5,5
+qnn-12-compact-limited,qnn,12,compact,F5,a0,41,equal,0,50,50,50,65,2,0,36,False,40,30,False,36,False,6,24,16,5,0,1,"[30, 31]","[30, 31]",36,1,0,0,24,16,5,0,1,"[31, 36]","[31, 36]",30,1,0,0
+qnn-12-compact-limited,qnn,12,compact,F5,a1,28,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+qnn-12-spaced-unlimited,qnn,12,spaced,U,a0,41,equal,0,1,1,1,17,12,0,21,False,40,32,False,39,True,41,24,15,5,0,107,"[1, 32, 47]","[1, 32, 47]",26,25,3,2,24,13,9,44,191,"[1, 16, 51]","[1, 16, 51]",22,6,5,3
+qnn-12-spaced-unlimited,qnn,12,spaced,U,a1,28,equal,0,1,1,1,,12,0,21,False,28,32,False,27,True,42,0,0,0,0,84,"[1, 32, 47]","[1, 32, 47]",26,20,5,5,0,0,0,0,147,"[6, 16, 51]","[6, 16, 51]",22,6,5,3
+qnn-12-spaced-limited,qnn,12,spaced,F5,a0,41,equal,0,50,50,50,65,2,0,36,False,40,30,False,36,False,6,24,16,5,0,1,"[30, 31]","[30, 31]",36,1,0,0,24,16,5,0,1,"[31, 36]","[31, 36]",30,1,0,0
+qnn-12-spaced-limited,qnn,12,spaced,F5,a1,28,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+vqe_su2-16-compact-unlimited,vqe_su2,16,compact,U,a0,162,worse,-1,1,1,1,110,16,13,45,True,161,34,False,160,True,178,64,47,11,155,192,"[1, 17, 50]","[1, 17, 50]",29,25,4,3,64,42,13,65,349,"[1, 17, 53]","[1, 17, 53]",16,11,0,0
+vqe_su2-16-compact-unlimited,vqe_su2,16,compact,U,a1,123,worse,-2,1,1,1,106,16,0,46,False,123,2,False,122,False,132,0,0,0,0,134,"[2, 35, 51]","[2, 35, 51]",46,21,7,7,0,0,0,0,234,"[6, 18, 54]","[6, 18, 54]",16,8,0,0
+vqe_su2-16-compact-limited,vqe_su2,16,compact,F5,a0,162,equal,0,80,80,80,,2,1,53,True,161,48,False,158,False,11,64,49,9,1,1,"[48, 49]","[48, 49]",53,1,0,0,64,51,5,0,1,"[49, 53]","[49, 53]",48,1,0,0
+vqe_su2-16-compact-limited,vqe_su2,16,compact,F5,a1,123,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+vqe_su2-16-spaced-unlimited,vqe_su2,16,spaced,U,a0,162,worse,-2,1,1,1,142,16,13,29,True,161,34,False,160,True,176,64,44,15,163,192,"[1, 17, 50]","[1, 17, 50]",29,25,3,2,64,42,13,64,333,"[1, 17, 53]","[1, 17, 53]",43,10,7,5
+vqe_su2-16-spaced-unlimited,vqe_su2,16,spaced,U,a1,123,worse,-4,1,1,1,13,16,0,38,False,123,2,False,122,False,125,0,0,0,0,133,"[2, 35, 51]","[2, 35, 51]",30,21,7,7,0,0,0,0,229,"[6, 18, 54]","[6, 18, 54]",28,8,5,5
+vqe_su2-16-spaced-limited,vqe_su2,16,spaced,F5,a0,162,equal,0,,,,,,,,,,,,,,0,64,51,9,1,1,,,13,1,1,1,64,51,9,1,1,,,13,1,1,1
+vqe_su2-16-spaced-limited,vqe_su2,16,spaced,F5,a1,123,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+qnn-16-compact-unlimited,qnn,16,compact,U,a0,53,equal,0,1,1,1,,16,0,36,False,52,42,False,51,True,59,32,20,7,0,203,"[1, 42, 62]","[1, 42, 62]",31,35,6,5,32,19,10,83,379,"[1, 21, 66]","[1, 21, 66]",80,13,0,0
+qnn-16-compact-unlimited,qnn,16,compact,U,a1,36,equal,0,1,1,1,,16,0,36,False,36,1,False,35,False,57,0,0,0,0,160,"[1, 42, 62]","[1, 42, 62]",31,28,7,7,0,0,0,0,304,"[6, 21, 66]","[6, 21, 66]",20,11,0,0
+qnn-16-compact-limited,qnn,16,compact,F5,a0,53,equal,0,100,100,100,115,2,0,66,False,52,60,False,48,False,6,32,19,8,0,1,"[60, 61]","[60, 61]",66,1,0,0,32,19,8,0,1,"[61, 66]","[61, 66]",60,1,0,0
+qnn-16-compact-limited,qnn,16,compact,F5,a1,36,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+qnn-16-spaced-unlimited,qnn,16,spaced,U,a0,53,equal,0,1,1,1,,16,0,16,False,52,22,False,51,False,56,32,20,7,0,203,"[1, 22, 62]","[1, 22, 62]",36,35,4,3,32,18,11,83,363,"[1, 41, 66]","[1, 41, 66]",22,8,1,1
+qnn-16-spaced-unlimited,qnn,16,spaced,U,a1,36,equal,0,1,1,1,22,16,0,16,False,36,22,False,35,False,54,0,0,0,0,160,"[1, 22, 62]","[1, 22, 62]",36,28,7,7,0,0,0,0,281,"[11, 41, 66]","[11, 41, 66]",22,8,1,1
+qnn-16-spaced-limited,qnn,16,spaced,F5,a0,53,equal,0,100,100,100,115,2,0,66,False,52,60,False,48,False,6,32,19,8,0,1,"[60, 61]","[60, 61]",66,1,0,0,32,19,8,0,1,"[61, 66]","[61, 66]",60,1,0,0
+qnn-16-spaced-limited,qnn,16,spaced,F5,a1,36,equal,0,,,,,,,,,,,,,,0,0,0,0,0,0,,,,,,,0,0,0,0,0,,,,,,
+vqe_su2-20-compact-unlimited,vqe_su2,20,compact,U,a0,202,worse,-2,1,1,1,143,20,17,57,True,201,50,False,200,True,235,80,59,14,231,309,"[1, 33, 66]","[1, 33, 66]",45,28,1,0,80,54,14,105,528,"[1, 33, 69]","[1, 33, 69]",80,15,0,0
+vqe_su2-20-compact-unlimited,vqe_su2,20,compact,U,a1,153,worse,-3,1,1,1,99,20,0,30,False,153,51,False,152,True,231,0,0,0,0,224,"[2, 51, 67]","[2, 51, 67]",30,27,7,7,0,0,0,0,372,"[6, 34, 70]","[6, 34, 70]",80,12,0,0
+vqe_su2-20-compact-limited,vqe_su2,20,compact,F5,a0,202,equal,0,80,80,80,105,2,1,53,True,201,48,False,198,False,11,80,61,13,1,1,"[48, 49]","[48, 49]",53,1,0,0,80,63,9,0,1,"[49, 53]","[49, 53]",48,1,0,0
+vqe_su2-20-compact-limited,vqe_su2,20,compact,F5,a1,153,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,70,1,1,1,0,0,0,0,1,,,70,1,1,1
+vqe_su2-20-spaced-unlimited,vqe_su2,20,spaced,U,a0,202,worse,-3,1,1,1,141,20,17,9,True,201,34,False,200,False,233,80,56,19,235,304,"[1, 49, 66]","[1, 49, 66]",61,28,1,0,80,53,15,105,511,"[1, 49, 69]","[1, 49, 69]",62,13,11,10
+vqe_su2-20-spaced-unlimited,vqe_su2,20,spaced,U,a1,153,worse,-3,1,1,1,103,20,0,46,False,153,35,False,152,True,230,0,0,0,0,216,"[2, 35, 67]","[2, 35, 67]",30,27,10,10,0,0,0,0,347,"[6, 18, 70]","[6, 18, 70]",16,11,0,0
+vqe_su2-20-spaced-limited,vqe_su2,20,spaced,F5,a0,202,equal,0,80,80,80,105,2,1,53,True,201,48,False,198,False,11,80,61,13,1,1,"[48, 49]","[48, 49]",53,1,0,0,80,63,9,0,1,"[49, 53]","[49, 53]",48,1,0,0
+vqe_su2-20-spaced-limited,vqe_su2,20,spaced,F5,a1,153,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,70,1,1,1,0,0,0,0,1,,,70,1,1,1
+qnn-20-compact-unlimited,qnn,20,compact,U,a0,65,improved,4,1,1,1,,20,0,51,False,64,62,False,63,True,116,40,25,11,8,356,"[1, 62, 82]","[1, 62, 82]",36,45,5,4,40,22,14,134,645,"[1, 41, 86]","[1, 41, 86]",100,19,0,0
+qnn-20-compact-unlimited,qnn,20,compact,U,a1,44,improved,1,1,1,1,,20,0,51,False,44,62,False,43,True,114,0,0,0,0,283,"[1, 62, 82]","[1, 62, 82]",36,37,8,8,0,0,0,0,510,"[6, 41, 86]","[6, 41, 86]",100,17,0,0
+qnn-20-compact-limited,qnn,20,compact,F5,a0,65,equal,0,100,100,100,115,2,0,66,False,64,60,False,60,False,6,40,25,10,0,1,"[60, 61]","[60, 61]",66,1,0,0,40,25,10,0,1,"[61, 66]","[61, 66]",60,1,0,0
+qnn-20-compact-limited,qnn,20,compact,F5,a1,44,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,86,1,1,1,0,0,0,0,1,,,86,1,1,1
+qnn-20-spaced-unlimited,qnn,20,spaced,U,a0,65,improved,3,1,1,1,,20,0,51,False,64,42,False,63,True,112,40,24,11,1,346,"[1, 42, 82]","[1, 42, 82]",36,46,6,5,40,23,13,132,605,"[1, 61, 86]","[1, 61, 86]",18,14,6,3
+qnn-20-spaced-unlimited,qnn,20,spaced,U,a1,44,improved,2,1,1,1,,20,0,51,False,44,42,False,43,True,112,0,0,0,0,281,"[1, 42, 82]","[1, 42, 82]",36,38,8,8,0,0,0,0,475,"[11, 61, 86]","[11, 61, 86]",39,18,12,8
+qnn-20-spaced-limited,qnn,20,spaced,F5,a0,65,equal,0,100,100,100,115,2,0,66,False,64,60,False,60,False,6,40,25,10,0,1,"[60, 61]","[60, 61]",66,1,0,0,40,25,10,0,1,"[61, 66]","[61, 66]",60,1,0,0
+qnn-20-spaced-limited,qnn,20,spaced,F5,a1,44,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,86,1,1,1,0,0,0,0,1,,,86,1,1,1
+vqe_su2-24-compact-unlimited,vqe_su2,24,compact,U,a0,242,worse,-3,1,1,1,158,24,21,77,True,241,50,False,240,True,275,96,69,20,378,459,"[1, 33, 82]","[1, 33, 82]",77,44,4,3,96,64,19,147,818,"[1, 33, 85]","[1, 33, 85]",96,16,0,0
+vqe_su2-24-compact-unlimited,vqe_su2,24,compact,U,a1,183,worse,-4,1,1,1,158,24,0,62,False,183,2,False,182,False,202,0,0,0,0,325,"[2, 51, 83]","[2, 51, 83]",46,33,10,10,0,0,0,0,553,"[18, 34, 86]","[18, 34, 86]",43,13,10,8
+vqe_su2-24-compact-limited,vqe_su2,24,compact,F5,a0,242,equal,0,,,,,,,,,,,,,,0,96,75,17,1,1,,,13,1,1,1,96,75,17,1,1,,,13,1,1,1
+vqe_su2-24-compact-limited,vqe_su2,24,compact,F5,a1,183,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,70,1,1,1,0,0,0,0,1,,,70,1,1,1
+vqe_su2-24-spaced-unlimited,vqe_su2,24,spaced,U,a0,242,worse,-3,1,1,1,213,24,21,61,True,241,34,False,240,True,282,96,64,27,378,434,"[1, 49, 82]","[1, 49, 82]",77,41,3,2,96,64,19,147,761,"[1, 49, 85]","[1, 49, 85]",75,19,12,10
+vqe_su2-24-spaced-unlimited,vqe_su2,24,spaced,U,a1,183,worse,-4,1,1,1,154,24,0,38,False,183,2,False,182,False,200,0,0,0,0,304,"[2, 35, 83]","[2, 35, 83]",62,27,4,4,0,0,0,0,513,"[18, 50, 86]","[18, 50, 86]",80,15,13,11
+vqe_su2-24-spaced-limited,vqe_su2,24,spaced,F5,a0,242,equal,0,,,,,,,,,,,,,,0,96,75,17,1,1,,,13,1,1,1,96,75,17,1,1,,,13,1,1,1
+vqe_su2-24-spaced-limited,vqe_su2,24,spaced,F5,a1,183,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,70,1,1,1,0,0,0,0,1,,,70,1,1,1
+qnn-24-compact-unlimited,qnn,24,compact,U,a0,77,equal,0,1,1,1,,24,0,91,False,76,62,False,75,True,92,48,29,13,0,510,"[1, 62, 102]","[1, 62, 102]",56,55,5,4,48,25,20,207,952,"[1, 41, 106]","[1, 41, 106]",115,30,0,0
+qnn-24-compact-unlimited,qnn,24,compact,U,a1,52,equal,0,1,1,1,,24,0,91,False,52,1,False,51,False,92,0,0,0,0,403,"[1, 62, 102]","[1, 62, 102]",56,44,10,10,0,0,0,0,731,"[21, 41, 106]","[21, 41, 106]",120,21,0,0
+qnn-24-compact-limited,qnn,24,compact,F5,a0,77,equal,0,100,100,100,115,2,0,66,False,76,60,False,72,False,6,48,32,11,0,1,"[60, 61]","[60, 61]",66,1,0,0,48,32,11,0,1,"[61, 66]","[61, 66]",60,1,0,0
+qnn-24-compact-limited,qnn,24,compact,F5,a1,52,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,86,1,1,1,0,0,0,0,1,,,86,1,1,1
+qnn-24-spaced-unlimited,qnn,24,spaced,U,a0,77,improved,1,1,1,1,,24,0,51,False,76,42,False,75,True,138,48,28,16,1,490,"[1, 42, 102]","[1, 42, 102]",76,44,2,1,48,24,19,207,827,"[1, 61, 106]","[1, 61, 106]",100,18,13,11
+qnn-24-spaced-unlimited,qnn,24,spaced,U,a1,52,improved,1,1,1,1,,24,0,51,False,52,1,False,51,False,138,0,0,0,0,375,"[1, 42, 102]","[1, 42, 102]",76,34,3,3,0,0,0,0,636,"[21, 61, 106]","[21, 61, 106]",100,19,16,11
+qnn-24-spaced-limited,qnn,24,spaced,F5,a0,77,equal,0,,,,,,,,,,,,,,0,48,38,8,0,1,,,16,1,1,1,48,38,8,0,1,,,16,1,1,1
+qnn-24-spaced-limited,qnn,24,spaced,F5,a1,52,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,86,1,1,1,0,0,0,0,1,,,86,1,1,1
+vqe_su2-32-compact-unlimited,vqe_su2,32,compact,U,a0,322,worse,-7,1,1,1,206,32,29,61,True,321,66,False,320,True,371,128,95,25,641,788,"[1, 49, 114]","[1, 49, 114]",45,57,3,2,128,90,21,237,1445,"[1, 49, 117]","[1, 49, 117]",28,26,0,0
+vqe_su2-32-compact-unlimited,vqe_su2,32,compact,U,a1,243,worse,-6,1,1,1,210,32,0,62,False,243,2,False,242,False,275,0,0,0,0,561,"[2, 67, 115]","[2, 67, 115]",46,45,12,12,0,0,0,0,965,"[18, 50, 118]","[18, 50, 118]",48,19,16,15
+vqe_su2-32-compact-limited,vqe_su2,32,compact,F5,a0,322,equal,0,,,,,,,,,,,,,,0,128,99,25,1,1,,,13,1,1,1,128,99,25,1,1,,,13,1,1,1
+vqe_su2-32-compact-limited,vqe_su2,32,compact,F5,a1,243,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,34,1,1,1,0,0,0,0,1,,,34,1,1,1
+vqe_su2-32-spaced-unlimited,vqe_su2,32,spaced,U,a0,322,worse,-5,1,1,1,212,32,29,61,True,321,66,False,320,True,368,128,97,19,648,791,"[1, 49, 114]","[1, 49, 114]",45,57,2,1,128,90,21,237,1351,"[1, 49, 97]","[1, 49, 97]",265,19,0,0
+vqe_su2-32-spaced-unlimited,vqe_su2,32,spaced,U,a1,243,worse,-6,1,1,1,210,32,0,42,False,243,2,False,242,False,270,0,0,0,0,562,"[2, 67, 115]","[2, 67, 115]",46,45,13,13,0,0,0,0,941,"[18, 50, 118]","[18, 50, 118]",47,17,17,14
+vqe_su2-32-spaced-limited,vqe_su2,32,spaced,F5,a0,322,equal,0,,,,,,,,,,,,,,0,128,99,25,1,1,,,13,1,1,1,128,99,25,1,1,,,13,1,1,1
+vqe_su2-32-spaced-limited,vqe_su2,32,spaced,F5,a1,243,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,30,1,1,1,0,0,0,0,1,,,30,1,1,1
+qnn-32-compact-unlimited,qnn,32,compact,U,a0,101,equal,0,1,1,1,,32,0,51,False,100,82,False,99,True,121,64,40,18,0,897,"[1, 82, 142]","[1, 82, 142]",56,75,7,6,64,39,18,359,1687,"[1, 61, 146]","[1, 61, 146]",35,34,0,0
+qnn-32-compact-unlimited,qnn,32,compact,U,a1,68,equal,0,1,1,1,,32,0,51,False,68,1,False,67,False,122,0,0,0,0,711,"[1, 82, 142]","[1, 82, 142]",56,60,12,12,0,0,0,0,1262,"[21, 61, 146]","[21, 61, 146]",35,22,0,0
+qnn-32-compact-limited,qnn,32,compact,F5,a0,101,equal,0,,,,,,,,,,,,,,0,64,51,11,0,1,,,16,1,1,1,64,51,11,0,1,,,16,1,1,1
+qnn-32-compact-limited,qnn,32,compact,F5,a1,68,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,37,1,1,1,0,0,0,0,1,,,37,1,1,1
+qnn-32-spaced-unlimited,qnn,32,spaced,U,a0,101,equal,0,1,1,1,53,32,0,111,False,100,82,False,99,True,119,64,40,16,1,905,"[1, 82, 142]","[1, 82, 142]",56,75,8,7,64,38,19,359,1592,"[1, 61, 146]","[1, 61, 146]",53,19,19,13
+qnn-32-spaced-unlimited,qnn,32,spaced,U,a1,68,equal,0,1,1,1,,32,0,111,False,68,1,False,67,False,120,0,0,0,0,718,"[1, 82, 142]","[1, 82, 142]",56,60,12,12,0,0,0,0,1232,"[21, 61, 146]","[21, 61, 146]",97,21,16,14
+qnn-32-spaced-limited,qnn,32,spaced,F5,a0,101,equal,0,,,,,,,,,,,,,,0,64,51,11,0,1,,,16,1,1,1,64,51,11,0,1,,,16,1,1,1
+qnn-32-spaced-limited,qnn,32,spaced,F5,a1,68,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,36,1,1,1,0,0,0,0,1,,,36,1,1,1
+vqe_su2-40-compact-unlimited,vqe_su2,40,compact,U,a0,402,worse,-7,1,1,1,54,40,37,57,True,401,142,False,400,False,468,160,116,35,1046,1221,"[1, 61, 142]","[1, 61, 142]",57,73,4,3,160,114,25,368,2318,"[1, 61, 145]","[1, 61, 145]",40,35,2,2
+vqe_su2-40-compact-unlimited,vqe_su2,40,compact,U,a1,303,worse,-7,1,1,1,266,40,0,98,False,303,2,False,302,False,316,0,0,0,0,903,"[2, 83, 143]","[2, 83, 143]",58,57,11,11,0,0,0,0,1606,"[22, 62, 146]","[22, 62, 146]",120,26,18,18
+vqe_su2-40-compact-limited,vqe_su2,40,compact,F5,a0,402,equal,0,,,,,,,,,,,,,,0,160,121,35,0,1,,,19,1,1,0,160,121,35,0,1,,,19,1,1,0
+vqe_su2-40-compact-limited,vqe_su2,40,compact,F5,a1,303,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,18,1,1,1,0,0,0,0,1,,,18,1,1,1
+vqe_su2-40-spaced-unlimited,vqe_su2,40,spaced,U,a0,402,worse,-9,1,1,1,265,40,37,137,True,401,82,False,400,False,466,160,116,36,1059,1237,"[1, 61, 142]","[1, 61, 142]",57,73,3,2,160,115,24,359,2135,"[1, 61, 145]","[1, 61, 145]",136,31,0,0
+vqe_su2-40-spaced-unlimited,vqe_su2,40,spaced,U,a1,303,worse,-7,1,1,1,266,40,0,110,False,303,2,False,302,False,323,0,0,0,0,892,"[2, 83, 143]","[2, 83, 143]",58,57,11,11,0,0,0,0,1479,"[22, 62, 146]","[22, 62, 146]",79,26,22,19
+vqe_su2-40-spaced-limited,vqe_su2,40,spaced,F5,a0,402,equal,0,,,,,,,,,,,,,,0,160,121,35,0,1,,,19,1,1,0,160,121,35,0,1,,,19,1,1,0
+vqe_su2-40-spaced-limited,vqe_su2,40,spaced,F5,a1,303,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,18,1,1,1,0,0,0,0,1,,,18,1,1,1
+qnn-40-compact-unlimited,qnn,40,compact,U,a0,125,equal,0,1,1,1,73,40,0,116,False,124,102,False,123,True,150,80,50,20,3,1419,"[1, 102, 177]","[1, 102, 177]",71,95,9,8,80,50,21,569,2743,"[1, 76, 181]","[1, 76, 181]",40,44,0,0
+qnn-40-compact-unlimited,qnn,40,compact,U,a1,84,equal,0,1,1,1,,40,0,116,False,84,1,False,83,False,153,0,0,0,0,1124,"[1, 102, 177]","[1, 102, 177]",71,76,16,16,0,0,0,0,2168,"[26, 76, 181]","[26, 76, 181]",30,38,0,0
+qnn-40-compact-limited,qnn,40,compact,F5,a0,125,equal,0,,,,,,,,,,,,,,0,80,64,14,0,1,,,22,1,1,0,80,64,14,0,1,,,22,1,1,0
+qnn-40-compact-limited,qnn,40,compact,F5,a1,84,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,21,1,1,1,0,0,0,0,1,,,21,1,1,1
+qnn-40-spaced-unlimited,qnn,40,spaced,U,a0,125,equal,0,1,1,1,73,40,0,121,False,124,102,False,123,True,152,80,50,20,2,1421,"[1, 102, 177]","[1, 102, 177]",71,95,9,8,80,46,25,569,2545,"[1, 76, 181]","[1, 76, 181]",63,26,18,16
+qnn-40-spaced-unlimited,qnn,40,spaced,U,a1,84,equal,0,1,1,1,,40,0,121,False,84,1,False,83,False,154,0,0,0,0,1135,"[1, 102, 177]","[1, 102, 177]",71,76,13,13,0,0,0,0,2011,"[26, 76, 181]","[26, 76, 181]",137,27,18,14
+qnn-40-spaced-limited,qnn,40,spaced,F5,a0,125,equal,0,,,,,,,,,,,,,,0,80,64,14,0,1,,,22,1,1,0,80,64,14,0,1,,,22,1,1,0
+qnn-40-spaced-limited,qnn,40,spaced,F5,a1,84,equal,0,,,,,,,,,,,,,,0,0,0,0,0,1,,,21,1,1,1,0,0,0,0,1,,,21,1,1,1

@@ -1,0 +1,14 @@
+{
+  "actions": 22410,
+  "artifacts": {
+    "results/followup/G2c/audit.json": "382f52832fe2b73b8d9eab10052ff23eaf01703caa44df63b339dd95baf26fd5"
+  },
+  "completed": "2026-12-17T08:30:40.986767+00:00",
+  "lock_id": "a5c369b355715e62ca5518cafe54467471f72be67a79a0b6a491934f39f13f90",
+  "parent": "5e7d93b68a34f65788e305eb4d116dac653fb10cbcae3807043c70dddd8974ad",
+  "passed": true,
+  "phase": "audit",
+  "prior_reads": [],
+  "started": "2026-12-17T08:30:40.241064+00:00",
+  "verified": true
+}

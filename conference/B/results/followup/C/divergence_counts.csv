@@ -1,0 +1,7 @@
+supply,orientation,valid,different_choice,no_choice_difference,immediate,delayed,same_execution,actual_exec_diff,different_time,same_set_port_diff,same_set_route_diff,resource_before_exec,resource_after_exec,resource_without_exec_diff
+U,O,210,210,0,195,15,0,210,197,0,183,0,183,0
+U,T,210,210,0,198,12,0,210,198,0,168,0,168,0
+F1,O,210,210,0,208,2,0,210,203,45,73,0,73,0
+F1,T,210,210,0,209,1,0,210,198,32,57,0,57,0
+F5,O,210,72,138,72,0,0,72,0,72,72,0,72,0
+F5,T,210,55,155,55,0,0,55,0,55,55,0,55,0

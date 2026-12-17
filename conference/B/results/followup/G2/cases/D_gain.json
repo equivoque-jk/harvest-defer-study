@@ -1,0 +1,1691 @@
+{
+ "case": {
+  "A_observed_steps": 6,
+  "BC_observed_steps": 6,
+  "T_A": 483,
+  "T_BC": 469,
+  "Y": 14,
+  "alternative_run_id": "01912d8c8e4f06490e748953",
+  "baseline_run_id": "6398095a7fda117526126de6",
+  "block": "D",
+  "c_A": 2,
+  "center": 166,
+  "delta_0": 1,
+  "delta_1": 2,
+  "delta_2": 2,
+  "delta_3": 1,
+  "delta_4": 1,
+  "delta_5": 1,
+  "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+  "evidence": "D_gain.json",
+  "g": 1,
+  "idx": 76,
+  "instance": "qaoa-40-s104003",
+  "layout": "compact",
+  "leaves": [
+   117,
+   149
+  ],
+  "n_events": 30,
+  "name": "D_gain",
+  "observed": 1,
+  "ordinal": 11,
+  "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+  "seed": 104003,
+  "step": 77,
+  "width": 40,
+  "winner": "BC"
+ },
+ "paths": [
+  {
+   "L": 13,
+   "c": 1,
+   "edges": [
+    [
+     "P:mT9:M_S:M",
+     [
+      9,
+      1
+     ]
+    ],
+    [
+     "P:q_19:S:X",
+     [
+      8,
+      11
+     ]
+    ],
+    [
+     "P:q_21:S:X",
+     [
+      10,
+      5
+     ]
+    ],
+    [
+     [
+      10,
+      5
+     ],
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     [
+      8,
+      11
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    [
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     [
+      9,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    [
+     [
+      9,
+      10
+     ],
+     [
+      9,
+      9
+     ]
+    ],
+    [
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      3
+     ]
+    ],
+    [
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ]
+    ],
+    [
+     [
+      9,
+      6
+     ],
+     [
+      9,
+      7
+     ]
+    ],
+    [
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ]
+    ],
+    [
+     [
+      9,
+      8
+     ],
+     [
+      9,
+      9
+     ]
+    ]
+   ],
+   "kappa": 70,
+   "operation": 117,
+   "order": 0,
+   "port": "P:mT9:M_S:M",
+   "role": "B",
+   "route_cells": [
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     5
+    ]
+   ],
+   "shared_cells": {
+    "A": [
+     [
+      9,
+      9
+     ]
+    ]
+   },
+   "terminals": [
+    "P:mT9:M_S:M",
+    "P:q_19:S:X",
+    "P:q_21:S:X"
+   ]
+  },
+  {
+   "L": 22,
+   "c": 1,
+   "edges": [
+    [
+     "P:mT1:M_S:M",
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     "P:q_24:S:X",
+     [
+      10,
+      11
+     ]
+    ],
+    [
+     "P:q_7:S:X",
+     [
+      4,
+      7
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     [
+      10,
+      11
+     ],
+     [
+      10,
+      12
+     ]
+    ],
+    [
+     [
+      10,
+      12
+     ],
+     [
+      9,
+      12
+     ]
+    ],
+    [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    [
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    [
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ]
+    ],
+    [
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    [
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      7
+     ]
+    ],
+    [
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    [
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    [
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    [
+     [
+      5,
+      11
+     ],
+     [
+      6,
+      11
+     ]
+    ],
+    [
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    [
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    [
+     [
+      6,
+      11
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    [
+     [
+      7,
+      11
+     ],
+     [
+      7,
+      12
+     ]
+    ],
+    [
+     [
+      7,
+      12
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    [
+     [
+      8,
+      12
+     ],
+     [
+      9,
+      12
+     ]
+    ]
+   ],
+   "kappa": 80,
+   "operation": 149,
+   "order": 1,
+   "port": "P:mT1:M_S:M",
+   "role": "C",
+   "route_cells": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     12
+    ],
+    [
+     8,
+     12
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "shared_cells": {
+    "A": [
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   "terminals": [
+    "P:mT1:M_S:M",
+    "P:q_7:S:X",
+    "P:q_24:S:X"
+   ]
+  },
+  {
+   "L": 28,
+   "c": 2,
+   "edges": [
+    [
+     "P:mT17:M_S:M",
+     [
+      17,
+      1
+     ]
+    ],
+    [
+     "P:q_26:S:X",
+     [
+      12,
+      5
+     ]
+    ],
+    [
+     "P:q_2:S:X",
+     [
+      2,
+      7
+     ]
+    ],
+    [
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    [
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    [
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    [
+     [
+      10,
+      9
+     ],
+     [
+      11,
+      9
+     ]
+    ],
+    [
+     [
+      10,
+      9
+     ],
+     [
+      9,
+      9
+     ]
+    ],
+    [
+     [
+      11,
+      5
+     ],
+     [
+      11,
+      6
+     ]
+    ],
+    [
+     [
+      11,
+      5
+     ],
+     [
+      12,
+      5
+     ]
+    ],
+    [
+     [
+      11,
+      6
+     ],
+     [
+      11,
+      7
+     ]
+    ],
+    [
+     [
+      11,
+      7
+     ],
+     [
+      11,
+      8
+     ]
+    ],
+    [
+     [
+      11,
+      8
+     ],
+     [
+      11,
+      9
+     ]
+    ],
+    [
+     [
+      12,
+      5
+     ],
+     [
+      13,
+      5
+     ]
+    ],
+    [
+     [
+      13,
+      1
+     ],
+     [
+      13,
+      2
+     ]
+    ],
+    [
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      1
+     ]
+    ],
+    [
+     [
+      13,
+      2
+     ],
+     [
+      13,
+      3
+     ]
+    ],
+    [
+     [
+      13,
+      3
+     ],
+     [
+      13,
+      4
+     ]
+    ],
+    [
+     [
+      13,
+      4
+     ],
+     [
+      13,
+      5
+     ]
+    ],
+    [
+     [
+      14,
+      1
+     ],
+     [
+      15,
+      1
+     ]
+    ],
+    [
+     [
+      15,
+      1
+     ],
+     [
+      16,
+      1
+     ]
+    ],
+    [
+     [
+      16,
+      1
+     ],
+     [
+      17,
+      1
+     ]
+    ],
+    [
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      9
+     ]
+    ],
+    [
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      9
+     ]
+    ],
+    [
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    [
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ]
+    ],
+    [
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      9
+     ]
+    ],
+    [
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      9
+     ]
+    ],
+    [
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      9
+     ]
+    ]
+   ],
+   "kappa": 81,
+   "operation": 166,
+   "order": 2,
+   "port": "P:mT17:M_S:M",
+   "role": "A",
+   "route_cells": [
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "shared_cells": {
+    "B": [
+     [
+      9,
+      9
+     ]
+    ],
+    "C": [
+     [
+      5,
+      9
+     ]
+    ]
+   },
+   "terminals": [
+    "P:mT17:M_S:M",
+    "P:q_2:S:X",
+    "P:q_26:S:X"
+   ]
+  }
+ ],
+ "window": [
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    117,
+    149,
+    166
+   ],
+   "arm": "A",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    166
+   ],
+   "consumed": {
+    "166": "P:mT17:M_S:M"
+   },
+   "cumulative": 147,
+   "deferred": [
+    117,
+    149
+   ],
+   "drops": 2,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 1,
+   "observed": 1,
+   "offset": 0,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 78,
+    "P:mT1:M_S:M": 76,
+    "P:mT9:M_S:M": 72
+   },
+   "ready": [
+    117,
+    149,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 12,
+   "reserved": {
+    "117": "P:mT9:M_S:M",
+    "149": "P:mT1:M_S:M",
+    "166": "P:mT17:M_S:M"
+   },
+   "step": 77
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    117,
+    149,
+    166
+   ],
+   "arm": "BC",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    117,
+    149
+   ],
+   "consumed": {
+    "117": "P:mT9:M_S:M",
+    "149": "P:mT1:M_S:M"
+   },
+   "cumulative": 148,
+   "deferred": [
+    166
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 0,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 77,
+    "P:mT1:M_S:M": 78,
+    "P:mT9:M_S:M": 78
+   },
+   "ready": [
+    117,
+    149,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 12,
+   "reserved": {
+    "117": "P:mT9:M_S:M",
+    "149": "P:mT1:M_S:M",
+    "166": "P:mT17:M_S:M"
+   },
+   "step": 77
+  },
+  {
+   "BC_minus_A_count": 2,
+   "F_corrections": 1,
+   "admitted": [
+    117,
+    149,
+    167
+   ],
+   "arm": "A",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    117,
+    149
+   ],
+   "consumed": {
+    "117": "P:mT9:M_S:M",
+    "149": "P:mT1:M_S:M"
+   },
+   "cumulative": 149,
+   "deferred": [
+    167
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 1,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 78,
+    "P:mT1:M_S:M": 79,
+    "P:mT9:M_S:M": 79
+   },
+   "ready": [
+    117,
+    149,
+    167,
+    180,
+    190,
+    227
+   ],
+   "reroutes": 9,
+   "reserved": {
+    "117": "P:mT9:M_S:M",
+    "149": "P:mT1:M_S:M",
+    "167": "P:mT17:M_S:M"
+   },
+   "step": 78
+  },
+  {
+   "BC_minus_A_count": 2,
+   "F_corrections": 0,
+   "admitted": [
+    118,
+    142,
+    150
+   ],
+   "arm": "BC",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    118,
+    142,
+    150
+   ],
+   "consumed": {
+    "118": "P:mT9:M_S:M",
+    "142": "P:mT17:M_S:M",
+    "150": "P:mT1:M_S:M"
+   },
+   "cumulative": 151,
+   "deferred": [],
+   "drops": 0,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 3,
+   "observed": 1,
+   "offset": 1,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 79,
+    "P:mT1:M_S:M": 79,
+    "P:mT9:M_S:M": 79
+   },
+   "ready": [
+    118,
+    142,
+    150,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 3,
+   "reserved": {
+    "118": "P:mT9:M_S:M",
+    "142": "P:mT17:M_S:M",
+    "150": "P:mT1:M_S:M"
+   },
+   "step": 78
+  },
+  {
+   "BC_minus_A_count": 2,
+   "F_corrections": 0,
+   "admitted": [
+    118,
+    142,
+    150
+   ],
+   "arm": "A",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    118,
+    142,
+    150
+   ],
+   "consumed": {
+    "118": "P:mT9:M_S:M",
+    "142": "P:mT17:M_S:M",
+    "150": "P:mT1:M_S:M"
+   },
+   "cumulative": 152,
+   "deferred": [],
+   "drops": 0,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 3,
+   "observed": 1,
+   "offset": 2,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 80,
+    "P:mT1:M_S:M": 80,
+    "P:mT9:M_S:M": 80
+   },
+   "ready": [
+    118,
+    142,
+    150,
+    167,
+    180,
+    190,
+    227
+   ],
+   "reroutes": 3,
+   "reserved": {
+    "118": "P:mT9:M_S:M",
+    "142": "P:mT17:M_S:M",
+    "150": "P:mT1:M_S:M"
+   },
+   "step": 79
+  },
+  {
+   "BC_minus_A_count": 2,
+   "F_corrections": 0,
+   "admitted": [
+    128,
+    151,
+    157
+   ],
+   "arm": "BC",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    128,
+    151,
+    157
+   ],
+   "consumed": {
+    "128": "P:mT9:M_S:M",
+    "151": "P:mT1:M_S:M",
+    "157": "P:mT17:M_S:M"
+   },
+   "cumulative": 154,
+   "deferred": [],
+   "drops": 0,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 3,
+   "observed": 1,
+   "offset": 2,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 80,
+    "P:mT1:M_S:M": 80,
+    "P:mT9:M_S:M": 80
+   },
+   "ready": [
+    128,
+    151,
+    157,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 8,
+   "reserved": {
+    "128": "P:mT9:M_S:M",
+    "151": "P:mT1:M_S:M",
+    "157": "P:mT17:M_S:M"
+   },
+   "step": 79
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    128,
+    151,
+    157
+   ],
+   "arm": "A",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    128,
+    151,
+    157
+   ],
+   "consumed": {
+    "128": "P:mT9:M_S:M",
+    "151": "P:mT1:M_S:M",
+    "157": "P:mT17:M_S:M"
+   },
+   "cumulative": 155,
+   "deferred": [],
+   "drops": 0,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 3,
+   "observed": 1,
+   "offset": 3,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 81,
+    "P:mT1:M_S:M": 81,
+    "P:mT9:M_S:M": 81
+   },
+   "ready": [
+    128,
+    151,
+    157,
+    167,
+    180,
+    190,
+    227
+   ],
+   "reroutes": 8,
+   "reserved": {
+    "128": "P:mT9:M_S:M",
+    "151": "P:mT1:M_S:M",
+    "157": "P:mT17:M_S:M"
+   },
+   "step": 80
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    143,
+    152,
+    158
+   ],
+   "arm": "BC",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    152,
+    158
+   ],
+   "consumed": {
+    "152": "P:mT1:M_S:M",
+    "158": "P:mT17:M_S:M"
+   },
+   "cumulative": 156,
+   "deferred": [
+    143
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 3,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 81,
+    "P:mT1:M_S:M": 81,
+    "P:mT9:M_S:M": 80
+   },
+   "ready": [
+    143,
+    152,
+    158,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 4,
+   "reserved": {
+    "143": "P:mT9:M_S:M",
+    "152": "P:mT1:M_S:M",
+    "158": "P:mT17:M_S:M"
+   },
+   "step": 80
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    143,
+    152,
+    158
+   ],
+   "arm": "A",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    152,
+    158
+   ],
+   "consumed": {
+    "152": "P:mT1:M_S:M",
+    "158": "P:mT17:M_S:M"
+   },
+   "cumulative": 157,
+   "deferred": [
+    143
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 4,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 82,
+    "P:mT1:M_S:M": 82,
+    "P:mT9:M_S:M": 81
+   },
+   "ready": [
+    143,
+    152,
+    158,
+    167,
+    180,
+    190,
+    227
+   ],
+   "reroutes": 4,
+   "reserved": {
+    "143": "P:mT9:M_S:M",
+    "152": "P:mT1:M_S:M",
+    "158": "P:mT17:M_S:M"
+   },
+   "step": 81
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    143,
+    153,
+    159
+   ],
+   "arm": "BC",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    153,
+    159
+   ],
+   "consumed": {
+    "153": "P:mT1:M_S:M",
+    "159": "P:mT17:M_S:M"
+   },
+   "cumulative": 158,
+   "deferred": [
+    143
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 4,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 82,
+    "P:mT1:M_S:M": 82,
+    "P:mT9:M_S:M": 80
+   },
+   "ready": [
+    143,
+    153,
+    159,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 4,
+   "reserved": {
+    "143": "P:mT9:M_S:M",
+    "153": "P:mT1:M_S:M",
+    "159": "P:mT17:M_S:M"
+   },
+   "step": 81
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    143,
+    153,
+    159
+   ],
+   "arm": "A",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    153,
+    159
+   ],
+   "consumed": {
+    "153": "P:mT1:M_S:M",
+    "159": "P:mT17:M_S:M"
+   },
+   "cumulative": 159,
+   "deferred": [
+    143
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 5,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 83,
+    "P:mT1:M_S:M": 83,
+    "P:mT9:M_S:M": 81
+   },
+   "ready": [
+    143,
+    153,
+    159,
+    167,
+    180,
+    190,
+    227
+   ],
+   "reroutes": 4,
+   "reserved": {
+    "143": "P:mT9:M_S:M",
+    "153": "P:mT1:M_S:M",
+    "159": "P:mT17:M_S:M"
+   },
+   "step": 82
+  },
+  {
+   "BC_minus_A_count": 1,
+   "F_corrections": 0,
+   "admitted": [
+    143,
+    154,
+    160
+   ],
+   "arm": "BC",
+   "available": [
+    "P:mT1:M_S:M",
+    "P:mT9:M_S:M",
+    "P:mT17:M_S:M"
+   ],
+   "committed": [
+    143,
+    160
+   ],
+   "consumed": {
+    "143": "P:mT9:M_S:M",
+    "160": "P:mT17:M_S:M"
+   },
+   "cumulative": 160,
+   "deferred": [
+    154
+   ],
+   "drops": 1,
+   "event_id": "63b0c7a2011427983063549e79e1b043bdfb470435999c6717d25c93bc389126",
+   "n": 2,
+   "observed": 1,
+   "offset": 5,
+   "ordinal": 11,
+   "pair_id": "qaoa-40-s104003-compact-F1-21aa4e6fe429",
+   "port_clock": {
+    "P:mT17:M_S:M": 83,
+    "P:mT1:M_S:M": 82,
+    "P:mT9:M_S:M": 83
+   },
+   "ready": [
+    143,
+    154,
+    160,
+    166,
+    180,
+    227
+   ],
+   "reroutes": 7,
+   "reserved": {
+    "143": "P:mT9:M_S:M",
+    "154": "P:mT1:M_S:M",
+    "160": "P:mT17:M_S:M"
+   },
+   "step": 82
+  }
+ ]
+}

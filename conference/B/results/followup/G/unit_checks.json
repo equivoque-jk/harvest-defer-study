@@ -1,0 +1,21 @@
+{
+ "checked": "2026-12-15T11:48:58+00:00",
+ "observer": "378053e106359987e98535ac3f7abf95fdc8714b01d5fcb9cf4d90719c56cba2",
+ "output": ".........................                                                [100%]\n25 passed in 2.83s\n",
+ "passed": true,
+ "sha256": {
+  "experiment_g/test_policy_g.py": "19fb8e8bd8916fecdfbe35c14c5e247b2f6b5227fa0a3a889224d379e4e6fb8d",
+  "experiment_g/test_verify_g.py": "7dcc10412d051cd23e003c9df7e12e4f14f64f8b90b2553410b203dc86655748"
+ },
+ "tests": [
+  "/Users/gwaec/Desktop/고려대학교/QUICK/2026/26-2/FTQC_Compilation_Project/conference/B/.venv/bin/python",
+  "-B",
+  "-m",
+  "pytest",
+  "-q",
+  "-p",
+  "no:cacheprovider",
+  "experiment_g/test_policy_g.py",
+  "experiment_g/test_verify_g.py"
+ ]
+}

@@ -1,0 +1,1367 @@
+{
+ "event": {
+  "baseline_commit": [
+   7
+  ],
+  "baseline_drops": [
+   0,
+   1
+  ],
+  "center": 7,
+  "corrections_before": 0,
+  "event_id": "881d4e72f524494a3eafdfdfdb58fa2343084d08e4c160c75668c99ad0843a30",
+  "first_p3": true,
+  "gap": 1,
+  "idx": 0,
+  "leaves": [
+   0,
+   1
+  ],
+  "ordinal": 1,
+  "scores": [
+   [
+    0,
+    6,
+    2,
+    9
+   ],
+   [
+    1,
+    6,
+    1,
+    8
+   ],
+   [
+    7,
+    7,
+    3,
+    13
+   ]
+  ],
+  "source_run_id": "5e7cbfc154fe6aab8e313ff0",
+  "state": "2ae06be6ffa63e842fab6d4f043a2e3d1b8cd1dfb48a0091dee25620500d2a0d",
+  "step": 0
+ },
+ "focal_and_next": [
+  {
+   "A_step": 1,
+   "BC_step": 0,
+   "op": 0,
+   "predecessors": []
+  },
+  {
+   "A_step": 1,
+   "BC_step": 0,
+   "op": 1,
+   "predecessors": []
+  },
+  {
+   "A_step": 2,
+   "BC_step": 1,
+   "op": 2,
+   "predecessors": [
+    1
+   ]
+  },
+  {
+   "A_step": 0,
+   "BC_step": 1,
+   "op": 7,
+   "predecessors": []
+  },
+  {
+   "A_step": 2,
+   "BC_step": 1,
+   "op": 8,
+   "predecessors": [
+    0
+   ]
+  },
+  {
+   "A_step": 1,
+   "BC_step": 2,
+   "op": 13,
+   "predecessors": [
+    7
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "L": 9,
+   "c": 2,
+   "edges": [
+    [
+     "P:mT1:M_S:M",
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     "P:q_2:W:Z",
+     [
+      1,
+      6
+     ]
+    ],
+    [
+     "P:q_4:W:Z",
+     [
+      3,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   ],
+   "kappa": 6,
+   "operation": 0,
+   "order": 0,
+   "port": "P:mT1:M_S:M",
+   "role": "B",
+   "route_cells": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "shared_cells": {
+    "A": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   "terminals": [
+    "P:mT1:M_S:M",
+    "P:q_2:W:Z",
+    "P:q_4:W:Z"
+   ]
+  },
+  {
+   "L": 8,
+   "c": 1,
+   "edges": [
+    [
+     "P:mT5:M_S:M",
+     [
+      5,
+      1
+     ]
+    ],
+    [
+     "P:q_5:E:Z",
+     [
+      5,
+      4
+     ]
+    ],
+    [
+     "P:q_7:E:Z",
+     [
+      5,
+      8
+     ]
+    ],
+    [
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      2
+     ]
+    ],
+    [
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    [
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    [
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    [
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    [
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ]
+   ],
+   "kappa": 6,
+   "operation": 1,
+   "order": 1,
+   "port": "P:mT5:M_S:M",
+   "role": "C",
+   "route_cells": [
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "shared_cells": {
+    "A": [
+     [
+      5,
+      1
+     ]
+    ]
+   },
+   "terminals": [
+    "P:mT5:M_S:M",
+    "P:q_5:E:Z",
+    "P:q_7:E:Z"
+   ]
+  },
+  {
+   "L": 13,
+   "c": 3,
+   "edges": [
+    [
+     "P:mT9:M_S:M",
+     [
+      9,
+      1
+     ]
+    ],
+    [
+     "P:q_0:E:Z",
+     [
+      3,
+      2
+     ]
+    ],
+    [
+     "P:q_10:E:Z",
+     [
+      7,
+      6
+     ]
+    ],
+    [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    [
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    [
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ]
+    ],
+    [
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ],
+    [
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      2
+     ]
+    ],
+    [
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ],
+    [
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ]
+    ],
+    [
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ]
+    ],
+    [
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ]
+    ],
+    [
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    [
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ]
+    ]
+   ],
+   "kappa": 7,
+   "operation": 7,
+   "order": 2,
+   "port": "P:mT9:M_S:M",
+   "role": "A",
+   "route_cells": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "shared_cells": {
+    "B": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "C": [
+     [
+      5,
+      1
+     ]
+    ]
+   },
+   "terminals": [
+    "P:mT9:M_S:M",
+    "P:q_0:E:Z",
+    "P:q_10:E:Z"
+   ]
+  }
+ ],
+ "profile": {
+  "A": {
+   "chains": {
+    "A": [
+     7,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "B": [
+     0,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "C": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "first_roles": {
+    "A": 7,
+    "B": 0,
+    "C": 1
+   },
+   "steps": {
+    "A": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "B": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "C": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "BC": {
+   "chains": {
+    "A": [
+     7,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "B": [
+     0,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "C": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "first_roles": {
+    "A": 7,
+    "B": 0,
+    "C": 1
+   },
+   "steps": {
+    "A": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "B": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "C": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  }
+ },
+ "sources": {
+  "A": {
+   "raw_file": "results/followup/G/G0/runs/bb3abaf6684892de0d040dcf/attempt-001/raw.json.gz",
+   "raw_sha256": "941a0774446600ca5007d3d7453487b4fe788671f002cf27e493b83b244a1367",
+   "run_id": "bb3abaf6684892de0d040dcf",
+   "source_run_id": "5e7cbfc154fe6aab8e313ff0"
+  },
+  "BC": {
+   "raw_file": "results/followup/G/G1/runs/7e2ed8e660c85969818450f1/attempt-001/raw.json.gz",
+   "raw_sha256": "fcfdbb4ff5f3d2404d52396749ed34e058844f5b9df8781f4bd79effce12286c",
+   "run_id": "7e2ed8e660c85969818450f1",
+   "source_run_id": "5e7cbfc154fe6aab8e313ff0"
+  }
+ },
+ "summary": {
+  "A_committed": [
+   7
+  ],
+  "BC_committed": [
+   0,
+   1
+  ],
+  "T_A": 7,
+  "T_BC": 8,
+  "Y": -1,
+  "a": 7,
+  "block": "E3t",
+  "center": 7,
+  "event_id": "881d4e72f524494a3eafdfdfdb58fa2343084d08e4c160c75668c99ad0843a30",
+  "evidence": "c3_0017_parallel_7_6.json",
+  "family": "synthetic",
+  "first_A_lead": 6,
+  "first_catch_up": 6,
+  "gap": 1,
+  "idx": 0,
+  "kind": "matched",
+  "layout": "compact",
+  "leaves": [
+   0,
+   1
+  ],
+  "m": 6,
+  "mode": "parallel",
+  "name": "c3_0017_parallel_7_6",
+  "observed": 1,
+  "pair_id": "E3t-c3_0017-ca94ce7bef86bb",
+  "proposal": 25,
+  "seed": null,
+  "state": "2ae06be6ffa63e842fab6d4f043a2e3d1b8cd1dfb48a0091dee25620500d2a0d",
+  "step": 0,
+  "supply": "F1",
+  "template": "c3_0017",
+  "width": 16,
+  "winner": "A"
+ },
+ "supports": {
+  "center": 2,
+  "heads": [
+   [
+    2,
+    4
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "tails": [
+   [
+    2,
+    13
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    10,
+    15
+   ]
+  ]
+ },
+ "window": {
+  "A": [
+   {
+    "F_corrections": 0,
+    "admitted": [
+     0,
+     1,
+     7
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     7
+    ],
+    "consumed": {
+     "7": "P:mT9:M_S:M"
+    },
+    "cumulative": 1,
+    "deferred": [
+     0,
+     1
+    ],
+    "n": 1,
+    "offset": 0,
+    "port_clock": {
+     "P:mT1:M_S:M": 0,
+     "P:mT5:M_S:M": 0,
+     "P:mT9:M_S:M": 1
+    },
+    "ready": [
+     0,
+     1,
+     7
+    ],
+    "reserved": {
+     "0": "P:mT1:M_S:M",
+     "1": "P:mT5:M_S:M",
+     "7": "P:mT9:M_S:M"
+    },
+    "step": 0
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     0,
+     1,
+     13
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     0,
+     1,
+     13
+    ],
+    "consumed": {
+     "0": "P:mT1:M_S:M",
+     "1": "P:mT5:M_S:M",
+     "13": "P:mT9:M_S:M"
+    },
+    "cumulative": 4,
+    "deferred": [],
+    "n": 3,
+    "offset": 1,
+    "port_clock": {
+     "P:mT1:M_S:M": 2,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 2
+    },
+    "ready": [
+     0,
+     1,
+     13
+    ],
+    "reserved": {
+     "0": "P:mT1:M_S:M",
+     "1": "P:mT5:M_S:M",
+     "13": "P:mT9:M_S:M"
+    },
+    "step": 1
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     2,
+     8,
+     14
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     2,
+     8,
+     14
+    ],
+    "consumed": {
+     "2": "P:mT1:M_S:M",
+     "8": "P:mT5:M_S:M",
+     "14": "P:mT9:M_S:M"
+    },
+    "cumulative": 7,
+    "deferred": [],
+    "n": 3,
+    "offset": 2,
+    "port_clock": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 3,
+     "P:mT9:M_S:M": 3
+    },
+    "ready": [
+     2,
+     8,
+     14
+    ],
+    "reserved": {
+     "2": "P:mT1:M_S:M",
+     "8": "P:mT5:M_S:M",
+     "14": "P:mT9:M_S:M"
+    },
+    "step": 2
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     3,
+     9,
+     15
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     3,
+     9,
+     15
+    ],
+    "consumed": {
+     "3": "P:mT1:M_S:M",
+     "9": "P:mT5:M_S:M",
+     "15": "P:mT9:M_S:M"
+    },
+    "cumulative": 10,
+    "deferred": [],
+    "n": 3,
+    "offset": 3,
+    "port_clock": {
+     "P:mT1:M_S:M": 4,
+     "P:mT5:M_S:M": 4,
+     "P:mT9:M_S:M": 4
+    },
+    "ready": [
+     3,
+     9,
+     15
+    ],
+    "reserved": {
+     "3": "P:mT1:M_S:M",
+     "9": "P:mT5:M_S:M",
+     "15": "P:mT9:M_S:M"
+    },
+    "step": 3
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     4,
+     10,
+     16
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     4,
+     10,
+     16
+    ],
+    "consumed": {
+     "4": "P:mT1:M_S:M",
+     "10": "P:mT5:M_S:M",
+     "16": "P:mT9:M_S:M"
+    },
+    "cumulative": 13,
+    "deferred": [],
+    "n": 3,
+    "offset": 4,
+    "port_clock": {
+     "P:mT1:M_S:M": 5,
+     "P:mT5:M_S:M": 5,
+     "P:mT9:M_S:M": 5
+    },
+    "ready": [
+     4,
+     10,
+     16
+    ],
+    "reserved": {
+     "4": "P:mT1:M_S:M",
+     "10": "P:mT5:M_S:M",
+     "16": "P:mT9:M_S:M"
+    },
+    "step": 4
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     5,
+     11,
+     17
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     5,
+     11,
+     17
+    ],
+    "consumed": {
+     "5": "P:mT1:M_S:M",
+     "11": "P:mT5:M_S:M",
+     "17": "P:mT9:M_S:M"
+    },
+    "cumulative": 16,
+    "deferred": [],
+    "n": 3,
+    "offset": 5,
+    "port_clock": {
+     "P:mT1:M_S:M": 6,
+     "P:mT5:M_S:M": 6,
+     "P:mT9:M_S:M": 6
+    },
+    "ready": [
+     5,
+     11,
+     17
+    ],
+    "reserved": {
+     "5": "P:mT1:M_S:M",
+     "11": "P:mT5:M_S:M",
+     "17": "P:mT9:M_S:M"
+    },
+    "step": 5
+   }
+  ],
+  "BC": [
+   {
+    "F_corrections": 0,
+    "admitted": [
+     0,
+     1,
+     7
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     0,
+     1
+    ],
+    "consumed": {
+     "0": "P:mT1:M_S:M",
+     "1": "P:mT5:M_S:M"
+    },
+    "cumulative": 2,
+    "deferred": [
+     7
+    ],
+    "n": 2,
+    "offset": 0,
+    "port_clock": {
+     "P:mT1:M_S:M": 1,
+     "P:mT5:M_S:M": 1,
+     "P:mT9:M_S:M": 0
+    },
+    "ready": [
+     0,
+     1,
+     7
+    ],
+    "reserved": {
+     "0": "P:mT1:M_S:M",
+     "1": "P:mT5:M_S:M",
+     "7": "P:mT9:M_S:M"
+    },
+    "step": 0
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     2,
+     7,
+     8
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     2,
+     7,
+     8
+    ],
+    "consumed": {
+     "2": "P:mT1:M_S:M",
+     "7": "P:mT5:M_S:M",
+     "8": "P:mT9:M_S:M"
+    },
+    "cumulative": 5,
+    "deferred": [],
+    "n": 3,
+    "offset": 1,
+    "port_clock": {
+     "P:mT1:M_S:M": 2,
+     "P:mT5:M_S:M": 2,
+     "P:mT9:M_S:M": 2
+    },
+    "ready": [
+     2,
+     7,
+     8
+    ],
+    "reserved": {
+     "2": "P:mT1:M_S:M",
+     "7": "P:mT5:M_S:M",
+     "8": "P:mT9:M_S:M"
+    },
+    "step": 1
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     3,
+     9,
+     13
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     3,
+     9,
+     13
+    ],
+    "consumed": {
+     "3": "P:mT1:M_S:M",
+     "9": "P:mT5:M_S:M",
+     "13": "P:mT9:M_S:M"
+    },
+    "cumulative": 8,
+    "deferred": [],
+    "n": 3,
+    "offset": 2,
+    "port_clock": {
+     "P:mT1:M_S:M": 3,
+     "P:mT5:M_S:M": 3,
+     "P:mT9:M_S:M": 3
+    },
+    "ready": [
+     3,
+     9,
+     13
+    ],
+    "reserved": {
+     "3": "P:mT1:M_S:M",
+     "9": "P:mT5:M_S:M",
+     "13": "P:mT9:M_S:M"
+    },
+    "step": 2
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     4,
+     10,
+     14
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     4,
+     10,
+     14
+    ],
+    "consumed": {
+     "4": "P:mT1:M_S:M",
+     "10": "P:mT5:M_S:M",
+     "14": "P:mT9:M_S:M"
+    },
+    "cumulative": 11,
+    "deferred": [],
+    "n": 3,
+    "offset": 3,
+    "port_clock": {
+     "P:mT1:M_S:M": 4,
+     "P:mT5:M_S:M": 4,
+     "P:mT9:M_S:M": 4
+    },
+    "ready": [
+     4,
+     10,
+     14
+    ],
+    "reserved": {
+     "4": "P:mT1:M_S:M",
+     "10": "P:mT5:M_S:M",
+     "14": "P:mT9:M_S:M"
+    },
+    "step": 3
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     5,
+     11,
+     15
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     5,
+     11,
+     15
+    ],
+    "consumed": {
+     "5": "P:mT1:M_S:M",
+     "11": "P:mT5:M_S:M",
+     "15": "P:mT9:M_S:M"
+    },
+    "cumulative": 14,
+    "deferred": [],
+    "n": 3,
+    "offset": 4,
+    "port_clock": {
+     "P:mT1:M_S:M": 5,
+     "P:mT5:M_S:M": 5,
+     "P:mT9:M_S:M": 5
+    },
+    "ready": [
+     5,
+     11,
+     15
+    ],
+    "reserved": {
+     "5": "P:mT1:M_S:M",
+     "11": "P:mT5:M_S:M",
+     "15": "P:mT9:M_S:M"
+    },
+    "step": 4
+   },
+   {
+    "F_corrections": 0,
+    "admitted": [
+     6,
+     12,
+     16
+    ],
+    "available": [
+     "P:mT1:M_S:M",
+     "P:mT5:M_S:M",
+     "P:mT9:M_S:M"
+    ],
+    "committed": [
+     6,
+     12,
+     16
+    ],
+    "consumed": {
+     "6": "P:mT1:M_S:M",
+     "12": "P:mT5:M_S:M",
+     "16": "P:mT9:M_S:M"
+    },
+    "cumulative": 17,
+    "deferred": [],
+    "n": 3,
+    "offset": 5,
+    "port_clock": {
+     "P:mT1:M_S:M": 6,
+     "P:mT5:M_S:M": 6,
+     "P:mT9:M_S:M": 6
+    },
+    "ready": [
+     6,
+     12,
+     16
+    ],
+    "reserved": {
+     "6": "P:mT1:M_S:M",
+     "12": "P:mT5:M_S:M",
+     "16": "P:mT9:M_S:M"
+    },
+    "step": 5
+   }
+  ]
+ }
+}
