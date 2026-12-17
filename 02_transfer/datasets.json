@@ -1,0 +1,56 @@
+{
+  "repo": "equivoque-jk/harvest-defer-study",
+  "tag": "v1.0.0-g2c",
+  "assets": [
+    {
+      "name": "Data_01_Baseline.zip",
+      "bytes": 578285243,
+      "sha256": "1efbea5d83c66e5ec368c482a74bf94b8a85dcebd19a535d20afcac52c89fbfb",
+      "files": 7679,
+      "experiments": [
+        "baseline",
+        "initial",
+        "expanded",
+        "pilot",
+        "replay"
+      ]
+    },
+    {
+      "name": "Data_02_ABC.zip",
+      "bytes": 1379991886,
+      "sha256": "7366c90c67b617c77a510724fa0555d11bc85ac2b16fa6523a2ffa50f729d015",
+      "files": 20395,
+      "experiments": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "Data_03_DEF.zip",
+      "bytes": 1039351359,
+      "sha256": "f9d2d2f285b62ee1282156dc3d2af99dd991aac7b577449ddd59484280d0ded3",
+      "files": 51212,
+      "experiments": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "name": "Data_04_G.zip",
+      "bytes": 1581013339,
+      "sha256": "f6b4a2739f4f3d5036a5c1bc859f1ae5c632d854475cdb291678b057ef5cb5ba",
+      "files": 21186,
+      "experiments": [
+        "G",
+        "G0",
+        "G1",
+        "G2",
+        "G2b",
+        "G2c",
+        "G2d"
+      ]
+    }
+  ]
+}
