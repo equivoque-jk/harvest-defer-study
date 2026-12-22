@@ -1,1 +1,0 @@
-attempt,condition_id,cooldown,dag_sha256,defers,family,input_sha256,instance,layout,layout_sha256,levels_sha256,makespan,manifest_id,operations,pair_id,peak_rss_bytes,policy,raw_file,raw_sha256,run_id,seed,source,spatial_sha256,status,supply,width,worker_seconds,error

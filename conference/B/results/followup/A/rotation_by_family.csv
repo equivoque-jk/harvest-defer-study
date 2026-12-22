@@ -1,7 +1,0 @@
-family,instances,changed,a0_operations,zero,nonidentity_clifford,other,global_phase_nonzero,a1_operations
-qft,6,0,5784,0,0,5784,0,5784
-qaoa,120,0,55916,0,11520,44396,0,55916
-harvest_random,120,0,13408,0,0,13408,0,13408
-cdkm_ripple_carry_adder,6,0,924,0,0,924,0,924
-vqe_su2,6,6,2304,576,576,1152,0,1728
-qnn,6,6,1152,288,288,576,0,864

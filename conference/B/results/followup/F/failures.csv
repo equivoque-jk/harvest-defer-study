@@ -1,1 +1,0 @@
-pair_id,block,instance,family,width,seed,layout,supply,cooldown,template,gap,repeat,tier,leaf,mode,proposal,a,m,condition_id,dag_sha256,input_sha256,layout_sha256,operations,source,original_policy,run_id,manifest_id,policy,attempt,status,makespan,defers,worker_seconds,peak_rss_bytes,raw_sha256,raw_file,drop_steps,p3,eligible,corrections,compiler_seconds,guard_file,error

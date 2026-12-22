@@ -1,1 +1,0 @@
-{"trial": 0, "supports": [[0, 6], [3, 4], [1, 7]], "x_wires": [], "family": "diagnostic", "size": "small", "shape": [4, 2], "layout": "spaced", "ports": 4, "cooldown": null, "side": "top", "steps": [5, 4], "statuses": ["complete", "complete"], "first_divergence_step": 0, "congestion_commits": [0, 5], "criticality_commits": [1]}

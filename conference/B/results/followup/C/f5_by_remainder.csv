@@ -1,6 +1,0 @@
-r,planned,eligible,valid,both_nontie,reversal,emerged,disappeared,both_tied,retained,O_improved,O_equal,O_worse,T_improved,T_equal,T_worse,O_different_choice,T_different_choice
-all,210,210,210,0,0,0,0,210,0,0,210,0,0,210,0,72,55
-0,210,210,54,0,0,0,0,54,0,0,54,0,0,54,0,19,13
-1,210,210,70,0,0,0,0,70,0,0,70,0,0,70,0,18,19
-2,210,210,86,0,0,0,0,86,0,0,86,0,0,86,0,35,23
-positive,210,210,156,0,0,0,0,156,0,0,156,0,0,156,0,53,42

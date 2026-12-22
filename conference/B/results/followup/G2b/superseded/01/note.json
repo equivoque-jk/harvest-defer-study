@@ -1,7 +1,0 @@
-{
- "analysis": "427f1734b8afa03f0ab24b1c675a5aa721c4aebfd9fa7561fc5b3c81505b98a5",
- "included": false,
- "reason": "The read allowlist refused re-opening the freshly written OFF output for hashing. No ON output. Hash compressed bytes before writing and verify in collector. Rerun full pilot.",
- "time": "2026-12-16T23:24:21+00:00",
- "version": "7e0dc41d7b3adbcb42311ff404be62b1623e493eab8c7b2de6f1224442178349"
-}

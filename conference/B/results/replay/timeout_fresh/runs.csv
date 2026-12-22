@@ -1,3 +1,0 @@
-attempt,cooldown,error,family,finished_utc,instrumentation,layout,makespan,manifest_id,pair_id,policy,process_elapsed_seconds,repetition,run_id,size,status
-1,,Exceeded 1 seconds,qft,2026-12-11T11:10:05+00:00,diagnostic,compact,,74dcc157dff1cbb0ca8b4d4e6f91a0ca04d4c46168b80ff8f8f409c11b597640,qft-4-compact-unlimited,congestion,1.0117419168818742,0,256740767cd4b7948c9b89b6,small,timeout
-1,,Exceeded 1 seconds,qft,2026-12-11T11:10:06+00:00,diagnostic,compact,,74dcc157dff1cbb0ca8b4d4e6f91a0ca04d4c46168b80ff8f8f409c11b597640,qft-4-compact-unlimited,criticality,1.0140766671393067,0,41b40239572966f140abaac9,small,timeout

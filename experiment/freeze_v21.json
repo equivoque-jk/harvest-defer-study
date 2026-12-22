@@ -1,0 +1,19 @@
+{
+  "plan": "PLAN_UPSTREAM_V2_1",
+  "code_hash": "067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e",
+  "files": {
+    "scheduler_v2.py": "f6c4e860e181464b399dcefd02160403ef33a9e617c11036f8e3ac1d643c75f8",
+    "dag_utils.py": "1838e91180eca97030fd5d10f8823d0c6468017d9a24f56abfa0d5db1c61d0c8",
+    "verify_schedule.py": "73fa16d298ce0174e5537a18ef5a14eca7bd1b8e9747902f7be9c8326428b374",
+    "run_v21.py": "d8b242bfe9c761ef7e0beb17fa96ee1e04c77e7bb63c0e10829c412aa021dde5",
+    "manifest_v2_56.json": "a27cb60d36f6a4b45a0553ac7827872ec7338317995a9071eada357e172a61d2"
+  },
+  "packages": {
+    "scipy": "1.18.1",
+    "highspy": "1.16.1",
+    "numpy": "2.5.5",
+    "qiskit": "2.3.1",
+    "rustworkx": "0.18.1",
+    "python": "3.12.13"
+  }
+}

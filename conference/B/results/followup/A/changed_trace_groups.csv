@@ -1,9 +1,0 @@
-stage,family,supply,pairs,first_split,first_split_with_zero,first_choice_is_zero_either,first_choices_same_port,zero_defers,total_defers
-a0,qnn,U,12,12,0,0,11,2806,19684
-a0,qnn,F5,12,7,0,0,0,0,24
-a0,vqe_su2,U,12,12,12,12,9,6997,17054
-a0,vqe_su2,F5,12,4,4,4,0,14,24
-a1,qnn,U,12,12,0,0,3,0,15427
-a1,qnn,F5,12,0,0,0,0,0,16
-a1,vqe_su2,U,12,12,0,0,3,0,11889
-a1,vqe_su2,F5,12,0,0,0,0,0,16

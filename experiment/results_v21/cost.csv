@@ -1,0 +1,15 @@
+dag,instance,family,width,condition,method,options,status,error,code_hash,key,total_sec,route_gen_sec,milp_sec,solver_timeout,over_run_cap,task_wall_sec
+C,qft-20,qft,20,C6,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""C"", ""qft-20"", ""C6"", ""F-M1"", {}]",2.592755,1.71717,0.868607,False,False,2.628
+C,qft-20,qft,20,C6,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""C"", ""qft-20"", ""C6"", ""U-M1"", {}]",61.433356,34.532977,26.89158,False,False,61.47
+W,qft-40,qft,40,C3,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""C3"", ""F-M1"", {}]",13.430345,9.263306,4.146145,False,False,13.601
+W,qft-40,qft,40,C3,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""C3"", ""U-M1"", {}]",55.172527,39.506768,15.644139,False,False,55.357
+W,qft-40,qft,40,C6,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""C6"", ""F-M1"", {}]",17.696145,13.41558,4.260318,False,False,17.883
+W,qft-40,qft,40,C6,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""C6"", ""U-M1"", {}]",37.389422,26.175667,11.194347,False,False,37.574
+W,qft-40,qft,40,C9,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""C9"", ""F-M1"", {}]",21.377589,16.417643,4.936272,False,False,21.526
+W,qft-40,qft,40,C9,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""C9"", ""U-M1"", {}]",22.722919,17.147884,5.555127,False,False,22.905
+W,qft-40,qft,40,R1,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""R1"", ""F-M1"", {}]",18.522903,14.543384,3.90079,False,False,18.703
+W,qft-40,qft,40,R1,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""R1"", ""U-M1"", {}]",17.251455,13.541359,3.637437,False,False,17.414
+W,qft-40,qft,40,R15,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""R15"", ""F-M1"", {}]",14.776174,10.733985,3.916353,False,False,14.929
+W,qft-40,qft,40,R15,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""R15"", ""U-M1"", {}]",56.76814,42.989281,13.692809,False,False,56.935
+W,qft-40,qft,40,S3,F-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""S3"", ""F-M1"", {}]",17.889863,13.708437,4.161171,False,False,18.085
+W,qft-40,qft,40,S3,U-M1,{},ok,,067d6580bffcb6dd18e3a3efa96604b3f90cd3fc2b4904d32c53dcdc7a10cc5e,"[""W"", ""qft-40"", ""S3"", ""U-M1"", {}]",91.817715,68.357711,23.43682,False,False,92.007

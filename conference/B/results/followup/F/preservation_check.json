@@ -1,8 +1,0 @@
-{
-  "checked_utc": "2026-12-15T10:21:39.523824+00:00",
-  "passed": true,
-  "protected_count": 66200,
-  "changed_missing_or_added": [],
-  "inventory_sha256": "d7b21da36b8d0eb4e583115383410f8b6cfe0f49dc523d8054cc5dff67f9dba2",
-  "scope": "Existing harvest/src, study, experiment_d, experiment_e, results, reports, plans, inputs, docs and top-level regular files, except new F outputs and .DS_Store"
-}

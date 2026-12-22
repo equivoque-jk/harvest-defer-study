@@ -1,8 +1,5 @@
 * text=auto eol=lf
-/conference/B/** -text
-*.gz binary
-*.bundle binary
-*.zip binary
 *.qpy binary
 *.png binary
-*.pdf binary
+experiment/** -text
+prior_study/*.csv -text
