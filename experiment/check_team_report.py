@@ -43,11 +43,11 @@ three = ["C3", "C6", "C9"]
 expect(f"총 timestep이 **평균 {one(cut('U-M1', 'F-M1', three))}%** 적었다")
 by = {c: cut("U-M1", "F-M1", [c]) for c in three}
 assert max(by, key=by.get) == "C6"; expect(f"상단 6-port에서 {one(by['C6'])}%로 가장 컸다")
-expect(f"**최종 단계만 최적화한 경우의 감소율은 {one(cut('B1', 'B0', ALL))}%**")
+expect(f"**최종 단계만 최적화한 경우의 감소율은 {one(cut('B1', 'B0', ALL))}%에**")
 expect(f"총 timestep이 **평균 {one(cut('U-M1', 'U-S1', ALL))}%** 감소하였다")
 expect(f"greedy보다 총 timestep이 **평균 {one(cut('U-M1', 'G-CP', ALL))}%** 적었으나")
 gain = {c: cut("U-M1", "G-CP", [c]) for c in ALL}
-assert max(gain, key=gain.get) == "R1"; expect(f"**테두리 layout에서 {one(gain['R1'])}%**로 가장 컸다")
+assert max(gain, key=gain.get) == "R1"; expect(f"**테두리 layout에서 {one(gain['R1'])}%로** 가장 컸다")
 expect(f"상단 3-port에서는 {one(gain['C3'])}%, data qubit의 간격을 넓힌 layout에서는 {one(gain['S3'])}%로")
 assert all(9 < cut("U-M1", "G-CP", ["R1"], fam=f) < 11 for f in ("qaoa", "qft"))
 assert 78 < 100 * math.log(1 - g / 100) / math.log(1 - u / 100) < 84  # "약 80%"
