@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | `B_supply_runs.csv` | 공급 간격을 바꾼 5,280회 실행 | 공급이 느리면 연산 선택의 차이가 드러나지 않는다는 근거 | [실험 B](https://github.com/equivoque-jk/harvest-defer-study/blob/v1.0.1-g2c/conference/B/reports/B_experiment_B.md) |
 | `C_layout_pairs.csv` | 격자의 가로·세로를 바꾼 630개 비교 | Layout에 따라 우세한 규칙이 바뀐다는 근거 | [실험 C](https://github.com/equivoque-jk/harvest-defer-study/blob/v1.0.1-g2c/conference/B/reports/B_experiment_C.md) |
-| `D_rule_makespans.csv` | 320개 조건에 규칙 10가지를 적용한 총 timestep 수 | 마지막 단계만 고쳤을 때의 상한 | [실험 D](https://github.com/equivoque-jk/harvest-defer-study/blob/v1.0.1-g2c/conference/B/reports/B_experiment_D.md) |
+| `D_rule_makespans.csv` | 320개 조건에 규칙 10가지를 적용한 총 timestep 수 | 10가지 규칙 중에서 골랐을 때의 상한 | [실험 D](https://github.com/equivoque-jk/harvest-defer-study/blob/v1.0.1-g2c/conference/B/reports/B_experiment_D.md) |
 
 ## 이번 실험과 잇는 법
 
