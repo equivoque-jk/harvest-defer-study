@@ -45,8 +45,8 @@ def save(fig, name: str) -> None:
 
 def fig_primary(a) -> None:
     """Reduction in completion time by port condition, one panel per question."""
-    conds = [("C3", "3"), ("C6", "6"), ("C9", "9"), ("R1", "ring\n(32~56)")]
-    titles = {"RQ1": "RQ1 전체 대기열\nU-M1 대 F-M1", "RQ2": "RQ2 MILP의 값\nU-M1 대 G-CP", "RQ3": "RQ3 우회 경로\nU-M1 대 U-S1"}
+    conds = [("C3", "3"), ("C6", "6"), ("C9", "9"), ("R1", "테두리\n(32~56)")]
+    titles = {"RQ1": "RQ1 전체 연산 고려\nU-M1 대 F-M1", "RQ2": "RQ2 최적화의 효과\nU-M1 대 G-CP", "RQ3": "RQ3 우회 경로\nU-M1 대 U-S1"}
     fig, axes = plt.subplots(1, 3, figsize=(9, 3.2), sharey=True)
     for ax, (q, title) in zip(axes, titles.items()):
         ax.axhline(0, color=INK2, lw=1)
@@ -66,18 +66,20 @@ def fig_primary(a) -> None:
         ax.grid(axis="y", color=GRID, lw=1)
         ax.set_axisbelow(True)
         ax.tick_params(length=0)
-        ax.set_xlabel("매직 포트 수")
-    axes[0].set_ylabel("완료시간 단축률 (%)")
+        ax.set_xlabel("Port 수")
+    axes[0].set_ylabel("총 timestep 감소율 (%)")
     save(fig, "fig1_primary_by_ports.png")
 
 
 def fig_tradeoff(p) -> None:
     fig, ax = plt.subplots(figsize=(6, 3.8))
-    offsets = {"B0": (10, -4), "B1": (10, -4), "G-CP": (10, -4), "F-M1": (10, -4), "U-S1": (10, 4), "U-M1": (10, -4)}
+    names = {"B0": ("원본 HARVEST", "right"), "B1": ("최종 단계 최적화", "left"), "G-CP": ("greedy", "left"),
+             "F-M1": ("선별 후 최적화", "right"), "U-S1": ("단일 경로", "left"), "U-M1": ("통합 최적화", "right")}
     for m, v in p["timing_single_process"].items():
         x, y = v["time_vs_b0_gm"], v["makespan_vs_b0_gm"]
+        name, side = names[m]
         ax.plot(x, y, "o", ms=9, color=BLUE)
-        ax.annotate(m, (x, y), xytext=offsets[m], textcoords="offset points", bbox=HALO, color=INK)
+        ax.annotate(name, (x, y), xytext=(10 if side == "left" else -10, -4), textcoords="offset points", bbox=HALO, ha=side, color=INK)
     ax.set_xscale("log")
     ax.set_xticks([0.5, 1, 2, 5], ["0.5배", "1배", "2배", "5배"])
     ax.minorticks_off()
@@ -86,9 +88,9 @@ def fig_tradeoff(p) -> None:
     ax.grid(color=GRID, lw=1)
     ax.set_axisbelow(True)
     ax.tick_params(length=0)
-    ax.set_xlabel("컴파일 시간 (B0 대비, 로그 축)")
-    ax.set_ylabel("완료시간 (B0 = 1)")
-    ax.set_title("왼쪽 아래일수록 좋다")
+    ax.set_xlabel("Compile time (원본 대비, 로그 축)")
+    ax.set_ylabel("총 timestep 수 (원본 = 1)")
+    ax.set_title("왼쪽 아래일수록 우수")
     save(fig, "fig2_time_tradeoff.png")
 
 
@@ -112,25 +114,25 @@ def pmax_table() -> pd.DataFrame:
 def fig_pmax(t: pd.DataFrame) -> None:
     fig, axes = plt.subplots(1, 2, figsize=(9, 3.4), sharey=True, gridspec_kw={"width_ratios": [4, 6]})
     for ax, c, ticks, title in (
-        (axes[0], "C6", [2, 3, 4, 6], "compact 6포트"), (axes[1], "R1", [2, 3, 4, 6, 12, 100], "ring (52~56포트, 20q는 40)"),
+        (axes[0], "C6", [2, 3, 4, 6], "상단 6-port"), (axes[1], "R1", [2, 3, 4, 6, 12, 100], "테두리 port (40~56개)"),
     ):
         pos = {p: i for i, p in enumerate(ticks)}
         ax.axvline(pos[4], color=INK2, lw=1.5, ls=(0, (6, 4)))
         ax.annotate("본 실험 설정", (pos[4], 1.17), xytext=(5, 0), textcoords="offset points", bbox=HALO, color=INK2, va="top")
-        for meth, color in (("U-M1", BLUE), ("G-CP", ORANGE)):
+        for meth, name, color in (("U-M1", "통합 최적화", BLUE), ("G-CP", "greedy", ORANGE)):
             s = t[(t.condition == c) & (t.method == meth)]
             xs = [pos[p] for p in s.P]
-            ax.plot(xs, s.vs_gcp_p4, "-o", color=color, lw=2, ms=8, mec="white", mew=1.5, label=meth)
-            ax.annotate(f"{meth} {s.vs_gcp_p4.iloc[-1]:.3f}", (xs[-1], s.vs_gcp_p4.iloc[-1]), xytext=(9, -3), textcoords="offset points", bbox=HALO, color=INK)
-        ax.set_xticks(range(len(ticks)), ["모두" if (p == 100 or (c == "C6" and p == 6)) else str(p) for p in ticks])
+            ax.plot(xs, s.vs_gcp_p4, "-o", color=color, lw=2, ms=8, mec="white", mew=1.5, label=name)
+            ax.annotate(f"{name} {s.vs_gcp_p4.iloc[-1]:.3f}", (xs[-1], s.vs_gcp_p4.iloc[-1]), xytext=(9, -3), textcoords="offset points", bbox=HALO, color=INK)
+        ax.set_xticks(range(len(ticks)), ["전부" if (p == 100 or (c == "C6" and p == 6)) else str(p) for p in ticks])
         ax.set_xlim(-0.3, len(ticks) - 0.1)
         ax.set_ylim(0.83, 1.18)
         ax.set_title(title)
         ax.grid(axis="y", color=GRID, lw=1)
         ax.set_axisbelow(True)
         ax.tick_params(length=0)
-        ax.set_xlabel("연산당 후보 포트 수")
-    axes[0].set_ylabel("완료시간 (G-CP, 후보 4개 = 1)")
+        ax.set_xlabel("연산당 후보 port 수")
+    axes[0].set_ylabel("총 timestep 수 (후보 4개인 greedy = 1)")
     axes[0].legend(frameon=False, loc="lower left")
     save(fig, "fig3_pmax_sensitivity.png")
 
@@ -144,7 +146,7 @@ def fig_dag(a) -> None:
         w, c = s["W"]["RQ2"][f]["gm"], s["C"]["RQ2"][f]["gm"]
         ax.plot([w, c], [y, y], color=GRID, lw=3, zorder=1)
         ax.plot(w, y, "o", ms=9, mfc="white", mec=INK2, mew=2, label="Wire-DAG" if y == 0 else None)
-        ax.plot(c, y, "o", ms=9, color=INK, label="반교환 DAG" if y == 0 else None)
+        ax.plot(c, y, "o", ms=9, color=INK, label="Anti-commutation DAG" if y == 0 else None)
         ax.annotate(f"{c:.3f}", (c, y), xytext=(10 if c >= w else -10, -4), textcoords="offset points", bbox=HALO, ha="left" if c >= w else "right", color=INK)
     ax.set_yticks(range(len(order)), [FAMILY[f] for f in order])
     ax.set_xlim(0.84, 1.14)
@@ -152,7 +154,7 @@ def fig_dag(a) -> None:
     ax.grid(axis="x", color=GRID, lw=1)
     ax.set_axisbelow(True)
     ax.tick_params(length=0)
-    ax.set_xlabel("U-M1 / G-CP 완료시간 비율  (1보다 작으면 U-M1이 빠름)")
+    ax.set_xlabel("통합 최적화 / greedy 총 timestep 비율 (1보다 작으면 통합 최적화가 우수)")
     ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.16), ncol=2)
     save(fig, "fig4_dag_by_family.png")
 

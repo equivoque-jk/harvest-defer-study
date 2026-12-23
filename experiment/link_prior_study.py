@@ -93,6 +93,9 @@ def main() -> None:
     mean = lambda x, a, b: sum(int(r[a]) - int(r[b]) for r in x) / len(x)
     out["criterion_mean_steps"] = {"qaoa_KCL_minus_CL": mean(qaoa, "KCL", "CL"), "random_L_minus_KL": mean(rand, "L", "KL")}
 
+    turned = [r for r in rows(PRIOR / "C_layout_pairs.csv") if r["supply"] == "F1"]
+    out["layout_transpose"] = {"conditions": len(turned), "winner_reversed": sum(float(r["D_O"]) * float(r["D_T"]) < 0 for r in turned)}
+
     (OUT_DIR / "prior_link.json").write_text(json.dumps(out, indent=1) + "\n")
     print(json.dumps(out, indent=1))
 

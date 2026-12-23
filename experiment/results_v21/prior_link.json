@@ -72,5 +72,9 @@
  "criterion_mean_steps": {
   "qaoa_KCL_minus_CL": 32.25,
   "random_L_minus_KL": 2.65
+ },
+ "layout_transpose": {
+  "conditions": 210,
+  "winner_reversed": 16
  }
 }

@@ -5,6 +5,7 @@
 - 연구의 초점을 **마지막에 미룰 연산을 고르는 규칙**에서 **실행할 연산을 고르는 단계**로 옮기고, 저장소를 새 실험 중심으로 재편했다.
 - 본 실험 2,016회, 입력 순서 비교 288회, 부속 실험과 compile time 측정의 결과, 코드, 기획안, 보고서를 추가했다.
 - 선행 실험에서는 이번 연구의 근거로 쓴 [표 세 개](prior_study/README.md)만 남겼다. 나머지는 [v1.0.1-g2c](https://github.com/equivoque-jk/harvest-defer-study/tree/v1.0.1-g2c)에서 볼 수 있다.
+- [기술 보고서](docs/technical_report.md)를 팀 공유 보고서와 같은 용어로 다시 쓰고, 선행 실험과의 연결 분석을 1.2절에 추가했다.
 - HARVEST 소스를 저장소에서 빼고, 고정된 commit을 받아 해시를 확인하는 [setup_harvest.py](setup_harvest.py)로 바꿨다.
 
 ## v1.0.1-g2c · 2026-12-17
