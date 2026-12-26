@@ -1,0 +1,79 @@
+{
+ "note": "D1 timed one run at a time on the circuits and layouts of timing.csv; its code is in the collaborator's private repository",
+ "mean_sec": 1.8,
+ "vs_original": 1.1019,
+ "rows": [
+  {
+   "instance": "qaoa-32-s103200",
+   "condition": "C3",
+   "total_sec": 0.766576,
+   "original_sec": 1.018986
+  },
+  {
+   "instance": "qaoa-32-s103200",
+   "condition": "C6",
+   "total_sec": 1.38026,
+   "original_sec": 1.575095
+  },
+  {
+   "instance": "qaoa-32-s103200",
+   "condition": "R1",
+   "total_sec": 2.013536,
+   "original_sec": 1.796256
+  },
+  {
+   "instance": "qaoa-40-s104000",
+   "condition": "C3",
+   "total_sec": 1.549205,
+   "original_sec": 1.913051
+  },
+  {
+   "instance": "qaoa-40-s104000",
+   "condition": "C6",
+   "total_sec": 2.904473,
+   "original_sec": 3.347012
+  },
+  {
+   "instance": "qaoa-40-s104000",
+   "condition": "R1",
+   "total_sec": 3.919808,
+   "original_sec": 4.057167
+  },
+  {
+   "instance": "qft-32",
+   "condition": "C3",
+   "total_sec": 1.387889,
+   "original_sec": 1.084295
+  },
+  {
+   "instance": "qft-32",
+   "condition": "C6",
+   "total_sec": 2.063736,
+   "original_sec": 2.374909
+  },
+  {
+   "instance": "qft-32",
+   "condition": "R1",
+   "total_sec": 2.917938,
+   "original_sec": 2.935649
+  },
+  {
+   "instance": "vqe_su2-32",
+   "condition": "C3",
+   "total_sec": 0.40602,
+   "original_sec": 0.385304
+  },
+  {
+   "instance": "vqe_su2-32",
+   "condition": "C6",
+   "total_sec": 0.514805,
+   "original_sec": 0.444622
+  },
+  {
+   "instance": "vqe_su2-32",
+   "condition": "R1",
+   "total_sec": 1.767131,
+   "original_sec": 0.373149
+  }
+ ]
+}

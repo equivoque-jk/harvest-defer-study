@@ -1,0 +1,322 @@
+[
+ {
+  "instance": "qaoa-12-s101260",
+  "filename": "qaoa-12-s101260.qpy",
+  "family": "qaoa",
+  "width": 12,
+  "a1_ops": 148,
+  "qpy_sha256": "696201eeebb19f1a2d0b4f00fd491865a43534fabcf8590ae900fc00e70fbf56"
+ },
+ {
+  "instance": "qaoa-12-s101261",
+  "filename": "qaoa-12-s101261.qpy",
+  "family": "qaoa",
+  "width": 12,
+  "a1_ops": 140,
+  "qpy_sha256": "9ce2f1bfcd7e40a61a5680e322698a9b98ac1088ac8617014a2af6c68e66f106"
+ },
+ {
+  "instance": "qaoa-12-s101262",
+  "filename": "qaoa-12-s101262.qpy",
+  "family": "qaoa",
+  "width": 12,
+  "a1_ops": 148,
+  "qpy_sha256": "d06930a07c4a3f510a9dc36b9c40e5377935137fa913c930ff340f67460bad28"
+ },
+ {
+  "instance": "qaoa-20-s102060",
+  "filename": "qaoa-20-s102060.qpy",
+  "family": "qaoa",
+  "width": 20,
+  "a1_ops": 324,
+  "qpy_sha256": "9d8d51a4d234dcd04466fe6bd11bac0fd527b8ffe8c18be796088e44d032b128"
+ },
+ {
+  "instance": "qaoa-20-s102061",
+  "filename": "qaoa-20-s102061.qpy",
+  "family": "qaoa",
+  "width": 20,
+  "a1_ops": 316,
+  "qpy_sha256": "1a55e61496a6a0e91fbab68776ed76e09413a6b5fe2f40bebeb9782a7ee5d687"
+ },
+ {
+  "instance": "qaoa-20-s102062",
+  "filename": "qaoa-20-s102062.qpy",
+  "family": "qaoa",
+  "width": 20,
+  "a1_ops": 326,
+  "qpy_sha256": "87a751c434d58e6f6be5016174f315a2806b99de467ca79ea05b37fb346ed150"
+ },
+ {
+  "instance": "qaoa-32-s103260",
+  "filename": "qaoa-32-s103260.qpy",
+  "family": "qaoa",
+  "width": 32,
+  "a1_ops": 682,
+  "qpy_sha256": "06b10e77c16890d4f576d858068e3d71485d0d5e5794ff2a14f1b4b3a35f886e"
+ },
+ {
+  "instance": "qaoa-32-s103261",
+  "filename": "qaoa-32-s103261.qpy",
+  "family": "qaoa",
+  "width": 32,
+  "a1_ops": 670,
+  "qpy_sha256": "7b6f46b26a3d57e7e4858fd36f3599ebdfcb21aff76422925c7f7f3e5ea5a77b"
+ },
+ {
+  "instance": "qaoa-32-s103262",
+  "filename": "qaoa-32-s103262.qpy",
+  "family": "qaoa",
+  "width": 32,
+  "a1_ops": 706,
+  "qpy_sha256": "963d5a1e44dd966e82f02a417c21cab0ec1464a450a002f3b6b9b5becf0c5ed4"
+ },
+ {
+  "instance": "qaoa-40-s104060",
+  "filename": "qaoa-40-s104060.qpy",
+  "family": "qaoa",
+  "width": 40,
+  "a1_ops": 1024,
+  "qpy_sha256": "c31e167682215a6362eb7ef4238b96c0cc47ec86d65183dce184714097b570d7"
+ },
+ {
+  "instance": "qaoa-40-s104061",
+  "filename": "qaoa-40-s104061.qpy",
+  "family": "qaoa",
+  "width": 40,
+  "a1_ops": 1038,
+  "qpy_sha256": "82d6025fcae7fba052f1358a16b44f8f9ec347f832a21533ff600036d7dec198"
+ },
+ {
+  "instance": "qaoa-40-s104062",
+  "filename": "qaoa-40-s104062.qpy",
+  "family": "qaoa",
+  "width": 40,
+  "a1_ops": 1024,
+  "qpy_sha256": "5f8ac0a0ff6f540e0399922883afca9ae166cb3b17917a32e03213390251709c"
+ },
+ {
+  "instance": "harvest_random-12-s201260",
+  "filename": "harvest_random-12-s201260.qpy",
+  "family": "harvest_random",
+  "width": 12,
+  "a1_ops": 24,
+  "qpy_sha256": "455d8b6070b0392b9742e53be3e2aa2c036b30a2d6d292c30999fc2c0bddeff8"
+ },
+ {
+  "instance": "harvest_random-12-s201261",
+  "filename": "harvest_random-12-s201261.qpy",
+  "family": "harvest_random",
+  "width": 12,
+  "a1_ops": 20,
+  "qpy_sha256": "d34bdee3c7d3a258c5a3edfa2e7f10fdf7030535ff0f30f1abb57ea3259c8762"
+ },
+ {
+  "instance": "harvest_random-12-s201262",
+  "filename": "harvest_random-12-s201262.qpy",
+  "family": "harvest_random",
+  "width": 12,
+  "a1_ops": 25,
+  "qpy_sha256": "d88ba65fea3f1e6eba9e723f02f7410b4b96bfdb1bc8d8ecf7afbec692a30844"
+ },
+ {
+  "instance": "harvest_random-20-s202060",
+  "filename": "harvest_random-20-s202060.qpy",
+  "family": "harvest_random",
+  "width": 20,
+  "a1_ops": 59,
+  "qpy_sha256": "20bfb126dceba3e8908a981de92df2215082a931b003d8b28e8c34f4d17f36e9"
+ },
+ {
+  "instance": "harvest_random-20-s202061",
+  "filename": "harvest_random-20-s202061.qpy",
+  "family": "harvest_random",
+  "width": 20,
+  "a1_ops": 72,
+  "qpy_sha256": "a77655b68f7b2f2beee82dccecf8291e7c15f74d0d3b682ee973eeb6f341bbb8"
+ },
+ {
+  "instance": "harvest_random-20-s202062",
+  "filename": "harvest_random-20-s202062.qpy",
+  "family": "harvest_random",
+  "width": 20,
+  "a1_ops": 63,
+  "qpy_sha256": "2343130c85c22693d5a6855753d291a49a6456bbabcfde39a1982d8cc68c0097"
+ },
+ {
+  "instance": "harvest_random-32-s203260",
+  "filename": "harvest_random-32-s203260.qpy",
+  "family": "harvest_random",
+  "width": 32,
+  "a1_ops": 170,
+  "qpy_sha256": "291b66e93794e966a5417437b3d449620a8047787a1e9c2d8c963be961b9971c"
+ },
+ {
+  "instance": "harvest_random-32-s203261",
+  "filename": "harvest_random-32-s203261.qpy",
+  "family": "harvest_random",
+  "width": 32,
+  "a1_ops": 151,
+  "qpy_sha256": "9138782d4f42d0b769e4538cdf5bc0e65eae28ca9ecc9e914570e303ae13c874"
+ },
+ {
+  "instance": "harvest_random-32-s203262",
+  "filename": "harvest_random-32-s203262.qpy",
+  "family": "harvest_random",
+  "width": 32,
+  "a1_ops": 169,
+  "qpy_sha256": "fe13e8be8fa794d34430ca13bf8c523f3d84fc2360c08a7a73adbfcd83fd6f66"
+ },
+ {
+  "instance": "harvest_random-40-s204060",
+  "filename": "harvest_random-40-s204060.qpy",
+  "family": "harvest_random",
+  "width": 40,
+  "a1_ops": 282,
+  "qpy_sha256": "48556cc65577442ab088f9a1ee810f191c6e43849bc53fc7e0853a99bba5f98a"
+ },
+ {
+  "instance": "harvest_random-40-s204061",
+  "filename": "harvest_random-40-s204061.qpy",
+  "family": "harvest_random",
+  "width": 40,
+  "a1_ops": 259,
+  "qpy_sha256": "91b1ee31a89a3abc6bd4feb69ad3c2bd5488155ced21a3996ce25806250c5ec0"
+ },
+ {
+  "instance": "harvest_random-40-s204062",
+  "filename": "harvest_random-40-s204062.qpy",
+  "family": "harvest_random",
+  "width": 40,
+  "a1_ops": 261,
+  "qpy_sha256": "fdec07af507ed1b94549ddf5df9c86c439adc32bbdc0f27c5e7eddf2054bff2b"
+ },
+ {
+  "instance": "qft-16",
+  "filename": "qft-16.qpy",
+  "family": "qft",
+  "width": 16,
+  "a1_ops": 360,
+  "qpy_sha256": "d0331d189bc61119f0f606312d64bacc2bbc6ea77bae43bf9c19ffd1b001d41c"
+ },
+ {
+  "instance": "qft-24",
+  "filename": "qft-24.qpy",
+  "family": "qft",
+  "width": 24,
+  "a1_ops": 828,
+  "qpy_sha256": "7223dc551c2164bdce1553c4add7db2c06841b3adcf30564aa520d6914237796"
+ },
+ {
+  "instance": "qft-28",
+  "filename": "qft-28.qpy",
+  "family": "qft",
+  "width": 28,
+  "a1_ops": 1134,
+  "qpy_sha256": "03bfe5e1fc486de7cb32a5ead566bcac87737ee2b515945119d31a9ab2b961d2"
+ },
+ {
+  "instance": "qft-36",
+  "filename": "qft-36.qpy",
+  "family": "qft",
+  "width": 36,
+  "a1_ops": 1890,
+  "qpy_sha256": "606bbd5616963109e882444f8f26f5ac4d65b3f207ac37cd580d3763472961e3"
+ },
+ {
+  "instance": "qnn-16",
+  "filename": "qnn-16.qpy",
+  "family": "qnn",
+  "width": 16,
+  "a1_ops": 96,
+  "qpy_sha256": "814342496ec67aa85cdb1e4b749a856405c980a9515ffb17eea0afbfc95b3845"
+ },
+ {
+  "instance": "qnn-24",
+  "filename": "qnn-24.qpy",
+  "family": "qnn",
+  "width": 24,
+  "a1_ops": 144,
+  "qpy_sha256": "d4e9ac30e021011b9df4d362d0be519efbc741a400faea6fa9b6adb1b74a3da2"
+ },
+ {
+  "instance": "qnn-28",
+  "filename": "qnn-28.qpy",
+  "family": "qnn",
+  "width": 28,
+  "a1_ops": 168,
+  "qpy_sha256": "125a4eee1b84a9dbb574ac8fefad35c2126437dbc03ccac59a995dd64de4b170"
+ },
+ {
+  "instance": "qnn-36",
+  "filename": "qnn-36.qpy",
+  "family": "qnn",
+  "width": 36,
+  "a1_ops": 216,
+  "qpy_sha256": "fe8169f377cee06ede9c04cd89dcd27d0aa491ad158a945aeec6350db3b13358"
+ },
+ {
+  "instance": "vqe_su2-16",
+  "filename": "vqe_su2-16.qpy",
+  "family": "vqe_su2",
+  "width": 16,
+  "a1_ops": 192,
+  "qpy_sha256": "ed11b2dc680e4bd7e93fdf5d572df0c69691414f7bbfe2524657171e2b19fd85"
+ },
+ {
+  "instance": "vqe_su2-24",
+  "filename": "vqe_su2-24.qpy",
+  "family": "vqe_su2",
+  "width": 24,
+  "a1_ops": 288,
+  "qpy_sha256": "df8d59f1320059a466f96a00412262735bfa7032fb2e32ed3f13909c213d258d"
+ },
+ {
+  "instance": "vqe_su2-28",
+  "filename": "vqe_su2-28.qpy",
+  "family": "vqe_su2",
+  "width": 28,
+  "a1_ops": 336,
+  "qpy_sha256": "726ff51794921872a95f74ff2402058622dc85e22bde2ea8556b74392b7c995d"
+ },
+ {
+  "instance": "vqe_su2-36",
+  "filename": "vqe_su2-36.qpy",
+  "family": "vqe_su2",
+  "width": 36,
+  "a1_ops": 432,
+  "qpy_sha256": "ddc58dd8b035d8eaec6001de54b81ccf39aa7710bae1cb37bcb6d9c55f514103"
+ },
+ {
+  "instance": "cdkm_ripple_carry_adder-16",
+  "filename": "cdkm_ripple_carry_adder-16.qpy",
+  "family": "cdkm_ripple_carry_adder",
+  "width": 16,
+  "a1_ops": 98,
+  "qpy_sha256": "21e38315b75cf46f0d5ba022a3c07bce4411375c2c692adb416e30f816f44c69"
+ },
+ {
+  "instance": "cdkm_ripple_carry_adder-24",
+  "filename": "cdkm_ripple_carry_adder-24.qpy",
+  "family": "cdkm_ripple_carry_adder",
+  "width": 24,
+  "a1_ops": 154,
+  "qpy_sha256": "e140fcb4ee58bcc5361254f52f5596a052126b99f3266946d8dbb628e40d2a6b"
+ },
+ {
+  "instance": "cdkm_ripple_carry_adder-28",
+  "filename": "cdkm_ripple_carry_adder-28.qpy",
+  "family": "cdkm_ripple_carry_adder",
+  "width": 28,
+  "a1_ops": 182,
+  "qpy_sha256": "e69983b526c74b41907c90e8a0d302a62f90236be8612d1afcd154cd7ca70ff2"
+ },
+ {
+  "instance": "cdkm_ripple_carry_adder-36",
+  "filename": "cdkm_ripple_carry_adder-36.qpy",
+  "family": "cdkm_ripple_carry_adder",
+  "width": 36,
+  "a1_ops": 238,
+  "qpy_sha256": "f258db47d5bd16e5eae986640da99d1007d4eba41a5517e9cf5b758398e9c7ce"
+ }
+]
